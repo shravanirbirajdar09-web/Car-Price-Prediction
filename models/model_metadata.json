@@ -1,0 +1,40 @@
+{
+    "best_model_name": "Random Forest",
+    "r2_score": 0.8186688231877254,
+    "mae": 67070.3108474205,
+    "rmse": 85931.93444022989,
+    "feature_cols": [
+        "Brand_enc",
+        "Year",
+        "Car_Age",
+        "Km_Driven",
+        "KM_per_Year",
+        "Fuel_Type_enc",
+        "Seller_Type_enc",
+        "Transmission_enc",
+        "Owner_enc",
+        "Mileage",
+        "Engine",
+        "Max_Power"
+    ],
+    "all_results": {
+        "Linear Regression": {
+            "R2": 0.7208321836742431,
+            "MAE": 81890.04110490916,
+            "MSE": 11368470686.57912,
+            "RMSE": 106623.03075123648
+        },
+        "Decision Tree": {
+            "R2": 0.6176718685390465,
+            "MAE": 93952.34011374203,
+            "MSE": 15569438527.600779,
+            "RMSE": 124777.5561854005
+        },
+        "Random Forest": {
+            "R2": 0.8186688231877254,
+            "MAE": 67070.3108474205,
+            "MSE": 7384297356.639968,
+            "RMSE": 85931.93444022989
+        }
+    }
+}

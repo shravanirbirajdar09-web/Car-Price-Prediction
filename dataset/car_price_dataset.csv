@@ -1,0 +1,1501 @@
+Car_Name,Brand,Year,Selling_Price,Km_Driven,Fuel_Type,Seller_Type,Transmission,Owner,Mileage,Engine,Max_Power
+Mahindra Model-5,Mahindra,2008,50000,86462,Petrol,Individual,Manual,First Owner,19.0,2179.0,137.0
+Toyota Model-3,Toyota,2008,299656,184340,Diesel,Individual,Automatic,Third Owner,22.5,1248.0,80.6
+Kia Model-3,Kia,2022,621187,170320,Petrol,Trustmark Dealer,Manual,First Owner,12.9,2179.0,118.0
+Ford Model-2,Ford,2008,50000,36159,Petrol,Trustmark Dealer,Manual,Second Owner,13.8,1197.0,84.0
+Mahindra Model-8,Mahindra,2021,323552,47039,Diesel,Individual,Manual,Second Owner,27.2,796.0,54.0
+Renault Model-1,Renault,2016,281746,52800,Petrol,Individual,Automatic,Second Owner,15.1,1398.0,82.2
+Honda Model-8,Honda,2021,794161,45761,Petrol,Individual,Automatic,Fourth & Above Owner,17.6,2494.0,125.7
+Mahindra Model-3,Mahindra,2014,884673,99626,Electric,Dealer,Automatic,Second Owner,27.4,2494.0,130.5
+Kia Model-9,Kia,2005,50000,123368,CNG,Individual,Manual,First Owner,23.3,998.0,61.6
+Ford Model-2,Ford,2022,463160,179735,Diesel,Individual,Manual,Fourth & Above Owner,16.8,1248.0,68.2
+Toyota Model-9,Toyota,2022,679619,85903,Diesel,Dealer,Manual,Second Owner,23.7,998.0,61.2
+Kia Model-6,Kia,2018,377417,176484,Diesel,Individual,Manual,First Owner,10.4,998.0,68.7
+Kia Model-1,Kia,2019,300446,123998,Petrol,Dealer,Manual,First Owner,24.7,1197.0,79.5
+Honda Model-5,Honda,2016,431219,171439,Petrol,Individual,Automatic,Third Owner,19.7,1398.0,79.6
+Tata Model-9,Tata,2008,50000,141885,Petrol,Individual,Automatic,First Owner,26.3,1248.0,75.3
+Ford Model-6,Ford,2007,50000,64894,Petrol,Dealer,Automatic,Second Owner,29.1,998.0,68.3
+Hyundai Model-7,Hyundai,2016,508612,56444,Petrol,Individual,Manual,First Owner,28.5,2494.0,189.1
+Kia Model-4,Kia,2011,236600,170341,Petrol,Trustmark Dealer,Automatic,First Owner,28.2,998.0,72.5
+Tata Model-1,Tata,2015,663976,66748,Electric,Dealer,Manual,Second Owner,20.2,1498.0,99.8
+Hyundai Model-5,Hyundai,2005,50000,46190,CNG,Individual,Manual,First Owner,17.2,1582.0,96.3
+Ford Model-2,Ford,2010,336253,45318,Diesel,Dealer,Automatic,First Owner,19.3,2494.0,152.0
+Maruti Model-8,Maruti,2019,264011,173090,Petrol,Individual,Manual,Second Owner,23.8,1498.0,114.4
+Renault Model-4,Renault,2019,324946,129078,CNG,Trustmark Dealer,Manual,First Owner,27.7,1582.0,81.0
+Tata Model-1,Tata,2023,428160,44759,Petrol,Individual,Manual,Second Owner,14.1,796.0,63.4
+Volkswagen Model-7,Volkswagen,2015,415560,21498,Diesel,Dealer,Automatic,Third Owner,28.4,,104.8
+Maruti Model-2,Maruti,2006,69682,30989,Petrol,Individual,Automatic,Second Owner,26.3,1197.0,84.3
+Renault Model-3,Renault,2018,253084,161640,Diesel,Individual,Manual,First Owner,29.6,796.0,40.7
+Honda Model-9,Honda,2006,266377,122035,Petrol,Dealer,Automatic,First Owner,27.6,1968.0,134.2
+Mahindra Model-9,Mahindra,2008,50000,71577,CNG,Dealer,Manual,Second Owner,15.6,1248.0,80.6
+Toyota Model-2,Toyota,2021,695942,110231,CNG,Individual,Manual,Third Owner,12.1,2494.0,132.6
+Volkswagen Model-3,Volkswagen,2007,93355,166171,Petrol,Individual,Automatic,Third Owner,12.2,1968.0,114.8
+Honda Model-9,Honda,2017,686054,94900,Petrol,Dealer,Automatic,Third Owner,15.8,2494.0,191.3
+Ford Model-1,Ford,2013,556837,176711,Electric,Trustmark Dealer,Automatic,First Owner,22.3,1248.0,83.0
+Honda Model-2,Honda,2011,217761,109679,Petrol,Individual,Manual,First Owner,26.1,1248.0,77.9
+Mahindra Model-2,Mahindra,2019,594199,28482,CNG,Dealer,Automatic,First Owner,28.0,2494.0,130.1
+Ford Model-3,Ford,2015,391409,74212,Diesel,Individual,Automatic,First Owner,22.5,1248.0,89.1
+Volkswagen Model-3,Volkswagen,2006,50000,191333,Petrol,Trustmark Dealer,Automatic,First Owner,10.1,1498.0,106.5
+Mahindra Model-2,Mahindra,2019,470072,35048,Petrol,Individual,Manual,Third Owner,13.7,2179.0,149.1
+Hyundai Model-8,Hyundai,2018,457144,139137,Petrol,Individual,Automatic,First Owner,12.0,1398.0,91.3
+Toyota Model-8,Toyota,2015,598091,138108,Diesel,Dealer,Manual,First Owner,17.3,2494.0,157.2
+Volkswagen Model-8,Volkswagen,2007,69593,40814,Petrol,Individual,Manual,First Owner,20.0,1968.0,133.4
+Hyundai Model-2,Hyundai,2021,517420,195766,Petrol,Dealer,Manual,Third Owner,10.9,1968.0,112.2
+Renault Model-9,Renault,2016,170491,152996,Petrol,Individual,Manual,Second Owner,17.0,1248.0,97.6
+Volkswagen Model-7,Volkswagen,2019,622121,134493,Diesel,Individual,Manual,Second Owner,13.6,2494.0,168.8
+Renault Model-5,Renault,2020,544711,65204,CNG,Individual,Automatic,Third Owner,22.9,2179.0,129.3
+Ford Model-7,Ford,2009,554717,37844,Electric,Dealer,Manual,First Owner,19.3,2179.0,138.3
+Hyundai Model-8,Hyundai,2010,187547,86943,Petrol,Individual,Automatic,Second Owner,19.9,1398.0,103.7
+Toyota Model-9,Toyota,2023,780045,26518,Diesel,Dealer,Manual,First Owner,18.6,1498.0,82.2
+Mahindra Model-2,Mahindra,2009,50000,153131,Diesel,Dealer,Manual,First Owner,29.1,1398.0,82.2
+Kia Model-6,Kia,2007,141608,28052,Diesel,Dealer,Manual,Third Owner,14.3,1197.0,
+Honda Model-9,Honda,2005,519195,74803,Electric,Individual,Manual,Second Owner,20.3,1968.0,117.0
+Maruti Model-6,Maruti,2010,182632,76524,Petrol,Individual,Manual,First Owner,24.7,2179.0,160.8
+Toyota Model-2,Toyota,2019,462274,94572,Petrol,Individual,Manual,First Owner,21.1,1248.0,67.3
+Hyundai Model-1,Hyundai,2006,84708,144752,CNG,Individual,Manual,Second Owner,,2179.0,158.8
+Kia Model-3,Kia,2007,272632,72021,Petrol,Individual,Manual,First Owner,17.6,2179.0,113.4
+Toyota Model-5,Toyota,2021,729006,25043,Diesel,Dealer,Manual,First Owner,19.3,1582.0,79.7
+Hyundai Model-7,Hyundai,2016,423437,7419,CNG,Individual,Manual,First Owner,11.8,1968.0,151.4
+Tata Model-3,Tata,2022,310526,192964,Petrol,Individual,Manual,First Owner,22.2,1197.0,80.7
+Tata Model-9,Tata,2019,498552,126831,CNG,Individual,Automatic,Third Owner,15.8,1398.0,84.7
+Renault Model-4,Renault,2016,294392,106799,Petrol,Dealer,Automatic,First Owner,13.2,1197.0,68.2
+Toyota Model-2,Toyota,2020,626230,153212,Petrol,Individual,Automatic,First Owner,20.9,1582.0,108.4
+Tata Model-3,Tata,2012,120672,179556,Diesel,Dealer,Manual,Second Owner,20.6,1498.0,97.8
+Hyundai Model-5,Hyundai,2018,392123,199941,CNG,Individual,Automatic,Third Owner,11.5,1197.0,95.5
+Renault Model-3,Renault,2021,536484,181282,Petrol,Trustmark Dealer,Automatic,First Owner,24.0,,173.2
+Hyundai Model-5,Hyundai,2012,184117,62600,Petrol,Trustmark Dealer,Automatic,First Owner,22.5,796.0,55.0
+Renault Model-4,Renault,2019,487156,121467,Diesel,Individual,Manual,First Owner,13.8,2494.0,157.8
+Toyota Model-3,Toyota,2018,616335,83497,Diesel,Individual,Automatic,Second Owner,19.4,1197.0,
+Kia Model-6,Kia,2022,906873,113611,Diesel,Individual,Automatic,Second Owner,24.4,2494.0,175.8
+Mahindra Model-8,Mahindra,2011,56958,142559,Petrol,Individual,Manual,Third Owner,20.6,,83.9
+Volkswagen Model-4,Volkswagen,2007,50000,65692,Petrol,Dealer,Automatic,Fourth & Above Owner,17.9,1197.0,71.6
+Kia Model-9,Kia,2016,389498,67112,Petrol,Dealer,Manual,Second Owner,16.4,1197.0,62.6
+Ford Model-6,Ford,2007,50000,167182,Diesel,Dealer,Manual,Second Owner,22.2,998.0,52.1
+Hyundai Model-5,Hyundai,2018,522063,21360,Petrol,Dealer,Manual,First Owner,28.8,2179.0,121.8
+Ford Model-3,Ford,2019,332915,185482,Petrol,Individual,Automatic,First Owner,23.4,1248.0,80.6
+Kia Model-5,Kia,2018,926859,88038,Electric,Individual,Manual,Fourth & Above Owner,11.5,2494.0,183.4
+Renault Model-5,Renault,2011,165330,8017,Petrol,Dealer,Manual,First Owner,19.2,1498.0,96.7
+Volkswagen Model-4,Volkswagen,2021,703834,91261,Electric,Individual,Manual,First Owner,27.8,998.0,59.9
+Volkswagen Model-6,Volkswagen,2016,349427,196196,Diesel,Dealer,Manual,Second Owner,11.9,2179.0,114.3
+Maruti Model-3,Maruti,2008,50000,187021,Diesel,Individual,Manual,First Owner,29.8,1582.0,105.2
+Volkswagen Model-1,Volkswagen,2013,328446,194340,Petrol,Individual,Automatic,Second Owner,29.0,2494.0,145.0
+Mahindra Model-7,Mahindra,2010,190042,71320,Petrol,Trustmark Dealer,Automatic,Second Owner,11.6,1398.0,95.7
+Volkswagen Model-7,Volkswagen,2020,413464,36127,Diesel,Individual,Manual,First Owner,28.7,,125.5
+Kia Model-4,Kia,2006,127309,139268,Diesel,Trustmark Dealer,Manual,Third Owner,17.3,1248.0,66.6
+Maruti Model-9,Maruti,2012,327363,80088,Diesel,Trustmark Dealer,Manual,First Owner,26.9,2494.0,140.6
+Kia Model-2,Kia,2015,411132,177372,Petrol,Dealer,Automatic,First Owner,18.4,1582.0,101.6
+Kia Model-1,Kia,2017,279958,185786,Diesel,Dealer,Manual,Second Owner,18.8,998.0,78.9
+Honda Model-3,Honda,2021,658221,36921,Diesel,Dealer,Manual,Second Owner,22.7,1582.0,115.7
+Maruti Model-7,Maruti,2012,185910,9746,Diesel,Trustmark Dealer,Manual,Second Owner,25.5,1248.0,96.0
+Kia Model-9,Kia,2022,707928,73535,Diesel,Individual,Automatic,First Owner,10.7,1248.0,74.9
+Honda Model-2,Honda,2022,747810,70350,Diesel,Dealer,Automatic,Second Owner,21.9,796.0,63.5
+Honda Model-6,Honda,2018,565226,186417,Diesel,Dealer,Automatic,First Owner,13.7,1197.0,63.5
+Maruti Model-3,Maruti,2019,347321,185292,Petrol,Individual,Automatic,Third Owner,16.9,1398.0,72.1
+Ford Model-5,Ford,2010,50000,86131,Petrol,Individual,Manual,First Owner,17.0,1398.0,105.8
+Renault Model-9,Renault,2015,195925,27063,Petrol,Individual,Manual,Second Owner,19.4,998.0,77.7
+Mahindra Model-3,Mahindra,2017,281076,122116,Petrol,Dealer,Manual,First Owner,16.7,1248.0,65.8
+Renault Model-1,Renault,2005,50000,93913,Petrol,Trustmark Dealer,Manual,First Owner,12.1,796.0,42.5
+Volkswagen Model-5,Volkswagen,2010,199312,83946,Petrol,Individual,Manual,First Owner,12.9,2179.0,111.1
+Mahindra Model-1,Mahindra,2013,50000,182043,Petrol,Trustmark Dealer,Manual,Third Owner,10.7,796.0,42.3
+Volkswagen Model-8,Volkswagen,2012,165818,139670,Petrol,Dealer,Manual,Second Owner,19.4,1498.0,84.3
+Kia Model-7,Kia,2015,482038,15564,Diesel,Dealer,Automatic,Third Owner,29.1,1582.0,125.1
+Hyundai Model-2,Hyundai,2023,675548,54725,CNG,Dealer,Automatic,First Owner,12.3,1197.0,83.8
+Maruti Model-9,Maruti,2013,213019,91134,Petrol,Dealer,Automatic,First Owner,28.9,796.0,58.4
+Mahindra Model-5,Mahindra,2021,844893,110940,Electric,Individual,Automatic,First Owner,24.7,1582.0,115.9
+Mahindra Model-7,Mahindra,2016,97260,196012,Petrol,Dealer,Manual,Third Owner,22.7,1197.0,79.1
+Kia Model-4,Kia,2018,658018,67085,Petrol,Individual,Automatic,First Owner,22.9,2494.0,184.4
+Ford Model-1,Ford,2019,326829,22862,Petrol,Trustmark Dealer,Manual,Third Owner,26.5,1498.0,101.7
+Honda Model-8,Honda,2020,642981,15265,Petrol,Trustmark Dealer,Automatic,Third Owner,12.1,1498.0,89.0
+Kia Model-1,Kia,2005,56441,145777,Diesel,Individual,Manual,Third Owner,20.1,1248.0,83.4
+Tata Model-3,Tata,2014,372308,191351,Diesel,Individual,Automatic,Second Owner,23.9,1498.0,98.9
+Honda Model-6,Honda,2012,484430,67471,Petrol,Dealer,Manual,Second Owner,21.7,2494.0,186.3
+Maruti Model-8,Maruti,2022,337268,96080,Petrol,Individual,Manual,Second Owner,26.7,1248.0,99.2
+Honda Model-8,Honda,2005,153439,199051,Petrol,Trustmark Dealer,Automatic,First Owner,11.4,1968.0,122.7
+Ford Model-2,Ford,2006,122227,60828,Petrol,Individual,Manual,Second Owner,23.8,2179.0,158.9
+Honda Model-9,Honda,2005,121095,121884,Petrol,Individual,Automatic,First Owner,20.7,998.0,52.9
+Maruti Model-4,Maruti,2005,50000,113007,Petrol,Trustmark Dealer,Automatic,First Owner,17.6,1582.0,116.0
+Ford Model-4,Ford,2013,494964,51104,Diesel,Dealer,Automatic,First Owner,16.8,2179.0,133.2
+Renault Model-2,Renault,2017,512392,45934,CNG,Dealer,Automatic,First Owner,22.4,2179.0,111.5
+Mahindra Model-1,Mahindra,2005,50000,119420,Petrol,Individual,Automatic,First Owner,27.8,1398.0,85.1
+Mahindra Model-7,Mahindra,2017,187071,11050,CNG,Dealer,Manual,First Owner,19.9,796.0,54.4
+Volkswagen Model-3,Volkswagen,2011,178128,180024,Petrol,Dealer,Automatic,Second Owner,26.5,1498.0,80.3
+Renault Model-4,Renault,2006,92930,13484,Petrol,Dealer,Automatic,First Owner,18.0,,153.0
+Renault Model-9,Renault,2010,51186,67648,Petrol,Dealer,Automatic,Second Owner,12.0,796.0,41.7
+Honda Model-6,Honda,2011,223376,64945,Diesel,Dealer,Manual,First Owner,11.2,998.0,
+Mahindra Model-1,Mahindra,2018,645805,189750,Electric,Individual,Automatic,Second Owner,11.0,796.0,56.7
+Maruti Model-9,Maruti,2022,585212,36323,Diesel,Individual,Automatic,Second Owner,,1398.0,83.7
+Toyota Model-9,Toyota,2019,547356,91332,Petrol,Dealer,Automatic,Second Owner,16.7,998.0,61.6
+Toyota Model-5,Toyota,2006,288576,99605,Diesel,Individual,Manual,Second Owner,24.4,2494.0,180.1
+Ford Model-8,Ford,2014,315818,171433,Petrol,Dealer,Manual,First Owner,24.9,2494.0,169.7
+Mahindra Model-7,Mahindra,2016,235416,15315,CNG,Individual,Manual,Second Owner,11.0,1248.0,87.5
+Mahindra Model-8,Mahindra,2021,337655,52968,Petrol,Dealer,Automatic,First Owner,14.4,796.0,49.1
+Toyota Model-9,Toyota,2012,374263,162591,Petrol,Dealer,Automatic,First Owner,15.5,1582.0,102.3
+Mahindra Model-2,Mahindra,2015,414976,14107,Diesel,Individual,Manual,Second Owner,21.0,1968.0,156.8
+Honda Model-5,Honda,2007,172158,60781,Diesel,Individual,Manual,First Owner,12.9,1398.0,78.9
+Tata Model-8,Tata,2010,50000,8869,Petrol,Individual,Manual,Second Owner,12.7,998.0,62.4
+Hyundai Model-3,Hyundai,2013,398478,85983,Diesel,Dealer,Manual,Second Owner,28.9,1968.0,115.6
+Renault Model-6,Renault,2010,54858,163442,Petrol,Dealer,Automatic,First Owner,26.1,796.0,58.1
+Volkswagen Model-6,Volkswagen,2013,236098,198767,Diesel,Individual,Automatic,First Owner,13.6,1582.0,115.4
+Ford Model-7,Ford,2011,50000,196494,Diesel,Dealer,Manual,First Owner,18.1,796.0,46.8
+Tata Model-3,Tata,2013,228199,12971,Diesel,Individual,Manual,Third Owner,17.1,1498.0,78.6
+Toyota Model-8,Toyota,2022,692901,101805,Diesel,Dealer,Manual,Second Owner,25.8,1498.0,75.4
+Renault Model-8,Renault,2016,372603,30651,Petrol,Trustmark Dealer,Automatic,First Owner,20.2,1398.0,87.8
+Mahindra Model-9,Mahindra,2012,50000,61974,Petrol,Individual,Manual,First Owner,12.6,998.0,62.2
+Volkswagen Model-8,Volkswagen,2012,104294,28446,Diesel,Dealer,Manual,Second Owner,24.8,998.0,79.5
+Mahindra Model-3,Mahindra,2022,465475,174180,Petrol,Individual,Manual,Third Owner,17.9,2179.0,139.7
+Maruti Model-6,Maruti,2019,556555,8823,Petrol,Individual,Automatic,First Owner,15.3,1398.0,80.7
+Maruti Model-9,Maruti,2011,96853,149526,Petrol,Individual,Automatic,First Owner,17.5,1398.0,107.3
+Volkswagen Model-1,Volkswagen,2015,401913,140004,Petrol,Individual,Automatic,Third Owner,20.0,1582.0,102.4
+Volkswagen Model-3,Volkswagen,2020,398567,146292,Diesel,Dealer,Manual,First Owner,16.9,1498.0,101.8
+Toyota Model-2,Toyota,2008,134986,72965,Petrol,Individual,Manual,First Owner,14.8,998.0,52.8
+Volkswagen Model-8,Volkswagen,2010,50000,164280,Diesel,Dealer,Manual,Fourth & Above Owner,18.0,796.0,48.9
+Honda Model-6,Honda,2007,223381,15510,Petrol,Individual,Automatic,Second Owner,10.4,1398.0,109.5
+Mahindra Model-8,Mahindra,2013,50000,180117,Petrol,Individual,Manual,First Owner,25.4,1248.0,84.5
+Tata Model-2,Tata,2014,53960,146609,Petrol,Dealer,Manual,First Owner,13.4,1197.0,72.2
+Kia Model-6,Kia,2018,443786,110935,Petrol,Trustmark Dealer,Automatic,First Owner,10.9,998.0,68.6
+Volkswagen Model-7,Volkswagen,2015,466682,74134,Petrol,Individual,Automatic,First Owner,23.1,2494.0,192.8
+Ford Model-8,Ford,2022,523612,77254,Diesel,Trustmark Dealer,Manual,Third Owner,25.5,998.0,58.1
+Maruti Model-9,Maruti,2016,113974,149854,Petrol,Dealer,Manual,First Owner,26.3,1248.0,81.3
+Honda Model-5,Honda,2016,384944,119780,Diesel,Dealer,Manual,Second Owner,19.9,998.0,78.6
+Renault Model-3,Renault,2017,344320,130544,Petrol,Dealer,Automatic,Third Owner,14.1,1248.0,68.9
+Kia Model-2,Kia,2017,420740,70587,Petrol,Individual,Automatic,First Owner,24.7,1197.0,85.7
+Tata Model-8,Tata,2023,667572,87238,Diesel,Individual,Manual,First Owner,24.0,2179.0,149.1
+Kia Model-1,Kia,2023,567023,80720,Petrol,Dealer,Manual,Second Owner,14.9,1582.0,111.4
+Volkswagen Model-6,Volkswagen,2018,253428,83004,Petrol,Individual,Automatic,Third Owner,28.1,1197.0,72.5
+Toyota Model-2,Toyota,2008,454656,27072,Petrol,Trustmark Dealer,Automatic,Third Owner,12.1,,116.9
+Maruti Model-3,Maruti,2017,317995,86015,Petrol,Individual,Manual,First Owner,29.7,2179.0,153.7
+Maruti Model-8,Maruti,2012,166038,77746,Diesel,Individual,Manual,Second Owner,27.2,1582.0,89.3
+Renault Model-1,Renault,2023,438208,181774,Petrol,Dealer,Manual,Second Owner,23.8,1498.0,93.8
+Toyota Model-6,Toyota,2016,456211,107260,Diesel,Individual,Manual,Third Owner,28.8,1248.0,69.4
+Mahindra Model-3,Mahindra,2022,544524,142129,CNG,Dealer,Automatic,First Owner,24.4,1398.0,70.2
+Hyundai Model-6,Hyundai,2010,389078,133259,Petrol,Dealer,Automatic,Second Owner,13.8,1968.0,155.7
+Honda Model-3,Honda,2022,639345,35916,CNG,Trustmark Dealer,Automatic,Third Owner,18.8,1197.0,75.4
+Maruti Model-8,Maruti,2023,443229,32268,Petrol,Dealer,Manual,First Owner,11.4,998.0,78.9
+Ford Model-5,Ford,2009,421751,180050,Electric,Dealer,Automatic,First Owner,17.8,1197.0,64.9
+Maruti Model-4,Maruti,2013,304826,28259,Petrol,Dealer,Manual,First Owner,24.8,1582.0,107.0
+Kia Model-9,Kia,2007,155724,189655,Diesel,Trustmark Dealer,Manual,First Owner,17.7,1968.0,110.3
+Maruti Model-5,Maruti,2014,128504,84400,Petrol,Individual,Manual,First Owner,16.6,796.0,58.7
+Maruti Model-4,Maruti,2023,529843,39293,Petrol,Individual,Manual,Third Owner,21.9,1582.0,116.3
+Hyundai Model-8,Hyundai,2007,374363,116581,Diesel,Individual,Automatic,First Owner,27.4,2179.0,116.3
+Hyundai Model-8,Hyundai,2019,470001,12043,Diesel,Individual,Manual,First Owner,11.0,1197.0,92.6
+Tata Model-8,Tata,2005,50000,186502,Petrol,Dealer,Manual,Second Owner,17.7,1197.0,66.8
+Mahindra Model-4,Mahindra,2011,50000,112009,Petrol,Dealer,Manual,First Owner,13.2,1968.0,134.6
+Ford Model-1,Ford,2016,316474,43893,Diesel,Dealer,Manual,First Owner,23.9,1248.0,
+Maruti Model-2,Maruti,2021,514323,176714,Diesel,Individual,Manual,Second Owner,12.1,1968.0,150.5
+Maruti Model-4,Maruti,2009,382904,166940,Electric,Dealer,Manual,Third Owner,23.3,1398.0,110.0
+Honda Model-2,Honda,2008,185230,31309,Diesel,Individual,Automatic,Second Owner,15.7,1197.0,72.2
+Hyundai Model-3,Hyundai,2016,669776,28284,Electric,Dealer,Manual,Second Owner,14.0,1248.0,66.4
+Ford Model-9,Ford,2022,403894,131801,Diesel,Dealer,Manual,First Owner,28.7,1248.0,69.5
+Renault Model-9,Renault,2021,460653,118259,Petrol,Individual,Manual,Third Owner,10.4,1968.0,127.9
+Tata Model-9,Tata,2023,576264,105804,Petrol,Individual,Automatic,First Owner,18.8,1498.0,110.5
+Mahindra Model-7,Mahindra,2013,241788,74000,Diesel,Individual,Manual,Second Owner,10.4,1582.0,86.2
+Toyota Model-4,Toyota,2008,414022,89179,Diesel,Dealer,Manual,First Owner,19.7,2179.0,152.1
+Mahindra Model-1,Mahindra,2006,50000,198179,Petrol,Trustmark Dealer,Manual,Third Owner,20.0,1498.0,89.4
+Kia Model-3,Kia,2008,115037,70049,Petrol,Dealer,Manual,Second Owner,16.4,1197.0,72.1
+Maruti Model-8,Maruti,2006,346154,34265,Electric,Individual,Manual,Second Owner,12.6,1197.0,83.6
+Tata Model-4,Tata,2019,453987,28880,Petrol,Individual,Automatic,First Owner,17.5,1197.0,76.6
+Kia Model-2,Kia,2006,320208,89579,Petrol,Dealer,Automatic,First Owner,23.4,2494.0,185.5
+Ford Model-8,Ford,2008,50000,136327,Petrol,Dealer,Manual,Second Owner,,998.0,54.6
+Toyota Model-7,Toyota,2010,275272,137574,Petrol,Individual,Automatic,Second Owner,20.6,796.0,58.7
+Hyundai Model-9,Hyundai,2011,420471,70424,Petrol,Individual,Automatic,First Owner,21.8,2494.0,129.5
+Tata Model-2,Tata,2014,93832,75966,Petrol,Dealer,Manual,Fourth & Above Owner,14.0,796.0,44.4
+Tata Model-5,Tata,2023,406105,177438,Petrol,Individual,Manual,Third Owner,15.7,1248.0,87.0
+Maruti Model-6,Maruti,2023,418396,163497,Diesel,Individual,Manual,First Owner,13.2,1197.0,90.6
+Volkswagen Model-2,Volkswagen,2016,229963,188400,Petrol,Individual,Manual,Third Owner,15.0,1398.0,80.5
+Tata Model-2,Tata,2007,299753,72396,Diesel,Dealer,Automatic,Second Owner,14.5,2179.0,130.3
+Honda Model-4,Honda,2017,499729,76694,CNG,Trustmark Dealer,Automatic,First Owner,20.4,1968.0,130.1
+Toyota Model-8,Toyota,2022,830894,141878,Petrol,Trustmark Dealer,Automatic,First Owner,21.3,2179.0,122.8
+Toyota Model-5,Toyota,2012,518345,22106,Diesel,Dealer,Automatic,Second Owner,28.9,1398.0,103.9
+Honda Model-9,Honda,2019,591193,61731,Petrol,Dealer,Manual,Second Owner,13.9,1968.0,144.1
+Renault Model-4,Renault,2005,50000,80010,CNG,Individual,Manual,First Owner,22.8,1248.0,67.8
+Honda Model-3,Honda,2007,260658,37599,Petrol,Dealer,Automatic,Second Owner,26.3,1398.0,89.4
+Honda Model-8,Honda,2012,394649,76326,Diesel,Individual,Manual,Second Owner,21.2,1197.0,87.7
+Toyota Model-1,Toyota,2008,380411,80706,Diesel,Dealer,Automatic,Second Owner,15.1,1398.0,84.0
+Mahindra Model-9,Mahindra,2020,503788,14004,Petrol,Individual,Automatic,First Owner,15.3,1197.0,82.6
+Toyota Model-4,Toyota,2014,509938,120018,Petrol,Individual,Automatic,Third Owner,10.8,1398.0,72.0
+Volkswagen Model-9,Volkswagen,2016,371114,187436,Diesel,Individual,Automatic,First Owner,16.1,1398.0,95.4
+Maruti Model-8,Maruti,2018,448242,30792,Diesel,Individual,Manual,First Owner,24.9,1498.0,81.8
+Kia Model-3,Kia,2018,627293,59645,Petrol,Individual,Automatic,First Owner,11.0,2179.0,163.2
+Mahindra Model-3,Mahindra,2006,52155,12232,Diesel,Individual,Automatic,First Owner,14.4,796.0,48.3
+Hyundai Model-9,Hyundai,2009,228592,59766,Petrol,Trustmark Dealer,Manual,Third Owner,24.1,2494.0,145.8
+Kia Model-3,Kia,2009,343969,125601,Diesel,Individual,Automatic,First Owner,25.7,1498.0,112.7
+Maruti Model-4,Maruti,2010,50000,86588,Petrol,Dealer,Manual,Second Owner,19.1,796.0,41.0
+Volkswagen Model-9,Volkswagen,2017,401356,184614,CNG,Trustmark Dealer,Automatic,First Owner,24.0,1498.0,92.7
+Volkswagen Model-4,Volkswagen,2013,153800,10913,Petrol,Trustmark Dealer,Manual,First Owner,17.8,998.0,61.0
+Hyundai Model-3,Hyundai,2019,472257,117406,Petrol,Dealer,Manual,Fourth & Above Owner,13.2,1968.0,115.2
+Mahindra Model-7,Mahindra,2018,181294,118693,Petrol,Dealer,Manual,Second Owner,18.0,1197.0,92.6
+Renault Model-6,Renault,2011,376518,98449,Petrol,Individual,Automatic,First Owner,,,180.9
+Honda Model-1,Honda,2006,182454,15567,Petrol,Individual,Manual,Second Owner,29.0,1498.0,77.8
+Mahindra Model-8,Mahindra,2011,150769,43379,Petrol,Individual,Manual,First Owner,11.4,1498.0,107.0
+Renault Model-1,Renault,2010,198764,5319,Diesel,Dealer,Manual,First Owner,20.1,1248.0,82.1
+Volkswagen Model-4,Volkswagen,2021,481603,95005,Petrol,Dealer,Automatic,Second Owner,16.6,1398.0,107.7
+Toyota Model-6,Toyota,2006,50000,115990,Petrol,Individual,Manual,Second Owner,20.2,998.0,59.3
+Maruti Model-6,Maruti,2007,122359,9791,Petrol,Individual,Manual,First Owner,10.5,2494.0,167.7
+Hyundai Model-7,Hyundai,2009,373104,136401,Petrol,Dealer,Automatic,Third Owner,16.3,2494.0,162.2
+Maruti Model-5,Maruti,2009,108254,66032,Petrol,Individual,Manual,Second Owner,26.4,1968.0,127.3
+Ford Model-5,Ford,2005,144358,180150,Petrol,Dealer,Automatic,First Owner,21.1,2494.0,158.8
+Ford Model-4,Ford,2012,124004,93662,Petrol,Dealer,Manual,Second Owner,19.0,1582.0,88.9
+Mahindra Model-6,Mahindra,2016,534268,26300,Petrol,Dealer,Automatic,Second Owner,15.7,2494.0,181.2
+Volkswagen Model-7,Volkswagen,2008,50000,80700,Petrol,Dealer,Manual,Second Owner,16.0,1498.0,95.2
+Volkswagen Model-1,Volkswagen,2017,360872,187017,Diesel,Trustmark Dealer,Manual,First Owner,17.7,1582.0,124.6
+Honda Model-9,Honda,2019,512921,60609,Petrol,Dealer,Automatic,Second Owner,26.7,796.0,46.0
+Honda Model-8,Honda,2015,282660,196634,Petrol,Dealer,Manual,First Owner,29.3,1398.0,98.5
+Honda Model-7,Honda,2014,822406,95045,Electric,Dealer,Automatic,Third Owner,18.8,1582.0,123.7
+Toyota Model-9,Toyota,2007,50000,66901,Petrol,Individual,Manual,Second Owner,17.9,796.0,55.6
+Kia Model-3,Kia,2018,529746,10703,Diesel,Individual,Manual,First Owner,26.9,998.0,76.0
+Tata Model-4,Tata,2020,500524,68115,Petrol,Individual,Manual,Second Owner,18.5,2179.0,
+Kia Model-7,Kia,2014,402016,32676,Diesel,Individual,Automatic,Third Owner,21.0,1197.0,72.8
+Maruti Model-6,Maruti,2014,243966,197782,Diesel,Dealer,Manual,Third Owner,14.6,1498.0,101.9
+Kia Model-2,Kia,2016,365349,196149,Petrol,Dealer,Manual,First Owner,24.9,1582.0,86.5
+Toyota Model-2,Toyota,2013,839902,126332,Electric,Individual,Manual,First Owner,20.6,2179.0,144.0
+Maruti Model-7,Maruti,2005,50000,181512,Petrol,Individual,Manual,Second Owner,26.2,1398.0,79.6
+Kia Model-9,Kia,2009,81538,172995,Petrol,Trustmark Dealer,Manual,First Owner,25.6,1248.0,90.2
+Toyota Model-9,Toyota,2012,401457,34802,Diesel,Individual,Automatic,Third Owner,14.3,998.0,65.7
+Tata Model-7,Tata,2015,260142,95331,Diesel,Dealer,Manual,First Owner,24.3,1197.0,74.6
+Kia Model-8,Kia,2016,422456,198976,Petrol,Dealer,Automatic,First Owner,26.0,1398.0,81.2
+Toyota Model-3,Toyota,2005,50000,196234,Petrol,Dealer,Manual,First Owner,16.9,998.0,79.8
+Honda Model-1,Honda,2015,450984,129786,Petrol,Individual,Automatic,First Owner,13.5,1248.0,65.1
+Volkswagen Model-7,Volkswagen,2009,50000,70169,Petrol,Individual,Automatic,Second Owner,10.1,796.0,40.8
+Honda Model-8,Honda,2019,580154,73147,Diesel,Individual,Manual,First Owner,19.0,1248.0,70.5
+Volkswagen Model-2,Volkswagen,2009,149856,27075,Petrol,Dealer,Automatic,First Owner,17.0,1582.0,125.2
+Hyundai Model-9,Hyundai,2016,246795,87015,Petrol,Dealer,Manual,First Owner,21.1,1197.0,95.0
+Hyundai Model-4,Hyundai,2009,431256,14304,Petrol,Individual,Automatic,Second Owner,13.8,2494.0,173.7
+Hyundai Model-9,Hyundai,2021,679423,134851,Petrol,Dealer,Automatic,First Owner,27.2,1968.0,150.4
+Tata Model-3,Tata,2021,380031,125729,Petrol,Dealer,Manual,Second Owner,15.2,1498.0,84.5
+Honda Model-8,Honda,2016,445256,64622,Diesel,Individual,Manual,Second Owner,14.5,1498.0,118.6
+Volkswagen Model-2,Volkswagen,2019,614488,59215,Electric,Dealer,Manual,Second Owner,19.6,796.0,43.2
+Toyota Model-3,Toyota,2019,543561,78973,Diesel,Dealer,Manual,Third Owner,20.0,1398.0,74.1
+Maruti Model-1,Maruti,2010,50000,113654,Petrol,Individual,Manual,Third Owner,14.3,1197.0,63.9
+Toyota Model-5,Toyota,2016,613554,148593,CNG,Individual,Manual,Third Owner,15.4,2494.0,167.6
+Maruti Model-4,Maruti,2022,424672,29028,Diesel,Dealer,Manual,First Owner,13.4,796.0,58.4
+Ford Model-1,Ford,2018,636006,44328,Diesel,Trustmark Dealer,Automatic,First Owner,24.4,1968.0,120.0
+Toyota Model-9,Toyota,2006,253919,32301,Petrol,Dealer,Manual,First Owner,25.4,1582.0,125.5
+Kia Model-6,Kia,2013,276391,43015,Petrol,Dealer,Manual,Third Owner,19.2,1582.0,99.7
+Kia Model-6,Kia,2009,433848,41845,Petrol,Dealer,Automatic,Fourth & Above Owner,24.3,2494.0,136.0
+Mahindra Model-2,Mahindra,2005,166750,91818,Petrol,Individual,Manual,Third Owner,24.7,2494.0,159.6
+Honda Model-7,Honda,2007,345620,81394,Petrol,Dealer,Manual,First Owner,12.8,2494.0,175.5
+Maruti Model-9,Maruti,2010,50000,180231,Petrol,Dealer,Manual,Third Owner,29.3,1248.0,93.6
+Maruti Model-6,Maruti,2009,189700,48714,Petrol,Individual,Automatic,First Owner,26.4,1498.0,95.5
+Honda Model-8,Honda,2009,484016,85722,Diesel,Dealer,Automatic,First Owner,14.1,2179.0,147.8
+Tata Model-5,Tata,2005,50000,30230,Petrol,Dealer,Manual,First Owner,13.7,1197.0,69.5
+Mahindra Model-2,Mahindra,2021,570824,97554,Petrol,Individual,Automatic,First Owner,12.5,2179.0,151.2
+Tata Model-4,Tata,2023,788088,54262,Electric,Trustmark Dealer,Manual,Second Owner,12.8,1248.0,99.3
+Tata Model-1,Tata,2018,392535,46722,CNG,Individual,Automatic,First Owner,25.0,1398.0,72.0
+Tata Model-1,Tata,2016,377488,182431,Diesel,Individual,Automatic,First Owner,19.4,1582.0,121.2
+Honda Model-6,Honda,2014,901568,67796,Electric,Individual,Automatic,Second Owner,25.7,1498.0,100.2
+Tata Model-2,Tata,2022,466924,176231,Petrol,Dealer,Manual,Third Owner,24.9,2494.0,143.6
+Kia Model-6,Kia,2015,768043,92052,Electric,Dealer,Manual,Second Owner,22.1,1968.0,154.8
+Hyundai Model-1,Hyundai,2006,50000,105808,Petrol,Individual,Manual,First Owner,23.7,1968.0,126.9
+Ford Model-3,Ford,2022,634900,141311,Petrol,Dealer,Automatic,Third Owner,10.4,1968.0,118.0
+Maruti Model-9,Maruti,2011,104626,96951,Petrol,Individual,Manual,Third Owner,16.2,1197.0,66.4
+Maruti Model-2,Maruti,2019,599803,55886,Petrol,Dealer,Automatic,First Owner,22.8,2494.0,143.0
+Ford Model-8,Ford,2015,305590,108424,Petrol,Dealer,Automatic,Second Owner,10.2,1498.0,112.3
+Honda Model-6,Honda,2022,648327,163267,Diesel,Individual,Manual,First Owner,10.7,1582.0,108.3
+Toyota Model-6,Toyota,2016,805725,109697,Diesel,Trustmark Dealer,Automatic,First Owner,27.0,2179.0,168.6
+Honda Model-7,Honda,2010,573881,101299,Diesel,Individual,Automatic,Second Owner,23.7,2494.0,142.1
+Maruti Model-5,Maruti,2017,463849,170746,Petrol,Individual,Automatic,Third Owner,15.3,2494.0,133.8
+Maruti Model-4,Maruti,2020,409170,154177,Diesel,Dealer,Automatic,First Owner,23.8,1248.0,62.6
+Ford Model-6,Ford,2022,511038,165811,Diesel,Trustmark Dealer,Automatic,Third Owner,25.8,1398.0,91.2
+Tata Model-8,Tata,2014,214840,168041,Petrol,Individual,Manual,Third Owner,16.1,1968.0,157.3
+Honda Model-4,Honda,2012,366885,19497,Diesel,Individual,Automatic,Third Owner,10.7,796.0,56.4
+Volkswagen Model-5,Volkswagen,2022,405504,137888,Petrol,Individual,Manual,First Owner,28.7,1498.0,88.8
+Ford Model-7,Ford,2005,50000,123915,Petrol,Dealer,Automatic,Third Owner,16.9,1248.0,95.2
+Kia Model-6,Kia,2012,288283,97019,CNG,Individual,Automatic,First Owner,12.1,1398.0,102.7
+Maruti Model-4,Maruti,2010,50000,195326,Petrol,Dealer,Manual,Second Owner,19.8,1398.0,70.5
+Ford Model-4,Ford,2009,140809,114017,Petrol,Trustmark Dealer,Automatic,First Owner,25.4,998.0,74.4
+Honda Model-4,Honda,2019,602456,74385,CNG,Dealer,Manual,First Owner,14.4,1968.0,116.1
+Maruti Model-1,Maruti,2019,411149,110153,Diesel,Individual,Manual,Second Owner,15.4,998.0,54.4
+Toyota Model-5,Toyota,2006,154784,38826,Petrol,Individual,Manual,First Owner,14.9,1248.0,70.9
+Ford Model-8,Ford,2005,50000,115034,Petrol,Individual,Automatic,First Owner,29.8,1398.0,89.6
+Mahindra Model-7,Mahindra,2015,235848,199437,Petrol,Trustmark Dealer,Automatic,First Owner,13.9,796.0,49.9
+Maruti Model-5,Maruti,2014,378425,89242,Diesel,Individual,Automatic,Second Owner,21.5,1498.0,87.9
+Honda Model-3,Honda,2022,486709,128066,Petrol,Individual,Manual,First Owner,28.5,998.0,55.1
+Hyundai Model-1,Hyundai,2022,640008,55100,Petrol,Dealer,Automatic,Third Owner,12.9,1398.0,101.9
+Volkswagen Model-7,Volkswagen,2021,742269,130170,Electric,Individual,Automatic,First Owner,29.4,1498.0,119.4
+Renault Model-3,Renault,2012,245221,140431,Petrol,Dealer,Manual,First Owner,28.9,1968.0,144.3
+Tata Model-4,Tata,2019,450797,101205,Petrol,Individual,Manual,First Owner,27.7,2179.0,128.3
+Renault Model-5,Renault,2012,172286,17809,Petrol,Dealer,Manual,First Owner,14.3,1498.0,85.9
+Honda Model-8,Honda,2021,731886,69450,Diesel,Trustmark Dealer,Automatic,First Owner,22.7,1398.0,79.0
+Kia Model-7,Kia,2016,473657,43428,Petrol,Dealer,Automatic,First Owner,25.2,1248.0,67.5
+Kia Model-9,Kia,2012,260941,77790,Petrol,Trustmark Dealer,Automatic,Fourth & Above Owner,29.7,998.0,66.4
+Hyundai Model-3,Hyundai,2018,422465,116126,Diesel,Individual,Manual,Second Owner,13.6,998.0,68.0
+Tata Model-1,Tata,2008,64284,95321,Petrol,Dealer,Automatic,First Owner,25.3,1582.0,112.6
+Mahindra Model-1,Mahindra,2005,50000,7093,Petrol,Dealer,Manual,First Owner,16.8,1398.0,98.4
+Hyundai Model-1,Hyundai,2005,70629,49498,Petrol,Dealer,Manual,Third Owner,13.5,1582.0,93.0
+Renault Model-2,Renault,2023,438841,121251,Petrol,Individual,Automatic,First Owner,,796.0,47.7
+Hyundai Model-2,Hyundai,2020,394950,45985,Petrol,Individual,Manual,First Owner,25.9,796.0,56.1
+Renault Model-7,Renault,2018,381628,37009,Petrol,Individual,Automatic,Second Owner,19.3,1398.0,84.6
+Maruti Model-9,Maruti,2020,214651,133515,Petrol,Individual,Manual,Second Owner,20.8,998.0,56.3
+Kia Model-8,Kia,2009,385676,22718,Petrol,Individual,Automatic,Second Owner,29.9,1968.0,120.5
+Maruti Model-4,Maruti,2013,252624,21705,Diesel,Dealer,Manual,First Owner,18.0,1197.0,69.6
+Volkswagen Model-2,Volkswagen,2006,139347,92618,Electric,Individual,Manual,First Owner,22.3,796.0,41.9
+Tata Model-3,Tata,2022,462002,67598,Diesel,Individual,Manual,Second Owner,17.3,998.0,74.8
+Mahindra Model-5,Mahindra,2010,185500,82878,CNG,Dealer,Manual,First Owner,17.9,2494.0,188.5
+Renault Model-9,Renault,2013,445840,17239,Petrol,Dealer,Automatic,Second Owner,,2494.0,141.1
+Mahindra Model-8,Mahindra,2005,274513,51622,Electric,Trustmark Dealer,Manual,Second Owner,28.8,1582.0,82.2
+Renault Model-3,Renault,2013,246286,51665,Petrol,Dealer,Automatic,First Owner,20.8,1498.0,108.1
+Honda Model-9,Honda,2020,1174869,37274,Electric,Individual,Automatic,Third Owner,25.4,1968.0,110.9
+Hyundai Model-3,Hyundai,2017,755197,147491,Electric,Dealer,Manual,Third Owner,11.8,1582.0,97.8
+Volkswagen Model-8,Volkswagen,2013,348277,113368,Diesel,Dealer,Manual,Second Owner,14.2,2494.0,129.5
+Kia Model-1,Kia,2017,943838,151075,Electric,Individual,Automatic,First Owner,20.0,1968.0,111.8
+Renault Model-4,Renault,2013,290541,166938,Diesel,Dealer,Automatic,First Owner,10.4,1197.0,88.3
+Mahindra Model-4,Mahindra,2015,317694,158060,Petrol,Trustmark Dealer,Automatic,First Owner,15.1,1498.0,111.0
+Volkswagen Model-6,Volkswagen,2008,50000,191966,Petrol,Individual,Manual,First Owner,20.3,1582.0,88.9
+Toyota Model-2,Toyota,2006,531966,113563,Diesel,Individual,Automatic,Fourth & Above Owner,10.3,2494.0,149.8
+Toyota Model-7,Toyota,2010,177050,141746,Petrol,Individual,Manual,First Owner,15.3,796.0,43.0
+Maruti Model-5,Maruti,2018,411017,98103,Diesel,Individual,Automatic,First Owner,20.3,796.0,41.6
+Kia Model-6,Kia,2008,664307,71446,Electric,Individual,Automatic,First Owner,21.5,1582.0,126.2
+Honda Model-6,Honda,2010,225380,34072,Petrol,Dealer,Manual,Second Owner,28.5,1197.0,83.4
+Mahindra Model-6,Mahindra,2023,525904,38717,Diesel,Individual,Manual,First Owner,22.9,1197.0,79.3
+Hyundai Model-8,Hyundai,2010,161378,162723,CNG,Trustmark Dealer,Manual,First Owner,18.3,1398.0,102.0
+Hyundai Model-4,Hyundai,2006,68577,122202,CNG,Dealer,Manual,First Owner,28.6,1498.0,112.7
+Mahindra Model-8,Mahindra,2022,768605,180363,Electric,Dealer,Automatic,Third Owner,25.7,998.0,74.1
+Tata Model-9,Tata,2017,151557,127389,Petrol,Dealer,Manual,First Owner,14.0,1197.0,60.4
+Honda Model-4,Honda,2013,652375,114525,Electric,Individual,Manual,Third Owner,12.6,1498.0,83.3
+Volkswagen Model-1,Volkswagen,2023,478645,199422,Diesel,Dealer,Manual,Third Owner,23.5,1197.0,83.4
+Renault Model-3,Renault,2017,336061,9646,Petrol,Dealer,Automatic,First Owner,21.2,1398.0,85.7
+Tata Model-1,Tata,2015,474231,44713,Petrol,Dealer,Automatic,Second Owner,25.8,2179.0,173.2
+Renault Model-7,Renault,2005,50000,72936,Diesel,Dealer,Manual,First Owner,24.8,1197.0,83.7
+Renault Model-1,Renault,2011,102630,180403,Petrol,Individual,Manual,Fourth & Above Owner,22.5,1498.0,117.9
+Tata Model-4,Tata,2019,555124,27185,Diesel,Trustmark Dealer,Automatic,Second Owner,29.7,1398.0,78.3
+Maruti Model-1,Maruti,2005,50000,89263,Diesel,Individual,Automatic,First Owner,20.7,1398.0,106.1
+Toyota Model-2,Toyota,2016,408178,57107,Petrol,Trustmark Dealer,Manual,First Owner,12.3,1498.0,89.3
+Renault Model-1,Renault,2011,144318,22563,Diesel,Trustmark Dealer,Manual,First Owner,26.6,1498.0,119.4
+Tata Model-5,Tata,2019,284638,75729,Diesel,Individual,Manual,Fourth & Above Owner,15.0,796.0,43.6
+Tata Model-7,Tata,2023,577354,20701,Petrol,Dealer,Manual,First Owner,25.5,2179.0,142.7
+Ford Model-3,Ford,2005,50000,184289,Petrol,Individual,Manual,Second Owner,29.1,1398.0,103.2
+Maruti Model-8,Maruti,2021,432592,180682,Petrol,Individual,Automatic,First Owner,23.9,796.0,50.1
+Kia Model-5,Kia,2021,465834,186203,Petrol,Dealer,Manual,Third Owner,21.9,1968.0,126.0
+Ford Model-5,Ford,2007,147939,133331,CNG,Dealer,Automatic,First Owner,19.2,1582.0,125.9
+Ford Model-5,Ford,2016,273817,165482,Petrol,Trustmark Dealer,Manual,Second Owner,17.3,1582.0,99.3
+Mahindra Model-8,Mahindra,2010,282475,104280,Diesel,Dealer,Automatic,First Owner,17.1,1398.0,95.2
+Toyota Model-2,Toyota,2015,337318,194787,Petrol,Dealer,Automatic,Second Owner,22.7,796.0,41.1
+Tata Model-2,Tata,2007,112140,43665,Petrol,Dealer,Manual,First Owner,25.0,2179.0,164.0
+Toyota Model-8,Toyota,2012,472502,20957,Diesel,Trustmark Dealer,Manual,First Owner,23.6,2179.0,151.3
+Honda Model-9,Honda,2018,718645,184199,Diesel,Individual,Automatic,First Owner,14.0,1968.0,122.3
+Mahindra Model-2,Mahindra,2018,226170,199661,Petrol,Trustmark Dealer,Manual,Second Owner,19.9,1398.0,70.6
+Kia Model-4,Kia,2014,253579,51008,Petrol,Individual,Manual,First Owner,25.8,1197.0,81.1
+Toyota Model-8,Toyota,2006,160552,66920,Petrol,Dealer,Manual,Second Owner,19.5,1968.0,99.1
+Hyundai Model-2,Hyundai,2018,251051,168947,Petrol,Individual,Automatic,First Owner,20.7,796.0,39.8
+Renault Model-4,Renault,2013,118208,118828,Diesel,Individual,Manual,Third Owner,25.4,1197.0,82.0
+Honda Model-1,Honda,2007,288513,128852,Petrol,Individual,Automatic,Third Owner,23.2,1582.0,88.1
+Maruti Model-2,Maruti,2012,50000,137698,Petrol,Dealer,Manual,Second Owner,18.2,1248.0,69.6
+Kia Model-7,Kia,2020,600926,95815,Petrol,Individual,Automatic,First Owner,27.9,1582.0,110.1
+Honda Model-1,Honda,2006,52530,199894,CNG,Individual,Manual,First Owner,,1398.0,72.2
+Renault Model-1,Renault,2010,630126,169714,Electric,Dealer,Automatic,First Owner,29.9,1498.0,89.0
+Mahindra Model-2,Mahindra,2016,341894,43311,Petrol,Trustmark Dealer,Manual,First Owner,12.4,1582.0,86.2
+Renault Model-4,Renault,2009,356805,37356,Diesel,Individual,Automatic,Second Owner,10.3,2494.0,168.1
+Ford Model-7,Ford,2006,50000,8809,Petrol,Individual,Automatic,Second Owner,27.8,1582.0,110.5
+Renault Model-4,Renault,2020,445559,179443,Petrol,Individual,Manual,Third Owner,14.9,1582.0,113.3
+Ford Model-5,Ford,2009,260812,39875,Diesel,Individual,Manual,First Owner,24.6,1582.0,91.2
+Mahindra Model-4,Mahindra,2019,389490,14465,CNG,Dealer,Manual,Second Owner,26.2,1582.0,83.3
+Volkswagen Model-4,Volkswagen,2016,536603,78844,Electric,Dealer,Manual,First Owner,27.2,1197.0,62.7
+Ford Model-9,Ford,2008,201766,91889,Diesel,Dealer,Automatic,Second Owner,,1197.0,75.2
+Maruti Model-6,Maruti,2019,371775,20250,Petrol,Individual,Manual,First Owner,15.9,1582.0,124.0
+Renault Model-3,Renault,2015,228539,51023,Diesel,Dealer,Manual,First Owner,24.2,998.0,56.4
+Renault Model-6,Renault,2020,441247,106350,Petrol,Dealer,Automatic,First Owner,12.3,998.0,57.6
+Maruti Model-7,Maruti,2010,64920,182696,Diesel,Dealer,Manual,Second Owner,18.1,1197.0,63.5
+Hyundai Model-7,Hyundai,2018,337195,21427,Petrol,Dealer,Manual,Third Owner,27.0,1248.0,85.1
+Tata Model-8,Tata,2022,443788,169348,Diesel,Dealer,Manual,First Owner,17.4,1498.0,105.5
+Volkswagen Model-4,Volkswagen,2016,469936,76643,Petrol,Dealer,Automatic,First Owner,21.8,1968.0,136.4
+Kia Model-1,Kia,2015,599857,139511,Petrol,Individual,Automatic,First Owner,20.1,2494.0,189.1
+Ford Model-6,Ford,2017,555364,83672,CNG,Trustmark Dealer,Automatic,Second Owner,,2494.0,161.1
+Maruti Model-8,Maruti,2015,302821,22300,Petrol,Dealer,Manual,First Owner,29.5,1582.0,85.5
+Mahindra Model-5,Mahindra,2020,436469,65289,Petrol,Dealer,Automatic,Second Owner,11.1,1248.0,73.2
+Ford Model-3,Ford,2019,232006,153254,Petrol,Individual,Manual,Fourth & Above Owner,21.5,998.0,69.7
+Tata Model-4,Tata,2019,50000,186984,Petrol,Dealer,Manual,Third Owner,27.3,998.0,68.3
+Mahindra Model-8,Mahindra,2008,50000,162981,Petrol,Dealer,Manual,First Owner,19.6,1248.0,82.3
+Honda Model-6,Honda,2015,430565,24659,Petrol,Individual,Manual,Third Owner,11.6,1498.0,
+Renault Model-5,Renault,2023,346292,167475,CNG,Individual,Manual,Second Owner,,1197.0,82.7
+Honda Model-9,Honda,2019,416559,169658,Petrol,Dealer,Manual,First Owner,16.6,1498.0,114.5
+Ford Model-3,Ford,2008,369947,15360,Electric,Dealer,Manual,Second Owner,13.1,1398.0,94.5
+Tata Model-7,Tata,2017,416656,26424,Diesel,Dealer,Manual,Third Owner,27.0,1398.0,102.6
+Volkswagen Model-9,Volkswagen,2023,515605,103035,Petrol,Individual,Automatic,First Owner,,998.0,57.3
+Ford Model-4,Ford,2006,149575,53791,Diesel,Dealer,Manual,First Owner,28.7,1968.0,138.4
+Maruti Model-3,Maruti,2018,293820,139137,Petrol,Individual,Automatic,First Owner,26.1,1398.0,107.7
+Toyota Model-1,Toyota,2008,233027,17300,Diesel,Individual,Manual,Second Owner,23.9,998.0,61.4
+Ford Model-9,Ford,2020,504109,38370,Petrol,Individual,Automatic,First Owner,10.1,1582.0,116.1
+Renault Model-1,Renault,2018,416716,32209,Petrol,Individual,Manual,Third Owner,18.6,2179.0,156.3
+Renault Model-2,Renault,2019,433085,25927,CNG,Individual,Manual,Second Owner,13.9,2179.0,112.8
+Ford Model-9,Ford,2007,50000,39579,CNG,Individual,Manual,Second Owner,28.2,796.0,53.7
+Mahindra Model-5,Mahindra,2012,332766,14032,CNG,Individual,Automatic,First Owner,13.5,1582.0,85.3
+Toyota Model-4,Toyota,2020,682080,98254,Petrol,Individual,Automatic,Second Owner,15.7,2179.0,172.2
+Maruti Model-9,Maruti,2014,351858,83413,Diesel,Dealer,Manual,First Owner,20.3,1498.0,111.4
+Ford Model-9,Ford,2008,50000,176803,Petrol,Dealer,Manual,First Owner,15.3,796.0,42.4
+Mahindra Model-2,Mahindra,2022,448319,118528,Petrol,Individual,Automatic,Second Owner,14.2,998.0,53.5
+Renault Model-3,Renault,2006,50000,189839,Petrol,Dealer,Automatic,First Owner,22.0,1248.0,84.7
+Renault Model-3,Renault,2021,340150,128916,Diesel,Individual,Manual,Second Owner,11.8,1248.0,75.3
+Tata Model-5,Tata,2017,167813,77302,Petrol,Dealer,Manual,First Owner,11.2,998.0,50.9
+Ford Model-3,Ford,2008,50000,186026,Petrol,Individual,Manual,First Owner,17.4,1968.0,130.4
+Toyota Model-6,Toyota,2015,522599,90757,CNG,Individual,Automatic,First Owner,24.4,998.0,61.5
+Hyundai Model-2,Hyundai,2011,106638,161174,Petrol,Dealer,Manual,Fourth & Above Owner,21.1,1197.0,63.5
+Toyota Model-6,Toyota,2016,504450,170505,Petrol,Dealer,Automatic,Second Owner,,1248.0,92.4
+Renault Model-6,Renault,2014,286905,20932,Petrol,Trustmark Dealer,Manual,Second Owner,21.3,2179.0,168.8
+Renault Model-2,Renault,2011,293085,30714,CNG,Dealer,Manual,First Owner,17.3,2494.0,181.3
+Honda Model-6,Honda,2017,411860,62803,Petrol,Trustmark Dealer,Manual,First Owner,28.7,796.0,59.4
+Renault Model-6,Renault,2011,287068,175815,Petrol,Individual,Automatic,Fourth & Above Owner,11.1,1968.0,111.2
+Maruti Model-6,Maruti,2021,546315,138624,Diesel,Individual,Automatic,First Owner,23.5,1398.0,81.0
+Kia Model-5,Kia,2014,440261,61627,Diesel,Individual,Manual,First Owner,27.8,1582.0,89.0
+Ford Model-7,Ford,2014,353046,182059,Petrol,Individual,Automatic,Second Owner,26.1,1968.0,143.6
+Toyota Model-5,Toyota,2008,292624,84810,Diesel,Dealer,Manual,First Owner,13.7,1398.0,109.7
+Kia Model-1,Kia,2008,345607,50380,Diesel,Dealer,Manual,Third Owner,15.9,1968.0,140.7
+Mahindra Model-9,Mahindra,2011,336662,165322,Diesel,Individual,Manual,Second Owner,24.3,2494.0,190.7
+Hyundai Model-3,Hyundai,2005,83999,69686,Petrol,Trustmark Dealer,Manual,First Owner,11.7,1968.0,136.1
+Maruti Model-2,Maruti,2016,356283,125321,CNG,Dealer,Manual,First Owner,26.2,2179.0,
+Toyota Model-6,Toyota,2017,515531,50028,Petrol,Individual,Automatic,First Owner,24.4,998.0,62.6
+Kia Model-8,Kia,2014,177712,151367,Petrol,Individual,Manual,Third Owner,24.6,,62.6
+Hyundai Model-2,Hyundai,2019,416854,118141,Petrol,Individual,Automatic,Second Owner,12.0,796.0,40.6
+Honda Model-4,Honda,2017,393262,60248,Petrol,Individual,Manual,First Owner,24.4,1248.0,88.4
+Maruti Model-2,Maruti,2013,208859,15523,Petrol,Individual,Automatic,First Owner,23.6,1398.0,88.3
+Maruti Model-9,Maruti,2013,187151,50530,Diesel,Dealer,Manual,Second Owner,26.6,796.0,53.0
+Honda Model-2,Honda,2019,447449,18769,Petrol,Individual,Manual,Second Owner,10.8,1968.0,131.3
+Ford Model-2,Ford,2014,185883,199114,Petrol,Individual,Manual,First Owner,10.5,998.0,
+Honda Model-5,Honda,2014,285976,117035,Petrol,Trustmark Dealer,Manual,First Owner,17.5,796.0,51.2
+Maruti Model-5,Maruti,2012,106291,180717,Petrol,Dealer,Automatic,First Owner,13.0,998.0,64.0
+Maruti Model-7,Maruti,2020,691064,198214,Electric,Trustmark Dealer,Manual,Second Owner,21.2,1398.0,86.2
+Kia Model-1,Kia,2021,711184,161629,Petrol,Individual,Automatic,Fourth & Above Owner,28.3,2179.0,162.6
+Renault Model-2,Renault,2009,105000,84782,Petrol,Individual,Manual,First Owner,17.8,2179.0,138.4
+Hyundai Model-6,Hyundai,2008,50000,83382,Petrol,Dealer,Manual,Second Owner,26.9,998.0,68.0
+Honda Model-2,Honda,2022,445921,173157,Petrol,Individual,Manual,First Owner,10.0,998.0,76.7
+Hyundai Model-4,Hyundai,2023,571446,186780,Petrol,Individual,Automatic,First Owner,13.4,1197.0,91.0
+Honda Model-6,Honda,2008,322658,187429,Diesel,Dealer,Automatic,First Owner,10.6,1582.0,121.4
+Mahindra Model-7,Mahindra,2011,365904,115939,Electric,Dealer,Manual,Third Owner,16.6,1197.0,69.5
+Maruti Model-5,Maruti,2014,50000,149542,Petrol,Individual,Manual,First Owner,28.2,796.0,40.6
+Renault Model-8,Renault,2022,511016,83712,Diesel,Dealer,Manual,Second Owner,11.9,1498.0,86.6
+Kia Model-6,Kia,2023,714170,123643,Diesel,Individual,Automatic,First Owner,22.1,1197.0,69.9
+Renault Model-5,Renault,2008,72399,112417,Diesel,Individual,Automatic,First Owner,19.0,796.0,61.5
+Renault Model-4,Renault,2014,172654,142877,Petrol,Individual,Manual,First Owner,28.8,1248.0,86.7
+Renault Model-6,Renault,2005,50000,133256,Petrol,Individual,Manual,Second Owner,12.5,796.0,41.8
+Hyundai Model-6,Hyundai,2022,371716,198100,Petrol,Individual,Manual,First Owner,14.2,796.0,43.0
+Honda Model-6,Honda,2009,321142,186844,Diesel,Trustmark Dealer,Automatic,Second Owner,10.6,998.0,54.6
+Volkswagen Model-1,Volkswagen,2019,506043,188176,Diesel,Dealer,Manual,First Owner,18.7,2494.0,171.9
+Mahindra Model-6,Mahindra,2021,582712,106422,Petrol,Dealer,Automatic,First Owner,15.6,1968.0,141.8
+Toyota Model-1,Toyota,2007,87730,94300,Petrol,Individual,Manual,First Owner,27.4,998.0,75.6
+Renault Model-5,Renault,2016,385753,11630,CNG,Individual,Automatic,First Owner,22.1,998.0,78.1
+Ford Model-7,Ford,2006,256476,129474,Diesel,Individual,Automatic,First Owner,22.3,2494.0,139.8
+Hyundai Model-1,Hyundai,2005,736333,103869,Electric,Individual,Automatic,First Owner,20.6,2494.0,147.9
+Kia Model-1,Kia,2021,809670,20701,Diesel,Individual,Automatic,Second Owner,11.8,1968.0,112.6
+Toyota Model-6,Toyota,2020,606261,150931,Petrol,Dealer,Automatic,Second Owner,18.9,1498.0,91.0
+Volkswagen Model-7,Volkswagen,2009,72541,157255,Diesel,Dealer,Manual,First Owner,30.0,1248.0,96.6
+Ford Model-6,Ford,2019,306061,176510,Diesel,Dealer,Manual,First Owner,26.7,1197.0,80.5
+Volkswagen Model-5,Volkswagen,2007,50000,102285,Petrol,Dealer,Manual,First Owner,27.9,796.0,57.4
+Toyota Model-6,Toyota,2011,211801,122556,Petrol,Trustmark Dealer,Automatic,First Owner,26.5,1197.0,77.5
+Renault Model-3,Renault,2015,347952,178316,Diesel,Individual,Manual,First Owner,12.1,2179.0,110.8
+Ford Model-9,Ford,2014,296709,20021,Petrol,Individual,Automatic,Third Owner,14.5,1398.0,72.6
+Volkswagen Model-5,Volkswagen,2013,245718,191637,Diesel,Individual,Automatic,First Owner,10.1,1498.0,99.1
+Kia Model-2,Kia,2018,409980,184115,Diesel,Dealer,Manual,First Owner,16.1,1398.0,100.0
+Honda Model-7,Honda,2017,696034,69361,Electric,Trustmark Dealer,Manual,First Owner,12.2,796.0,44.9
+Maruti Model-3,Maruti,2006,63042,137317,Petrol,Individual,Manual,First Owner,19.5,2494.0,178.7
+Honda Model-1,Honda,2007,50000,177083,Petrol,Trustmark Dealer,Manual,Second Owner,23.5,796.0,59.2
+Toyota Model-3,Toyota,2011,385336,15355,Diesel,Dealer,Manual,First Owner,,1248.0,77.8
+Hyundai Model-9,Hyundai,2022,535940,103841,Petrol,Individual,Manual,First Owner,25.0,,86.7
+Maruti Model-5,Maruti,2007,206864,184764,Diesel,Individual,Automatic,Second Owner,28.8,1968.0,122.3
+Mahindra Model-7,Mahindra,2014,385211,185076,Diesel,Individual,Automatic,First Owner,11.1,1582.0,111.3
+Kia Model-3,Kia,2011,239135,165786,Petrol,Trustmark Dealer,Manual,Second Owner,10.2,1582.0,
+Mahindra Model-4,Mahindra,2013,315925,22198,Petrol,Individual,Manual,Second Owner,23.2,1968.0,157.0
+Ford Model-1,Ford,2021,641631,71951,Petrol,Dealer,Manual,First Owner,15.8,2494.0,150.5
+Maruti Model-3,Maruti,2015,293477,137724,Petrol,Individual,Automatic,Second Owner,15.1,1582.0,98.6
+Mahindra Model-7,Mahindra,2011,278327,179697,CNG,Dealer,Automatic,First Owner,16.6,2494.0,137.1
+Mahindra Model-4,Mahindra,2018,377003,23740,Diesel,Individual,Manual,Second Owner,15.4,998.0,56.0
+Volkswagen Model-2,Volkswagen,2023,568208,8810,Diesel,Dealer,Manual,First Owner,20.2,1248.0,88.4
+Honda Model-5,Honda,2008,369112,128743,Diesel,Dealer,Automatic,First Owner,18.8,1498.0,116.1
+Volkswagen Model-5,Volkswagen,2010,197693,152641,Petrol,Dealer,Automatic,Second Owner,20.2,1197.0,74.0
+Maruti Model-2,Maruti,2014,127690,104855,CNG,Trustmark Dealer,Manual,Third Owner,23.5,1197.0,66.3
+Maruti Model-6,Maruti,2011,340116,31783,Diesel,Individual,Automatic,Fourth & Above Owner,17.7,1498.0,
+Toyota Model-4,Toyota,2017,377030,126701,Diesel,Dealer,Manual,Second Owner,15.0,796.0,50.7
+Volkswagen Model-1,Volkswagen,2018,304642,83047,CNG,Individual,Manual,First Owner,13.3,796.0,46.7
+Tata Model-3,Tata,2008,125637,14471,Petrol,Individual,Automatic,First Owner,17.0,1398.0,79.7
+Honda Model-9,Honda,2012,336103,115771,Diesel,Dealer,Automatic,First Owner,24.8,796.0,57.4
+Maruti Model-7,Maruti,2009,201181,11163,Petrol,Individual,Manual,First Owner,25.1,2494.0,125.3
+Toyota Model-6,Toyota,2005,213375,199159,Petrol,Dealer,Automatic,First Owner,23.3,1968.0,130.2
+Volkswagen Model-1,Volkswagen,2008,50000,67071,Petrol,Trustmark Dealer,Manual,Third Owner,14.7,998.0,73.7
+Honda Model-9,Honda,2007,647982,21065,Electric,Individual,Automatic,First Owner,21.8,1498.0,86.9
+Volkswagen Model-9,Volkswagen,2013,212148,127323,CNG,Dealer,Manual,First Owner,21.4,2494.0,169.8
+Mahindra Model-1,Mahindra,2012,413349,122969,Diesel,Individual,Automatic,First Owner,19.7,2494.0,174.7
+Toyota Model-6,Toyota,2005,392920,88456,Diesel,Individual,Automatic,Third Owner,21.0,,97.4
+Honda Model-7,Honda,2010,428672,184420,Diesel,Individual,Manual,Second Owner,19.8,2494.0,158.1
+Renault Model-2,Renault,2013,311418,24154,CNG,Trustmark Dealer,Automatic,Second Owner,21.3,1248.0,75.4
+Ford Model-8,Ford,2011,152908,110703,Petrol,Trustmark Dealer,Automatic,First Owner,24.3,796.0,59.8
+Ford Model-8,Ford,2008,198642,25229,Petrol,Trustmark Dealer,Automatic,Third Owner,12.2,1197.0,87.1
+Honda Model-6,Honda,2017,309835,57587,Petrol,Trustmark Dealer,Manual,First Owner,25.0,1248.0,74.4
+Volkswagen Model-9,Volkswagen,2021,470849,54713,Diesel,Individual,Automatic,Third Owner,12.7,,53.0
+Toyota Model-3,Toyota,2006,187979,163069,Diesel,Individual,Automatic,Second Owner,11.3,998.0,52.0
+Ford Model-2,Ford,2009,50000,26101,Petrol,Dealer,Manual,First Owner,29.5,,52.7
+Toyota Model-2,Toyota,2016,461676,45391,Petrol,Dealer,Automatic,First Owner,29.1,796.0,53.7
+Ford Model-6,Ford,2012,332889,77723,Diesel,Individual,Manual,Second Owner,11.2,2494.0,128.6
+Mahindra Model-7,Mahindra,2010,50000,195477,Petrol,Individual,Manual,First Owner,18.9,998.0,60.0
+Volkswagen Model-6,Volkswagen,2012,160954,171020,Diesel,Dealer,Manual,Third Owner,13.7,1498.0,108.7
+Mahindra Model-3,Mahindra,2022,730776,105264,Electric,Dealer,Manual,First Owner,19.7,1197.0,70.4
+Ford Model-5,Ford,2007,80771,189103,Petrol,Individual,Automatic,First Owner,26.6,2494.0,181.8
+Renault Model-8,Renault,2016,198596,42921,Petrol,Dealer,Manual,First Owner,29.0,1398.0,101.2
+Renault Model-6,Renault,2007,65208,33460,Diesel,Dealer,Automatic,First Owner,22.7,796.0,45.7
+Mahindra Model-2,Mahindra,2010,164274,157143,Diesel,Dealer,Manual,First Owner,17.1,1968.0,141.4
+Renault Model-7,Renault,2006,50000,184354,Petrol,Individual,Manual,First Owner,22.1,1248.0,90.4
+Ford Model-8,Ford,2016,713947,96725,Electric,Dealer,Manual,Second Owner,16.2,2179.0,134.9
+Honda Model-4,Honda,2006,50000,63445,Petrol,Individual,Manual,First Owner,28.2,1248.0,70.3
+Mahindra Model-1,Mahindra,2010,99805,87208,Petrol,Individual,Automatic,Fourth & Above Owner,27.4,998.0,65.5
+Hyundai Model-2,Hyundai,2021,540451,190888,Diesel,Dealer,Automatic,Second Owner,21.2,1197.0,92.9
+Volkswagen Model-4,Volkswagen,2007,50000,111283,CNG,Dealer,Automatic,Third Owner,16.5,1398.0,96.7
+Renault Model-7,Renault,2006,50000,90779,Petrol,Individual,Manual,First Owner,15.9,2494.0,137.6
+Renault Model-2,Renault,2012,232994,8060,Diesel,Dealer,Manual,First Owner,10.7,1498.0,105.6
+Maruti Model-6,Maruti,2016,268574,130806,Diesel,Dealer,Manual,First Owner,26.3,1582.0,99.4
+Tata Model-2,Tata,2008,50000,18731,Petrol,Dealer,Manual,Second Owner,19.0,1248.0,84.5
+Mahindra Model-7,Mahindra,2009,66177,82830,Petrol,Dealer,Manual,Third Owner,16.5,1582.0,113.9
+Kia Model-2,Kia,2017,640171,120871,CNG,Dealer,Automatic,First Owner,19.4,2494.0,163.2
+Renault Model-3,Renault,2019,276816,25719,Petrol,Dealer,Manual,First Owner,26.4,1197.0,89.1
+Volkswagen Model-9,Volkswagen,2020,464769,183114,Petrol,Individual,Automatic,Third Owner,12.5,1582.0,113.4
+Hyundai Model-4,Hyundai,2014,294677,54116,Petrol,Individual,Manual,First Owner,27.2,1248.0,85.4
+Renault Model-5,Renault,2020,466671,31325,CNG,Individual,Manual,Second Owner,28.0,1968.0,107.3
+Hyundai Model-9,Hyundai,2016,687700,158669,Diesel,Dealer,Automatic,Second Owner,28.9,2179.0,163.6
+Ford Model-7,Ford,2021,540506,19551,Diesel,Dealer,Manual,Third Owner,17.9,1582.0,123.5
+Ford Model-8,Ford,2020,591736,98287,Petrol,Individual,Automatic,First Owner,14.3,1968.0,106.5
+Tata Model-3,Tata,2016,547239,29278,Diesel,Individual,Automatic,First Owner,17.5,1968.0,127.2
+Honda Model-4,Honda,2012,343412,20141,Diesel,Dealer,Manual,Second Owner,16.7,998.0,57.7
+Kia Model-7,Kia,2007,360554,72913,Diesel,Individual,Automatic,Third Owner,13.5,2179.0,158.3
+Maruti Model-4,Maruti,2020,362472,38615,CNG,Dealer,Manual,First Owner,22.1,1498.0,
+Tata Model-2,Tata,2017,231139,127058,Petrol,Individual,Manual,First Owner,19.5,1248.0,67.7
+Toyota Model-6,Toyota,2023,797393,198823,Diesel,Dealer,Automatic,Second Owner,27.3,1398.0,106.7
+Maruti Model-9,Maruti,2012,280638,117684,Petrol,Trustmark Dealer,Manual,Third Owner,10.6,2494.0,138.2
+Mahindra Model-2,Mahindra,2009,218493,32452,Petrol,Individual,Automatic,Third Owner,22.9,1398.0,103.3
+Volkswagen Model-1,Volkswagen,2012,146652,158797,Petrol,Dealer,Automatic,Fourth & Above Owner,25.3,1582.0,100.8
+Toyota Model-8,Toyota,2016,630431,55391,Petrol,Individual,Automatic,First Owner,25.2,2179.0,130.4
+Toyota Model-1,Toyota,2005,116134,125288,Petrol,Dealer,Manual,First Owner,27.7,1582.0,86.6
+Tata Model-1,Tata,2010,191364,118535,Diesel,Dealer,Manual,Second Owner,24.6,2179.0,119.9
+Honda Model-3,Honda,2022,792203,147770,Petrol,Individual,Automatic,Third Owner,28.6,1248.0,87.2
+Tata Model-5,Tata,2012,374030,91711,Diesel,Dealer,Manual,First Owner,16.7,2494.0,165.9
+Mahindra Model-9,Mahindra,2011,238758,82850,Petrol,Trustmark Dealer,Manual,First Owner,20.1,2494.0,133.8
+Renault Model-2,Renault,2005,50000,114733,Petrol,Individual,Manual,Second Owner,10.3,1248.0,66.6
+Renault Model-1,Renault,2020,457009,7365,Diesel,Individual,Manual,First Owner,10.1,1498.0,78.1
+Honda Model-1,Honda,2016,455376,102662,Petrol,Trustmark Dealer,Manual,First Owner,14.8,1968.0,142.3
+Mahindra Model-8,Mahindra,2010,308263,48372,Petrol,Dealer,Automatic,Second Owner,12.0,2179.0,155.5
+Honda Model-2,Honda,2006,181998,49134,Diesel,Trustmark Dealer,Automatic,Second Owner,15.2,796.0,41.2
+Hyundai Model-9,Hyundai,2018,304330,42823,Petrol,Dealer,Manual,Second Owner,13.5,796.0,53.2
+Renault Model-9,Renault,2008,144335,76158,Petrol,Dealer,Manual,First Owner,10.6,1968.0,103.4
+Toyota Model-2,Toyota,2005,185987,101076,Petrol,Individual,Manual,Second Owner,28.2,1582.0,122.0
+Kia Model-3,Kia,2022,750441,138021,CNG,Dealer,Automatic,Second Owner,10.2,2179.0,168.2
+Volkswagen Model-2,Volkswagen,2017,255289,54396,Diesel,Trustmark Dealer,Manual,Second Owner,24.7,1197.0,84.9
+Mahindra Model-6,Mahindra,2006,304357,113336,Diesel,Dealer,Automatic,Second Owner,13.0,2494.0,194.0
+Maruti Model-7,Maruti,2013,318958,36912,Diesel,Individual,Manual,First Owner,28.2,1398.0,103.9
+Honda Model-6,Honda,2006,247065,61947,Petrol,Individual,Automatic,First Owner,27.9,1197.0,89.6
+Volkswagen Model-3,Volkswagen,2013,191727,49387,Petrol,Individual,Manual,First Owner,23.1,1398.0,93.8
+Maruti Model-3,Maruti,2005,364467,21508,Diesel,Individual,Automatic,First Owner,23.4,2494.0,147.6
+Volkswagen Model-2,Volkswagen,2015,126773,50592,Petrol,Individual,Manual,Second Owner,10.1,796.0,45.0
+Kia Model-2,Kia,2007,191480,114249,Petrol,Dealer,Automatic,Third Owner,29.7,1248.0,74.7
+Maruti Model-5,Maruti,2008,50000,6919,Petrol,Dealer,Manual,Second Owner,27.6,1498.0,103.1
+Tata Model-8,Tata,2022,500515,47595,Petrol,Individual,Automatic,Second Owner,27.9,998.0,
+Ford Model-6,Ford,2010,630932,145689,Electric,Dealer,Automatic,First Owner,23.2,1582.0,91.4
+Tata Model-9,Tata,2007,50000,38298,Petrol,Individual,Manual,First Owner,16.9,1968.0,126.0
+Renault Model-5,Renault,2015,154827,143001,Petrol,Individual,Automatic,First Owner,,796.0,45.4
+Ford Model-4,Ford,2019,332346,19456,Petrol,Individual,Manual,First Owner,15.8,1248.0,84.4
+Tata Model-9,Tata,2009,368567,114599,Electric,Dealer,Manual,First Owner,21.3,1248.0,97.0
+Ford Model-5,Ford,2014,196319,91676,Petrol,Individual,Manual,Second Owner,12.0,1398.0,101.3
+Ford Model-1,Ford,2016,180176,88721,Petrol,Individual,Manual,Fourth & Above Owner,28.4,1248.0,87.4
+Toyota Model-5,Toyota,2019,941309,42924,Diesel,Individual,Automatic,First Owner,12.8,2179.0,147.0
+Honda Model-5,Honda,2021,718196,29240,Diesel,Dealer,Automatic,First Owner,14.5,1582.0,102.3
+Honda Model-5,Honda,2014,316196,92381,Petrol,Individual,Manual,Second Owner,21.2,998.0,55.5
+Toyota Model-2,Toyota,2010,154043,14228,Petrol,Dealer,Manual,First Owner,25.3,796.0,61.2
+Volkswagen Model-6,Volkswagen,2022,583707,26686,Petrol,Dealer,Automatic,Third Owner,22.4,2179.0,125.2
+Hyundai Model-5,Hyundai,2017,432833,16920,Petrol,Dealer,Automatic,Second Owner,14.6,796.0,42.0
+Volkswagen Model-2,Volkswagen,2007,50000,12432,Petrol,Trustmark Dealer,Manual,Third Owner,10.0,1498.0,108.6
+Maruti Model-8,Maruti,2014,114396,199647,Petrol,Individual,Automatic,First Owner,25.1,998.0,55.2
+Maruti Model-6,Maruti,2018,165377,115507,Petrol,Individual,Manual,Second Owner,29.7,1248.0,76.3
+Ford Model-3,Ford,2010,50000,135509,Petrol,Trustmark Dealer,Manual,First Owner,26.2,1498.0,76.2
+Tata Model-9,Tata,2007,210129,76725,Diesel,Dealer,Automatic,Second Owner,19.2,1398.0,75.6
+Tata Model-4,Tata,2020,748956,169982,Electric,Dealer,Manual,First Owner,28.1,1498.0,82.7
+Honda Model-3,Honda,2011,259003,126764,Diesel,Dealer,Manual,First Owner,18.2,1197.0,61.8
+Mahindra Model-7,Mahindra,2018,270493,166298,Petrol,Dealer,Manual,Second Owner,20.5,1398.0,97.4
+Volkswagen Model-8,Volkswagen,2013,206289,64099,Petrol,Trustmark Dealer,Automatic,Second Owner,19.5,998.0,75.0
+Renault Model-7,Renault,2019,777035,117557,Electric,Trustmark Dealer,Automatic,Third Owner,19.0,1582.0,96.8
+Kia Model-1,Kia,2007,50000,91760,Petrol,Dealer,Manual,Second Owner,25.5,1197.0,91.3
+Tata Model-1,Tata,2006,50000,23013,Petrol,Individual,Manual,Second Owner,20.5,,44.9
+Kia Model-5,Kia,2006,233944,26446,Diesel,Trustmark Dealer,Manual,First Owner,16.3,1968.0,117.6
+Ford Model-8,Ford,2007,152644,110209,Diesel,Individual,Manual,Second Owner,15.2,1968.0,107.3
+Kia Model-3,Kia,2022,558124,198581,Diesel,Individual,Manual,Second Owner,10.8,1197.0,82.1
+Renault Model-8,Renault,2018,453926,107261,Petrol,Trustmark Dealer,Automatic,Third Owner,21.7,1582.0,
+Toyota Model-3,Toyota,2022,702466,100739,Petrol,Individual,Manual,Third Owner,14.6,2179.0,149.0
+Renault Model-4,Renault,2014,623388,5557,Electric,Individual,Manual,First Owner,13.0,1968.0,143.4
+Kia Model-7,Kia,2006,50000,166738,Petrol,Individual,Manual,Third Owner,23.1,1197.0,79.4
+Renault Model-3,Renault,2005,50000,173461,Diesel,Trustmark Dealer,Manual,First Owner,23.6,998.0,68.7
+Hyundai Model-4,Hyundai,2008,282787,183772,Diesel,Dealer,Automatic,First Owner,25.0,2494.0,194.7
+Ford Model-8,Ford,2018,327644,135878,Diesel,Dealer,Manual,Second Owner,20.1,1582.0,93.3
+Volkswagen Model-4,Volkswagen,2005,50000,104143,Petrol,Individual,Manual,First Owner,27.9,1582.0,96.1
+Toyota Model-9,Toyota,2018,637978,29578,Petrol,Dealer,Manual,Second Owner,28.7,2179.0,155.9
+Tata Model-4,Tata,2020,389642,79779,Diesel,Dealer,Manual,First Owner,26.1,1398.0,95.5
+Maruti Model-4,Maruti,2018,232459,145668,CNG,Individual,Manual,First Owner,22.7,1248.0,69.1
+Volkswagen Model-5,Volkswagen,2007,50000,62500,CNG,Individual,Manual,Second Owner,16.1,1968.0,120.6
+Maruti Model-1,Maruti,2007,50000,77534,Petrol,Individual,Manual,Second Owner,29.7,1248.0,79.9
+Ford Model-7,Ford,2013,113815,15129,Petrol,Trustmark Dealer,Manual,Third Owner,15.5,1248.0,78.1
+Toyota Model-9,Toyota,2010,98017,199466,CNG,Dealer,Manual,Second Owner,14.1,998.0,55.2
+Honda Model-9,Honda,2017,377088,16596,Diesel,Trustmark Dealer,Manual,Second Owner,18.8,796.0,61.9
+Tata Model-1,Tata,2006,51025,70355,CNG,Individual,Automatic,First Owner,11.1,1248.0,90.9
+Hyundai Model-6,Hyundai,2012,296868,17974,Petrol,Dealer,Manual,First Owner,29.6,1582.0,101.9
+Honda Model-3,Honda,2006,219817,117004,Diesel,Dealer,Manual,First Owner,21.8,2179.0,153.4
+Ford Model-4,Ford,2008,236985,131794,Diesel,Dealer,Manual,Second Owner,21.1,2179.0,167.6
+Volkswagen Model-8,Volkswagen,2019,550768,75202,Diesel,Trustmark Dealer,Manual,Second Owner,23.1,2494.0,134.9
+Hyundai Model-4,Hyundai,2008,196188,79442,Petrol,Individual,Automatic,First Owner,19.9,796.0,45.8
+Renault Model-8,Renault,2017,188648,157890,Petrol,Individual,Manual,Second Owner,10.6,1398.0,92.7
+Kia Model-4,Kia,2016,426312,179318,Diesel,Dealer,Automatic,Second Owner,22.2,1582.0,117.0
+Hyundai Model-9,Hyundai,2017,417110,60598,Petrol,Dealer,Manual,First Owner,24.3,1582.0,80.8
+Ford Model-6,Ford,2018,437164,138726,Petrol,Dealer,Manual,First Owner,18.3,2494.0,198.3
+Mahindra Model-1,Mahindra,2022,967040,38758,Electric,Individual,Automatic,Third Owner,25.1,1498.0,95.3
+Kia Model-2,Kia,2010,327386,29204,Petrol,Dealer,Manual,Second Owner,14.5,2494.0,151.6
+Maruti Model-7,Maruti,2015,229316,132309,Diesel,Individual,Manual,Third Owner,14.4,1248.0,73.4
+Tata Model-7,Tata,2006,50000,171000,Petrol,Individual,Manual,First Owner,13.2,,66.1
+Maruti Model-3,Maruti,2023,686892,189681,Diesel,Dealer,Automatic,Fourth & Above Owner,17.4,2179.0,160.7
+Hyundai Model-1,Hyundai,2023,1168405,35552,Electric,Dealer,Manual,First Owner,26.9,2494.0,196.2
+Maruti Model-8,Maruti,2009,93206,146408,Petrol,Individual,Automatic,First Owner,26.6,1248.0,77.9
+Ford Model-7,Ford,2023,569679,52037,Petrol,Individual,Manual,Fourth & Above Owner,17.7,1968.0,154.6
+Renault Model-8,Renault,2006,50000,152278,Petrol,Individual,Automatic,First Owner,21.8,796.0,59.5
+Volkswagen Model-1,Volkswagen,2014,200283,39831,Petrol,Individual,Manual,Second Owner,24.4,1582.0,101.9
+Tata Model-3,Tata,2006,102744,48563,Diesel,Dealer,Automatic,First Owner,14.8,1498.0,105.2
+Maruti Model-2,Maruti,2015,119217,23361,CNG,Trustmark Dealer,Manual,Second Owner,13.4,796.0,50.2
+Maruti Model-1,Maruti,2022,357976,46335,Petrol,Individual,Automatic,Third Owner,29.4,1248.0,83.3
+Hyundai Model-5,Hyundai,2019,390454,79469,Petrol,Dealer,Manual,First Owner,22.4,1398.0,72.3
+Volkswagen Model-3,Volkswagen,2013,245698,30816,Petrol,Trustmark Dealer,Manual,Second Owner,29.6,1968.0,139.5
+Honda Model-8,Honda,2023,639538,151691,Diesel,Dealer,Manual,First Owner,16.8,1248.0,64.4
+Maruti Model-6,Maruti,2013,87376,97479,Petrol,Individual,Manual,Second Owner,24.1,1197.0,89.2
+Ford Model-9,Ford,2007,50000,31819,Diesel,Trustmark Dealer,Manual,First Owner,14.5,998.0,74.6
+Mahindra Model-9,Mahindra,2013,174304,147813,Diesel,Individual,Automatic,First Owner,15.2,1248.0,71.3
+Tata Model-6,Tata,2018,627593,127330,Diesel,Individual,Automatic,First Owner,20.2,2494.0,148.9
+Maruti Model-2,Maruti,2023,366325,13798,Petrol,Individual,Manual,First Owner,16.4,1248.0,80.4
+Ford Model-9,Ford,2011,343077,161215,Diesel,Dealer,Automatic,Third Owner,13.4,2494.0,169.3
+Ford Model-2,Ford,2020,352994,54695,Petrol,Individual,Manual,First Owner,15.3,1398.0,82.0
+Tata Model-3,Tata,2020,396703,168819,Petrol,Individual,Manual,First Owner,10.7,1582.0,107.2
+Honda Model-6,Honda,2005,278138,134544,CNG,Individual,Automatic,First Owner,24.1,2179.0,128.4
+Ford Model-2,Ford,2008,91984,157254,Diesel,Dealer,Automatic,First Owner,19.8,998.0,51.6
+Mahindra Model-5,Mahindra,2008,141515,14415,Petrol,Trustmark Dealer,Automatic,Second Owner,11.9,1398.0,
+Ford Model-2,Ford,2011,174840,147157,Petrol,Individual,Manual,Fourth & Above Owner,13.4,2494.0,132.3
+Ford Model-4,Ford,2012,284110,151080,Petrol,Trustmark Dealer,Automatic,First Owner,12.1,2179.0,160.7
+Ford Model-3,Ford,2021,364599,92638,Petrol,Trustmark Dealer,Manual,Third Owner,22.3,1197.0,94.4
+Renault Model-5,Renault,2009,50000,23452,Petrol,Dealer,Manual,Second Owner,11.9,796.0,50.0
+Renault Model-6,Renault,2011,50000,144192,Petrol,Individual,Manual,First Owner,25.1,998.0,65.2
+Honda Model-7,Honda,2008,237672,115205,Petrol,Dealer,Automatic,Second Owner,10.4,1498.0,81.5
+Maruti Model-8,Maruti,2010,319392,23170,Diesel,Trustmark Dealer,Automatic,Second Owner,15.0,1398.0,93.0
+Ford Model-9,Ford,2011,266825,21259,Diesel,Dealer,Automatic,Second Owner,27.8,796.0,43.3
+Volkswagen Model-4,Volkswagen,2022,342196,27099,Diesel,Individual,Manual,Third Owner,24.4,796.0,54.4
+Maruti Model-4,Maruti,2009,50000,145721,Petrol,Dealer,Manual,First Owner,11.5,1248.0,97.3
+Honda Model-7,Honda,2007,417226,134394,Electric,Dealer,Manual,Third Owner,26.4,1248.0,69.7
+Toyota Model-9,Toyota,2011,291934,64258,Diesel,Dealer,Manual,Second Owner,19.9,1498.0,109.3
+Maruti Model-2,Maruti,2018,284518,177109,Diesel,Individual,Manual,First Owner,26.9,1498.0,76.0
+Maruti Model-6,Maruti,2011,597760,16805,Diesel,Individual,Automatic,Second Owner,22.0,2494.0,152.8
+Kia Model-8,Kia,2009,201101,48147,CNG,Dealer,Manual,First Owner,23.6,1498.0,79.9
+Hyundai Model-5,Hyundai,2009,125624,79280,Petrol,Trustmark Dealer,Manual,Fourth & Above Owner,29.9,796.0,48.2
+Kia Model-5,Kia,2006,204492,182125,Petrol,Individual,Manual,Second Owner,14.6,2494.0,137.7
+Mahindra Model-8,Mahindra,2010,193869,111777,Diesel,Trustmark Dealer,Manual,First Owner,22.5,2179.0,133.4
+Renault Model-1,Renault,2019,396790,102841,Diesel,Individual,Manual,First Owner,19.2,1582.0,98.9
+Renault Model-6,Renault,2014,401858,129726,Diesel,Dealer,Automatic,Second Owner,10.8,1582.0,93.4
+Hyundai Model-9,Hyundai,2011,322495,133359,Petrol,Dealer,Automatic,First Owner,10.3,1582.0,110.3
+Tata Model-6,Tata,2009,50225,81215,Petrol,Dealer,Automatic,First Owner,12.4,998.0,77.4
+Tata Model-7,Tata,2005,50000,117909,Petrol,Trustmark Dealer,Manual,First Owner,23.0,998.0,61.9
+Honda Model-4,Honda,2017,578905,100365,CNG,Individual,Manual,First Owner,21.3,1498.0,83.5
+Hyundai Model-1,Hyundai,2022,642250,15985,Diesel,Trustmark Dealer,Manual,First Owner,21.1,1582.0,91.9
+Maruti Model-9,Maruti,2017,364567,17391,Petrol,Individual,Automatic,First Owner,10.6,1197.0,90.5
+Tata Model-6,Tata,2022,547936,9861,Petrol,Dealer,Automatic,First Owner,19.4,1248.0,83.8
+Ford Model-3,Ford,2009,50000,199654,Petrol,Dealer,Manual,Second Owner,28.5,1197.0,76.2
+Volkswagen Model-4,Volkswagen,2017,239436,188000,CNG,Dealer,Manual,Second Owner,18.0,1582.0,86.2
+Maruti Model-6,Maruti,2008,181965,39364,Diesel,Individual,Manual,First Owner,22.5,1582.0,100.4
+Mahindra Model-6,Mahindra,2021,547273,87399,Diesel,Trustmark Dealer,Automatic,First Owner,,1248.0,72.8
+Ford Model-9,Ford,2007,65202,47923,Petrol,Individual,Automatic,Second Owner,25.7,1582.0,123.9
+Ford Model-4,Ford,2021,419622,143991,Diesel,Individual,Manual,First Owner,20.4,1398.0,107.0
+Hyundai Model-5,Hyundai,2015,130195,191968,Petrol,Dealer,Manual,First Owner,27.2,796.0,41.8
+Honda Model-5,Honda,2008,449885,90818,Diesel,Dealer,Manual,First Owner,17.8,2494.0,163.4
+Mahindra Model-3,Mahindra,2006,50000,183468,Petrol,Dealer,Manual,Third Owner,27.8,1248.0,70.8
+Tata Model-2,Tata,2020,337220,170912,Petrol,Individual,Manual,Second Owner,14.8,1582.0,98.6
+Hyundai Model-8,Hyundai,2022,416599,178327,Diesel,Individual,Manual,Second Owner,15.6,998.0,76.2
+Tata Model-9,Tata,2012,110325,76160,CNG,Dealer,Automatic,Second Owner,11.1,998.0,65.7
+Hyundai Model-9,Hyundai,2007,63573,133165,Petrol,Dealer,Automatic,Second Owner,,796.0,47.8
+Hyundai Model-5,Hyundai,2013,244392,144248,Diesel,Individual,Manual,First Owner,18.3,998.0,56.1
+Hyundai Model-9,Hyundai,2010,436104,38529,Petrol,Dealer,Automatic,Second Owner,14.6,2494.0,184.6
+Honda Model-4,Honda,2014,324952,192478,Petrol,Dealer,Manual,First Owner,14.6,1968.0,135.3
+Hyundai Model-2,Hyundai,2014,291053,149013,Petrol,Dealer,Manual,Second Owner,28.0,1968.0,126.0
+Toyota Model-3,Toyota,2017,580695,6669,Petrol,Dealer,Manual,Second Owner,26.7,1968.0,111.2
+Volkswagen Model-1,Volkswagen,2021,149075,122373,Petrol,Dealer,Manual,Second Owner,21.1,796.0,
+Tata Model-5,Tata,2013,50000,49859,Petrol,Dealer,Manual,First Owner,22.3,796.0,62.7
+Maruti Model-1,Maruti,2021,522354,60786,Petrol,Dealer,Manual,First Owner,19.5,2494.0,163.6
+Kia Model-1,Kia,2013,243997,187155,CNG,Individual,Manual,Second Owner,17.8,1248.0,77.4
+Mahindra Model-7,Mahindra,2013,185935,176148,Petrol,Dealer,Automatic,Second Owner,28.3,1498.0,98.3
+Renault Model-2,Renault,2005,101561,25323,Diesel,Dealer,Manual,Third Owner,12.5,1968.0,144.4
+Honda Model-8,Honda,2006,65516,11021,Petrol,Dealer,Manual,First Owner,,,60.1
+Maruti Model-6,Maruti,2020,482042,44807,Diesel,Individual,Manual,Second Owner,16.9,1197.0,66.3
+Ford Model-4,Ford,2005,71176,133305,Petrol,Trustmark Dealer,Automatic,Second Owner,20.0,1498.0,101.2
+Toyota Model-9,Toyota,2014,543547,55355,Petrol,Dealer,Manual,Third Owner,19.2,2494.0,174.5
+Renault Model-8,Renault,2022,464218,118415,Petrol,Individual,Automatic,Second Owner,20.4,1248.0,89.1
+Kia Model-3,Kia,2012,86106,180804,Petrol,Individual,Manual,Second Owner,12.8,998.0,76.3
+Maruti Model-3,Maruti,2015,248391,13711,Petrol,Trustmark Dealer,Manual,Second Owner,20.3,1582.0,96.7
+Renault Model-4,Renault,2006,50000,199151,Diesel,Individual,Manual,Second Owner,14.8,1248.0,65.2
+Maruti Model-9,Maruti,2012,256429,12904,CNG,Trustmark Dealer,Manual,Fourth & Above Owner,13.7,1968.0,155.0
+Toyota Model-9,Toyota,2012,501698,69033,Diesel,Dealer,Manual,First Owner,11.3,1968.0,124.1
+Kia Model-5,Kia,2021,631151,91478,Diesel,Dealer,Manual,First Owner,25.3,1582.0,108.7
+Ford Model-9,Ford,2019,524546,125035,Petrol,Individual,Manual,Third Owner,18.5,2494.0,174.6
+Hyundai Model-6,Hyundai,2021,634409,191168,Petrol,Individual,Manual,Second Owner,22.5,2179.0,144.7
+Tata Model-8,Tata,2017,279386,8093,Petrol,Trustmark Dealer,Manual,Second Owner,,1248.0,70.1
+Ford Model-8,Ford,2023,667314,29918,Petrol,Individual,Automatic,First Owner,23.6,1582.0,114.9
+Hyundai Model-7,Hyundai,2009,207162,198708,Petrol,Dealer,Manual,First Owner,19.4,2494.0,184.8
+Honda Model-4,Honda,2016,665911,194878,Petrol,Individual,Automatic,Second Owner,17.8,2494.0,166.1
+Volkswagen Model-4,Volkswagen,2005,50000,145466,Petrol,Individual,Automatic,Second Owner,17.5,796.0,51.5
+Mahindra Model-6,Mahindra,2009,50000,129501,Petrol,Individual,Manual,First Owner,22.8,1248.0,66.7
+Mahindra Model-9,Mahindra,2012,125648,97510,Diesel,Dealer,Manual,First Owner,19.9,998.0,52.4
+Tata Model-7,Tata,2017,414078,98708,Diesel,Trustmark Dealer,Manual,Third Owner,27.0,2179.0,131.1
+Kia Model-5,Kia,2012,268564,102819,Petrol,Individual,Automatic,First Owner,27.5,1398.0,82.9
+Toyota Model-5,Toyota,2015,452872,149352,CNG,Individual,Automatic,Third Owner,13.4,1197.0,94.1
+Kia Model-8,Kia,2005,613199,41303,Electric,Individual,Automatic,First Owner,12.7,1248.0,91.7
+Toyota Model-6,Toyota,2017,602981,32453,Petrol,Dealer,Automatic,Second Owner,22.6,1498.0,104.6
+Kia Model-1,Kia,2023,866413,113886,Petrol,Individual,Automatic,Third Owner,16.0,2494.0,163.4
+Volkswagen Model-1,Volkswagen,2007,50000,65695,Petrol,Trustmark Dealer,Manual,Second Owner,10.4,796.0,43.8
+Honda Model-9,Honda,2021,502197,161837,CNG,Dealer,Manual,First Owner,27.8,1582.0,125.5
+Honda Model-8,Honda,2009,411811,138412,CNG,Dealer,Automatic,Second Owner,14.5,1968.0,120.5
+Hyundai Model-6,Hyundai,2012,110338,43057,Petrol,Individual,Manual,First Owner,28.6,1582.0,84.2
+Renault Model-1,Renault,2018,227827,136669,Petrol,Trustmark Dealer,Manual,First Owner,24.3,1582.0,102.5
+Honda Model-2,Honda,2008,354038,194060,Diesel,Individual,Automatic,Fourth & Above Owner,25.3,2179.0,166.1
+Honda Model-3,Honda,2015,276386,99655,Petrol,Individual,Manual,Second Owner,14.0,1248.0,95.6
+Ford Model-3,Ford,2019,514100,20025,Petrol,Dealer,Automatic,Second Owner,14.7,1582.0,79.6
+Ford Model-2,Ford,2023,725279,12145,CNG,Dealer,Automatic,First Owner,20.4,2179.0,166.9
+Hyundai Model-2,Hyundai,2011,266296,106206,Diesel,Individual,Manual,First Owner,13.4,1398.0,81.3
+Renault Model-6,Renault,2023,553569,191869,Diesel,Individual,Automatic,First Owner,16.1,998.0,51.1
+Tata Model-7,Tata,2023,408833,46723,CNG,Dealer,Manual,Second Owner,16.4,1398.0,105.5
+Ford Model-4,Ford,2015,197176,78230,Diesel,Individual,Manual,Second Owner,13.2,1248.0,94.7
+Tata Model-1,Tata,2009,94564,140902,Petrol,Dealer,Manual,Second Owner,14.1,1968.0,133.6
+Maruti Model-6,Maruti,2009,50000,160002,Diesel,Dealer,Manual,Third Owner,25.8,1398.0,94.0
+Ford Model-7,Ford,2012,108414,159824,Petrol,Individual,Manual,First Owner,13.3,2179.0,162.1
+Volkswagen Model-4,Volkswagen,2014,398848,113138,Diesel,Dealer,Manual,First Owner,10.6,2179.0,160.4
+Renault Model-6,Renault,2010,95785,67040,Petrol,Individual,Manual,First Owner,22.6,1197.0,91.8
+Hyundai Model-9,Hyundai,2019,725124,113668,Diesel,Dealer,Manual,First Owner,29.5,2494.0,166.1
+Maruti Model-4,Maruti,2020,504035,60030,Petrol,Dealer,Automatic,First Owner,16.6,1498.0,118.4
+Renault Model-4,Renault,2021,555089,61815,Petrol,Individual,Automatic,Fourth & Above Owner,12.4,1498.0,119.7
+Volkswagen Model-5,Volkswagen,2012,136798,117789,Petrol,Dealer,Manual,First Owner,21.4,1248.0,66.8
+Renault Model-3,Renault,2012,196148,171762,Petrol,Trustmark Dealer,Manual,Third Owner,28.1,2494.0,188.3
+Volkswagen Model-2,Volkswagen,2013,253622,62923,Diesel,Individual,Manual,First Owner,25.7,1197.0,77.8
+Volkswagen Model-9,Volkswagen,2006,50000,172644,Diesel,Trustmark Dealer,Manual,Fourth & Above Owner,22.5,796.0,49.1
+Tata Model-1,Tata,2019,457934,190102,Petrol,Individual,Automatic,Second Owner,16.3,1582.0,108.2
+Kia Model-5,Kia,2022,662552,72904,Petrol,Individual,Automatic,Third Owner,20.8,1398.0,72.2
+Maruti Model-5,Maruti,2007,146275,165275,Petrol,Individual,Manual,First Owner,11.8,2494.0,162.6
+Renault Model-8,Renault,2021,417432,82088,Petrol,Individual,Manual,Second Owner,23.6,1582.0,120.4
+Toyota Model-6,Toyota,2008,59897,10608,Petrol,Individual,Manual,Third Owner,24.5,796.0,
+Maruti Model-6,Maruti,2008,282462,50667,CNG,Individual,Automatic,First Owner,29.3,1968.0,123.6
+Kia Model-6,Kia,2018,341899,60547,Petrol,Trustmark Dealer,Manual,First Owner,15.2,1197.0,93.6
+Maruti Model-4,Maruti,2013,310674,158557,Petrol,Dealer,Automatic,First Owner,10.4,1582.0,99.4
+Honda Model-1,Honda,2013,342070,145934,Petrol,Dealer,Automatic,Third Owner,20.9,1197.0,72.7
+Toyota Model-3,Toyota,2022,611655,133391,Petrol,Individual,Manual,Second Owner,24.1,1197.0,75.7
+Kia Model-6,Kia,2014,510364,80948,Petrol,Individual,Manual,Second Owner,25.8,2494.0,163.6
+Tata Model-5,Tata,2008,329917,76880,Diesel,Individual,Automatic,First Owner,13.9,2179.0,150.3
+Renault Model-1,Renault,2016,203846,62560,Petrol,Dealer,Manual,First Owner,15.2,998.0,73.9
+Mahindra Model-5,Mahindra,2012,88299,120063,Petrol,Trustmark Dealer,Manual,Third Owner,20.3,1248.0,79.3
+Kia Model-2,Kia,2006,50000,99218,Petrol,Individual,Manual,First Owner,16.6,1498.0,111.6
+Hyundai Model-1,Hyundai,2017,435735,119462,Petrol,Individual,Automatic,Second Owner,27.2,1197.0,79.0
+Renault Model-4,Renault,2020,536053,164487,Petrol,Dealer,Automatic,Third Owner,19.5,2494.0,150.0
+Kia Model-6,Kia,2006,704961,155395,Electric,Individual,Automatic,First Owner,26.0,2494.0,173.9
+Honda Model-7,Honda,2015,465509,189286,Diesel,Individual,Automatic,Second Owner,21.6,1582.0,113.2
+Mahindra Model-9,Mahindra,2014,366553,22997,Diesel,Dealer,Automatic,First Owner,25.5,1582.0,105.6
+Honda Model-5,Honda,2019,646813,126266,Petrol,Dealer,Automatic,Second Owner,16.7,1398.0,72.3
+Mahindra Model-8,Mahindra,2021,346484,193075,Petrol,Individual,Manual,First Owner,26.6,1197.0,66.0
+Hyundai Model-8,Hyundai,2012,185153,8679,Petrol,Individual,Manual,Second Owner,15.5,998.0,58.4
+Renault Model-9,Renault,2022,613784,45308,Diesel,Trustmark Dealer,Automatic,First Owner,20.9,1248.0,73.0
+Tata Model-3,Tata,2013,256847,175914,Diesel,Individual,Automatic,First Owner,14.3,1248.0,
+Honda Model-3,Honda,2012,438688,190010,Petrol,Individual,Automatic,Second Owner,19.5,1968.0,99.5
+Honda Model-9,Honda,2018,526049,10695,Petrol,Individual,Manual,First Owner,16.4,1968.0,143.0
+Volkswagen Model-7,Volkswagen,2022,587637,63499,Petrol,Individual,Automatic,Second Owner,15.3,1398.0,81.0
+Mahindra Model-4,Mahindra,2016,377854,28382,CNG,Individual,Automatic,First Owner,29.3,1498.0,88.8
+Ford Model-1,Ford,2023,614590,19235,Diesel,Dealer,Manual,Second Owner,13.2,1968.0,129.6
+Renault Model-7,Renault,2018,141338,198295,Petrol,Individual,Manual,First Owner,25.7,796.0,45.0
+Mahindra Model-6,Mahindra,2021,320923,138438,Petrol,Individual,Manual,Second Owner,29.7,1398.0,107.0
+Volkswagen Model-3,Volkswagen,2007,50000,163539,Diesel,Dealer,Manual,First Owner,10.4,1248.0,65.6
+Maruti Model-5,Maruti,2011,50000,195388,Petrol,Dealer,Manual,First Owner,,1248.0,79.0
+Mahindra Model-3,Mahindra,2021,324392,117468,Petrol,Trustmark Dealer,Manual,First Owner,15.1,998.0,75.3
+Tata Model-8,Tata,2016,489018,11764,Petrol,Trustmark Dealer,Manual,Second Owner,10.8,2494.0,170.8
+Renault Model-5,Renault,2013,194018,118831,Diesel,Individual,Automatic,First Owner,18.1,796.0,46.8
+Volkswagen Model-6,Volkswagen,2019,454753,66836,Petrol,Dealer,Automatic,Third Owner,28.7,1498.0,93.8
+Maruti Model-2,Maruti,2022,601905,36923,Petrol,Dealer,Automatic,Third Owner,10.2,1582.0,112.6
+Toyota Model-8,Toyota,2017,427551,100711,CNG,Trustmark Dealer,Manual,First Owner,21.8,1398.0,110.7
+Volkswagen Model-9,Volkswagen,2012,247770,21292,Petrol,Dealer,Manual,Second Owner,20.0,1968.0,151.1
+Toyota Model-3,Toyota,2018,729663,129913,Petrol,Trustmark Dealer,Automatic,First Owner,27.5,2179.0,131.3
+Renault Model-6,Renault,2012,75020,137686,Petrol,Dealer,Manual,First Owner,11.7,998.0,79.8
+Honda Model-6,Honda,2018,533930,25939,Petrol,Individual,Automatic,Second Owner,23.6,1248.0,62.5
+Volkswagen Model-2,Volkswagen,2011,377811,23800,Diesel,Dealer,Automatic,Second Owner,23.6,2179.0,110.8
+Hyundai Model-8,Hyundai,2016,323601,61440,Petrol,Trustmark Dealer,Manual,Second Owner,23.4,1398.0,104.5
+Toyota Model-5,Toyota,2015,401503,159318,Petrol,Trustmark Dealer,Automatic,First Owner,28.8,1197.0,67.0
+Tata Model-8,Tata,2015,296664,132521,Diesel,Individual,Manual,First Owner,26.5,1498.0,77.6
+Hyundai Model-8,Hyundai,2017,297023,188877,Diesel,Dealer,Manual,First Owner,10.8,1197.0,68.4
+Kia Model-3,Kia,2022,823187,126327,Diesel,Individual,Automatic,Second Owner,19.4,1398.0,87.8
+Kia Model-5,Kia,2006,97022,54648,Petrol,Individual,Manual,Second Owner,18.0,1197.0,86.1
+Maruti Model-7,Maruti,2019,435232,120192,Petrol,Individual,Automatic,Second Owner,16.2,1498.0,103.0
+Honda Model-5,Honda,2022,791008,192923,Diesel,Individual,Manual,First Owner,19.0,2494.0,142.5
+Renault Model-6,Renault,2019,193979,167760,Petrol,Dealer,Manual,First Owner,17.7,1398.0,91.0
+Volkswagen Model-2,Volkswagen,2023,753769,98498,Diesel,Individual,Manual,First Owner,18.6,2179.0,169.5
+Ford Model-8,Ford,2016,392657,34764,Diesel,Dealer,Automatic,First Owner,29.6,1197.0,89.1
+Tata Model-5,Tata,2017,369940,37470,Diesel,Individual,Manual,First Owner,11.8,1498.0,89.4
+Toyota Model-6,Toyota,2015,345116,174573,Petrol,Individual,Manual,Third Owner,28.4,1968.0,156.4
+Renault Model-1,Renault,2009,200510,62207,Petrol,Individual,Automatic,Third Owner,19.6,1582.0,112.7
+Hyundai Model-2,Hyundai,2005,50000,67157,Diesel,Individual,Manual,Second Owner,22.5,1498.0,77.7
+Kia Model-4,Kia,2007,115138,139288,Petrol,Individual,Automatic,First Owner,26.6,998.0,51.0
+Tata Model-9,Tata,2023,401014,158144,Petrol,Individual,Manual,First Owner,17.2,1582.0,87.1
+Ford Model-6,Ford,2011,221923,98778,CNG,Dealer,Automatic,Third Owner,18.6,1968.0,141.4
+Volkswagen Model-8,Volkswagen,2016,191673,135016,CNG,Individual,Automatic,First Owner,18.2,796.0,44.2
+Maruti Model-2,Maruti,2019,423495,129288,Petrol,Individual,Manual,Third Owner,17.5,2179.0,142.4
+Ford Model-5,Ford,2009,50000,173204,Petrol,Individual,Manual,First Owner,28.5,1248.0,65.9
+Tata Model-1,Tata,2019,469972,115573,Petrol,Trustmark Dealer,Automatic,First Owner,26.6,1968.0,152.8
+Ford Model-4,Ford,2012,364398,125730,Diesel,Trustmark Dealer,Manual,Third Owner,12.2,2494.0,150.4
+Tata Model-1,Tata,2014,410457,153933,CNG,Dealer,Automatic,First Owner,12.2,1582.0,122.2
+Tata Model-9,Tata,2020,543386,69186,Petrol,Individual,Manual,Second Owner,18.6,2494.0,195.4
+Mahindra Model-2,Mahindra,2012,126456,9960,Petrol,Individual,Manual,Second Owner,12.0,1582.0,79.4
+Toyota Model-7,Toyota,2005,50000,23781,CNG,Trustmark Dealer,Manual,First Owner,22.4,998.0,63.8
+Kia Model-3,Kia,2016,402916,36126,Petrol,Individual,Automatic,First Owner,12.9,796.0,40.4
+Mahindra Model-2,Mahindra,2009,50000,158650,Petrol,Individual,Manual,Second Owner,20.4,1248.0,96.4
+Volkswagen Model-4,Volkswagen,2007,449335,111034,Electric,Individual,Automatic,Second Owner,10.1,998.0,65.4
+Mahindra Model-7,Mahindra,2005,144632,22883,Petrol,Individual,Automatic,First Owner,16.3,1968.0,102.8
+Honda Model-7,Honda,2008,452101,34782,Diesel,Individual,Manual,Third Owner,23.5,2494.0,133.0
+Honda Model-9,Honda,2012,280884,61387,Petrol,Dealer,Manual,First Owner,19.7,1582.0,97.3
+Kia Model-3,Kia,2007,314949,153051,Petrol,Individual,Automatic,First Owner,29.6,1968.0,153.9
+Ford Model-7,Ford,2014,277002,38746,Diesel,Dealer,Manual,First Owner,27.5,1498.0,106.0
+Toyota Model-6,Toyota,2006,115207,71266,Petrol,Individual,Automatic,First Owner,17.2,796.0,60.5
+Kia Model-7,Kia,2015,983188,5056,Electric,Individual,Manual,First Owner,10.9,2179.0,132.9
+Tata Model-7,Tata,2014,195222,36457,Diesel,Trustmark Dealer,Manual,Fourth & Above Owner,26.9,1498.0,76.8
+Hyundai Model-5,Hyundai,2018,608005,138315,Petrol,Individual,Automatic,First Owner,28.2,2494.0,197.6
+Toyota Model-9,Toyota,2011,102497,191103,Petrol,Dealer,Manual,First Owner,26.4,796.0,40.2
+Toyota Model-7,Toyota,2006,135928,137773,Petrol,Dealer,Manual,First Owner,12.6,796.0,62.4
+Tata Model-7,Tata,2013,259316,192453,Petrol,Individual,Manual,Second Owner,30.0,1968.0,120.2
+Tata Model-3,Tata,2020,386141,186510,Petrol,Trustmark Dealer,Manual,Third Owner,15.2,1498.0,75.4
+Maruti Model-1,Maruti,2017,329247,78839,Petrol,Individual,Manual,First Owner,24.5,1968.0,139.1
+Kia Model-5,Kia,2013,583690,85636,Petrol,Trustmark Dealer,Automatic,First Owner,28.2,1968.0,156.3
+Tata Model-8,Tata,2008,157269,112697,Diesel,Individual,Manual,First Owner,14.7,1968.0,155.4
+Honda Model-5,Honda,2014,617221,71483,Diesel,Trustmark Dealer,Manual,First Owner,28.2,2494.0,136.7
+Volkswagen Model-3,Volkswagen,2016,493532,25505,Diesel,Individual,Automatic,First Owner,16.2,1582.0,87.7
+Hyundai Model-9,Hyundai,2021,473514,142625,Petrol,Dealer,Manual,First Owner,29.5,1582.0,105.9
+Kia Model-2,Kia,2018,582248,38525,Petrol,Dealer,Manual,First Owner,15.6,2494.0,172.4
+Renault Model-3,Renault,2018,446214,101008,Diesel,Trustmark Dealer,Automatic,Second Owner,29.1,1248.0,90.1
+Honda Model-4,Honda,2006,362600,49348,Petrol,Trustmark Dealer,Automatic,First Owner,11.1,2179.0,120.8
+Ford Model-1,Ford,2015,191923,12273,Petrol,Dealer,Manual,Third Owner,24.2,998.0,78.6
+Tata Model-4,Tata,2020,670658,69236,Diesel,Trustmark Dealer,Automatic,Third Owner,20.6,2179.0,150.7
+Renault Model-4,Renault,2023,729772,139607,Diesel,Individual,Manual,Second Owner,19.6,2494.0,188.1
+Tata Model-9,Tata,2010,50000,154749,Petrol,Individual,Automatic,First Owner,14.5,1197.0,79.2
+Toyota Model-8,Toyota,2023,589115,112157,Petrol,Individual,Manual,First Owner,24.1,998.0,62.3
+Honda Model-2,Honda,2009,300132,5908,Diesel,Individual,Manual,First Owner,13.8,1248.0,99.0
+Toyota Model-7,Toyota,2008,310372,113352,Diesel,Individual,Manual,Second Owner,21.1,1398.0,94.3
+Maruti Model-6,Maruti,2019,325972,100967,Diesel,Dealer,Manual,First Owner,15.1,998.0,75.9
+Toyota Model-7,Toyota,2008,182801,93989,Diesel,Individual,Manual,Third Owner,29.1,796.0,62.6
+Maruti Model-4,Maruti,2014,603357,40079,Diesel,Dealer,Automatic,Third Owner,10.6,2494.0,175.2
+Maruti Model-5,Maruti,2007,50000,116889,Petrol,Individual,Manual,First Owner,14.0,1398.0,92.9
+Renault Model-6,Renault,2009,134661,54323,Petrol,Individual,Manual,Second Owner,14.8,2179.0,109.2
+Tata Model-9,Tata,2010,92352,181392,Diesel,Dealer,Manual,First Owner,18.3,1398.0,71.6
+Ford Model-2,Ford,2012,430574,94909,Diesel,Dealer,Manual,First Owner,14.7,2494.0,139.7
+Toyota Model-9,Toyota,2011,505096,51105,Diesel,Dealer,Automatic,First Owner,19.8,2179.0,121.1
+Honda Model-1,Honda,2014,406481,166236,Petrol,Dealer,Manual,First Owner,27.4,2494.0,
+Maruti Model-4,Maruti,2010,109013,137957,Petrol,Individual,Manual,Third Owner,24.2,1498.0,88.6
+Tata Model-5,Tata,2018,257231,193891,CNG,Dealer,Manual,First Owner,21.6,1197.0,72.8
+Hyundai Model-9,Hyundai,2008,330297,6049,Diesel,Individual,Automatic,First Owner,11.8,1248.0,78.1
+Kia Model-6,Kia,2017,345629,58281,CNG,Individual,Manual,Second Owner,23.9,1248.0,66.1
+Renault Model-4,Renault,2021,341173,48271,Diesel,Individual,Manual,Second Owner,13.3,796.0,40.8
+Ford Model-2,Ford,2011,104140,71697,Diesel,Individual,Manual,First Owner,25.7,1197.0,84.1
+Mahindra Model-5,Mahindra,2008,136183,41534,Diesel,Individual,Manual,Third Owner,15.0,1197.0,79.1
+Renault Model-8,Renault,2018,158960,98034,CNG,Trustmark Dealer,Manual,Second Owner,18.3,796.0,50.4
+Hyundai Model-8,Hyundai,2007,390372,63097,Diesel,Trustmark Dealer,Automatic,First Owner,17.0,2179.0,150.4
+Kia Model-6,Kia,2009,156772,189885,Diesel,Individual,Automatic,First Owner,27.2,,59.6
+Hyundai Model-1,Hyundai,2020,753970,30037,Petrol,Individual,Automatic,First Owner,12.5,2179.0,136.9
+Toyota Model-8,Toyota,2008,50000,172079,Petrol,Individual,Manual,Third Owner,21.3,796.0,55.1
+Maruti Model-4,Maruti,2006,50000,32278,Diesel,Individual,Manual,Second Owner,12.8,998.0,78.4
+Ford Model-2,Ford,2022,233358,144344,Petrol,Trustmark Dealer,Manual,Third Owner,24.1,998.0,75.0
+Volkswagen Model-1,Volkswagen,2023,437404,193255,Petrol,Individual,Automatic,First Owner,28.1,1498.0,94.0
+Maruti Model-7,Maruti,2023,455597,104173,Petrol,Dealer,Manual,First Owner,18.7,,109.7
+Volkswagen Model-2,Volkswagen,2021,361495,43294,Petrol,Individual,Automatic,First Owner,19.8,796.0,44.0
+Kia Model-4,Kia,2018,485665,78277,Petrol,Trustmark Dealer,Manual,First Owner,28.5,1197.0,80.0
+Tata Model-4,Tata,2023,217333,198581,Petrol,Individual,Manual,Second Owner,20.4,998.0,79.3
+Mahindra Model-1,Mahindra,2017,340344,9694,CNG,Dealer,Manual,Second Owner,19.8,1968.0,129.0
+Honda Model-2,Honda,2016,506110,63150,Petrol,Individual,Manual,First Owner,21.6,2179.0,169.6
+Maruti Model-1,Maruti,2010,95208,72470,Petrol,Dealer,Automatic,First Owner,23.8,998.0,62.1
+Ford Model-6,Ford,2008,50000,26556,Petrol,Individual,Automatic,First Owner,12.1,998.0,79.8
+Hyundai Model-3,Hyundai,2023,683240,185927,Diesel,Individual,Manual,First Owner,26.4,2494.0,168.0
+Ford Model-1,Ford,2020,430274,54086,Petrol,Trustmark Dealer,Manual,First Owner,18.7,2179.0,111.7
+Kia Model-8,Kia,2017,505374,154979,Diesel,Trustmark Dealer,Automatic,First Owner,11.4,1248.0,84.4
+Volkswagen Model-4,Volkswagen,2008,235016,184559,Diesel,Trustmark Dealer,Automatic,First Owner,25.7,1398.0,81.4
+Hyundai Model-7,Hyundai,2021,638131,165230,Diesel,Dealer,Manual,First Owner,17.5,2179.0,111.1
+Honda Model-2,Honda,2005,85662,156365,Petrol,Dealer,Manual,First Owner,12.0,1498.0,111.8
+Honda Model-6,Honda,2022,778532,181833,Diesel,Individual,Manual,First Owner,22.7,2494.0,145.3
+Maruti Model-6,Maruti,2021,540309,104468,Petrol,Individual,Manual,Second Owner,27.6,2179.0,161.0
+Kia Model-7,Kia,2019,437658,38387,CNG,Individual,Manual,First Owner,,2179.0,127.8
+Tata Model-1,Tata,2015,243666,176822,Diesel,Dealer,Manual,Fourth & Above Owner,29.2,1582.0,88.3
+Kia Model-1,Kia,2017,612655,73602,Petrol,Individual,Manual,First Owner,27.4,2494.0,197.6
+Volkswagen Model-2,Volkswagen,2005,50000,157328,Petrol,Individual,Manual,First Owner,10.0,2179.0,132.6
+Ford Model-2,Ford,2021,436990,141666,Petrol,Dealer,Manual,First Owner,17.6,1398.0,95.1
+Honda Model-5,Honda,2010,510164,7460,Diesel,Dealer,Automatic,First Owner,26.4,1398.0,
+Ford Model-1,Ford,2008,173065,77356,Petrol,Individual,Automatic,Third Owner,17.3,1968.0,131.5
+Ford Model-2,Ford,2020,579092,59698,Diesel,Individual,Manual,First Owner,22.0,2494.0,193.1
+Ford Model-6,Ford,2019,353146,106746,Petrol,Individual,Automatic,Third Owner,22.1,1248.0,87.7
+Honda Model-3,Honda,2019,784774,21191,Diesel,Individual,Automatic,Third Owner,17.3,2179.0,135.3
+Renault Model-4,Renault,2010,90855,89631,Diesel,Individual,Manual,Second Owner,28.1,1582.0,120.0
+Toyota Model-1,Toyota,2019,680976,15529,Diesel,Dealer,Manual,Second Owner,20.1,1582.0,87.7
+Volkswagen Model-5,Volkswagen,2018,408160,37175,Diesel,Dealer,Automatic,Second Owner,19.3,1197.0,79.4
+Renault Model-4,Renault,2015,356049,22675,Petrol,Dealer,Automatic,First Owner,30.0,1248.0,98.0
+Volkswagen Model-8,Volkswagen,2011,209088,179230,Petrol,Individual,Automatic,Second Owner,19.9,1582.0,108.8
+Hyundai Model-3,Hyundai,2013,370740,51798,Diesel,Dealer,Automatic,First Owner,13.6,1398.0,104.2
+Kia Model-1,Kia,2020,639085,75910,Petrol,Individual,Automatic,First Owner,20.3,1197.0,83.3
+Kia Model-5,Kia,2009,50000,135400,Petrol,Dealer,Manual,First Owner,26.3,796.0,59.8
+Mahindra Model-1,Mahindra,2014,193760,162048,Petrol,Dealer,Manual,Second Owner,25.5,1582.0,123.9
+Kia Model-5,Kia,2022,447172,199188,Petrol,Individual,Manual,Third Owner,25.8,1498.0,87.2
+Honda Model-9,Honda,2007,303379,83678,Petrol,Individual,Manual,First Owner,24.2,2494.0,137.4
+Tata Model-5,Tata,2017,469709,67821,CNG,Trustmark Dealer,Automatic,Third Owner,15.1,1582.0,102.1
+Maruti Model-2,Maruti,2015,166167,17204,Petrol,Individual,Manual,First Owner,27.2,998.0,70.9
+Mahindra Model-2,Mahindra,2021,601427,191737,Diesel,Dealer,Automatic,First Owner,27.9,1248.0,70.9
+Maruti Model-9,Maruti,2017,235706,12394,Petrol,Individual,Manual,First Owner,13.9,998.0,50.0
+Volkswagen Model-5,Volkswagen,2010,277332,69814,Diesel,Dealer,Manual,First Owner,12.6,1968.0,118.6
+Maruti Model-8,Maruti,2021,442653,38593,Petrol,Individual,Manual,First Owner,29.5,1582.0,125.1
+Maruti Model-4,Maruti,2017,149658,178036,CNG,Individual,Manual,Second Owner,27.4,796.0,56.4
+Mahindra Model-2,Mahindra,2023,396101,120064,CNG,Dealer,Automatic,Third Owner,27.9,998.0,61.9
+Hyundai Model-4,Hyundai,2023,629070,58365,Petrol,Individual,Automatic,First Owner,27.7,998.0,55.7
+Ford Model-4,Ford,2014,202193,136515,CNG,Individual,Automatic,First Owner,20.8,1248.0,75.7
+Kia Model-9,Kia,2007,365104,164252,Electric,Individual,Manual,Third Owner,22.9,1197.0,
+Kia Model-6,Kia,2018,434173,184863,Diesel,Individual,Manual,Second Owner,20.9,796.0,42.3
+Honda Model-6,Honda,2023,549142,179737,Diesel,Individual,Manual,First Owner,11.0,998.0,77.0
+Mahindra Model-5,Mahindra,2009,72334,108700,Petrol,Individual,Manual,First Owner,24.9,2179.0,174.2
+Honda Model-6,Honda,2009,250404,102077,Diesel,Trustmark Dealer,Automatic,Third Owner,20.1,796.0,43.7
+Tata Model-1,Tata,2021,522058,139537,Petrol,Individual,Automatic,Second Owner,23.0,2179.0,112.5
+Tata Model-5,Tata,2014,392370,73247,Petrol,Dealer,Automatic,First Owner,20.1,1582.0,94.7
+Honda Model-6,Honda,2009,421100,187631,Electric,Individual,Manual,First Owner,19.8,998.0,63.7
+Mahindra Model-8,Mahindra,2008,50000,161270,Petrol,Individual,Automatic,Third Owner,13.4,,56.0
+Honda Model-4,Honda,2010,357635,59740,Diesel,Trustmark Dealer,Manual,First Owner,15.6,1398.0,82.5
+Kia Model-5,Kia,2008,245412,158560,Diesel,Individual,Automatic,Fourth & Above Owner,13.2,1398.0,78.3
+Renault Model-4,Renault,2011,50000,174587,CNG,Trustmark Dealer,Manual,First Owner,13.9,1248.0,91.4
+Toyota Model-7,Toyota,2011,816146,32898,Electric,Individual,Manual,Second Owner,29.5,2494.0,178.0
+Maruti Model-6,Maruti,2022,667392,137991,Petrol,Dealer,Manual,First Owner,13.1,2494.0,172.2
+Toyota Model-4,Toyota,2007,243298,186142,Petrol,Dealer,Automatic,First Owner,15.4,1197.0,73.8
+Mahindra Model-6,Mahindra,2005,50000,67613,Petrol,Trustmark Dealer,Manual,Third Owner,21.8,1248.0,96.4
+Toyota Model-4,Toyota,2008,304604,101707,Petrol,Dealer,Manual,First Owner,22.2,2494.0,197.2
+Tata Model-8,Tata,2010,123111,116777,Petrol,Dealer,Automatic,Second Owner,13.1,1248.0,68.9
+Volkswagen Model-3,Volkswagen,2013,76699,52003,Petrol,Individual,Manual,First Owner,25.9,998.0,56.6
+Maruti Model-8,Maruti,2018,480608,53478,Diesel,Individual,Manual,First Owner,25.7,1398.0,91.9
+Ford Model-2,Ford,2016,213170,150506,Diesel,Trustmark Dealer,Manual,First Owner,14.7,1398.0,73.7
+Mahindra Model-6,Mahindra,2008,50000,182318,Petrol,Individual,Manual,Second Owner,,1398.0,88.2
+Maruti Model-8,Maruti,2016,546822,172721,Diesel,Individual,Automatic,First Owner,28.8,2494.0,
+Toyota Model-1,Toyota,2014,401514,64030,Petrol,Dealer,Automatic,First Owner,26.5,796.0,52.3
+Tata Model-6,Tata,2011,50000,189133,Petrol,Individual,Manual,First Owner,24.0,1498.0,89.8
+Hyundai Model-9,Hyundai,2007,164860,138071,Diesel,Trustmark Dealer,Automatic,Second Owner,11.6,998.0,66.1
+Renault Model-2,Renault,2018,405492,150921,Diesel,Dealer,Manual,Second Owner,18.4,1582.0,124.6
+Ford Model-1,Ford,2014,268749,57800,Diesel,Dealer,Manual,First Owner,21.2,1248.0,70.1
+Renault Model-2,Renault,2020,405423,10445,Petrol,Trustmark Dealer,Manual,First Owner,13.7,1398.0,97.4
+Maruti Model-5,Maruti,2020,240944,154112,Diesel,Individual,Manual,Third Owner,19.0,1398.0,71.7
+Tata Model-6,Tata,2014,302066,5246,Diesel,Individual,Manual,First Owner,22.0,1398.0,72.7
+Tata Model-1,Tata,2017,338841,36153,Diesel,Dealer,Automatic,Third Owner,16.5,998.0,66.4
+Toyota Model-7,Toyota,2010,516910,10212,Diesel,Individual,Automatic,Third Owner,25.6,1398.0,74.3
+Kia Model-4,Kia,2016,363569,139411,CNG,Dealer,Manual,Second Owner,26.8,1197.0,60.7
+Toyota Model-9,Toyota,2013,360269,61238,Diesel,Trustmark Dealer,Manual,First Owner,16.5,1248.0,68.8
+Kia Model-6,Kia,2017,468877,155466,Diesel,Individual,Automatic,Third Owner,26.8,998.0,
+Kia Model-9,Kia,2008,587796,58871,Electric,Individual,Automatic,Second Owner,12.1,1248.0,88.7
+Ford Model-1,Ford,2015,565785,105672,Diesel,Trustmark Dealer,Automatic,Second Owner,26.8,2179.0,122.2
+Toyota Model-4,Toyota,2022,720147,39607,Petrol,Individual,Manual,First Owner,13.1,1968.0,137.9
+Hyundai Model-2,Hyundai,2015,567438,57055,Diesel,Dealer,Automatic,First Owner,11.7,1197.0,66.4
+Honda Model-6,Honda,2008,55333,109509,Petrol,Individual,Manual,First Owner,22.8,796.0,54.4
+Honda Model-4,Honda,2022,451289,140467,Petrol,Trustmark Dealer,Manual,Second Owner,19.4,796.0,49.6
+Toyota Model-9,Toyota,2005,171921,132378,Diesel,Dealer,Manual,Second Owner,28.2,1498.0,104.3
+Toyota Model-3,Toyota,2011,254768,151362,CNG,Dealer,Manual,First Owner,17.3,1197.0,95.6
+Renault Model-1,Renault,2010,50000,92687,CNG,Dealer,Manual,First Owner,15.7,1248.0,97.5
+Ford Model-1,Ford,2019,238628,70078,Petrol,Individual,Manual,First Owner,20.0,796.0,39.9
+Toyota Model-9,Toyota,2022,661816,139763,Petrol,Individual,Manual,Second Owner,19.1,1968.0,150.7
+Renault Model-9,Renault,2015,233899,143542,Petrol,Dealer,Automatic,Third Owner,16.9,796.0,41.4
+Kia Model-5,Kia,2019,800358,139913,Electric,Individual,Manual,First Owner,23.9,1398.0,109.9
+Tata Model-2,Tata,2020,698937,107652,Electric,Dealer,Manual,First Owner,25.2,1498.0,87.6
+Tata Model-9,Tata,2011,105969,68197,Diesel,Trustmark Dealer,Manual,First Owner,27.1,998.0,61.3
+Kia Model-8,Kia,2014,472771,60773,Diesel,Dealer,Automatic,Second Owner,29.5,1582.0,83.4
+Mahindra Model-6,Mahindra,2016,204112,153848,Diesel,Dealer,Manual,Second Owner,15.3,1582.0,84.4
+Renault Model-7,Renault,2018,293784,123943,Diesel,Dealer,Manual,Third Owner,24.3,796.0,57.2
+Renault Model-6,Renault,2009,50000,32584,Petrol,Dealer,Manual,First Owner,17.9,1248.0,97.8
+Kia Model-5,Kia,2022,620368,140372,Petrol,Individual,Automatic,Fourth & Above Owner,23.5,1248.0,85.3
+Hyundai Model-4,Hyundai,2009,420677,8338,Diesel,Individual,Automatic,First Owner,19.5,1398.0,99.9
+Volkswagen Model-7,Volkswagen,2007,50000,67601,Diesel,Individual,Manual,Second Owner,29.9,796.0,58.0
+Maruti Model-4,Maruti,2009,50000,141559,Petrol,Dealer,Manual,First Owner,24.6,796.0,46.1
+Kia Model-9,Kia,2021,663157,41282,CNG,Dealer,Automatic,Third Owner,29.0,1582.0,81.2
+Toyota Model-5,Toyota,2023,719251,120447,Petrol,Dealer,Manual,Second Owner,26.7,2179.0,109.1
+Toyota Model-8,Toyota,2023,616886,100798,Petrol,Individual,Automatic,Second Owner,28.1,796.0,48.2
+Ford Model-6,Ford,2016,217726,135963,Diesel,Dealer,Manual,Third Owner,26.3,998.0,57.1
+Kia Model-4,Kia,2013,307314,113611,Diesel,Individual,Manual,First Owner,19.2,1498.0,77.7
+Ford Model-3,Ford,2005,50000,164876,Diesel,Dealer,Manual,First Owner,15.0,1498.0,83.0
+Kia Model-6,Kia,2022,414647,145987,Petrol,Dealer,Manual,Third Owner,17.4,998.0,53.6
+Renault Model-1,Renault,2008,201952,16158,Petrol,Individual,Automatic,First Owner,10.4,2179.0,168.8
+Maruti Model-2,Maruti,2014,391008,15547,Diesel,Individual,Automatic,First Owner,20.5,1248.0,67.7
+Renault Model-7,Renault,2011,147641,93713,Diesel,Dealer,Manual,First Owner,20.1,1582.0,104.6
+Volkswagen Model-4,Volkswagen,2005,126552,7459,Petrol,Dealer,Automatic,Second Owner,20.5,1498.0,101.6
+Tata Model-5,Tata,2021,467323,164840,Diesel,Individual,Manual,First Owner,29.5,1197.0,79.4
+Honda Model-1,Honda,2006,205096,68146,Petrol,Trustmark Dealer,Manual,First Owner,28.2,1968.0,104.2
+Kia Model-2,Kia,2015,335460,108577,Diesel,Dealer,Manual,First Owner,13.2,1582.0,94.2
+Volkswagen Model-4,Volkswagen,2013,478638,186942,Diesel,Trustmark Dealer,Automatic,First Owner,17.4,2179.0,112.3
+Tata Model-8,Tata,2011,231955,112761,Petrol,Individual,Automatic,Third Owner,18.5,1197.0,74.1
+Mahindra Model-4,Mahindra,2021,395976,108727,Petrol,Dealer,Automatic,Fourth & Above Owner,17.2,796.0,
+Maruti Model-3,Maruti,2021,598116,55460,Diesel,Trustmark Dealer,Automatic,Second Owner,26.0,998.0,66.7
+Ford Model-3,Ford,2006,50000,87970,Diesel,Dealer,Automatic,First Owner,20.5,796.0,56.3
+Ford Model-5,Ford,2010,97943,196889,Diesel,Dealer,Automatic,Third Owner,21.4,1398.0,92.2
+Renault Model-3,Renault,2018,568926,174319,Diesel,Individual,Automatic,Second Owner,27.1,2494.0,157.2
+Toyota Model-8,Toyota,2010,505955,20419,Diesel,Individual,Automatic,First Owner,26.1,998.0,61.5
+Tata Model-5,Tata,2006,244707,40577,Electric,Individual,Manual,Third Owner,12.6,1197.0,90.1
+Mahindra Model-7,Mahindra,2005,50000,7921,Petrol,Individual,Manual,Second Owner,24.3,1968.0,111.4
+Volkswagen Model-8,Volkswagen,2014,305433,140748,Petrol,Individual,Manual,Second Owner,18.7,2494.0,179.6
+Maruti Model-5,Maruti,2009,50000,185756,Petrol,Individual,Manual,Second Owner,15.9,1398.0,101.7
+Tata Model-8,Tata,2006,50000,149535,Petrol,Trustmark Dealer,Manual,First Owner,11.0,1248.0,78.1
+Mahindra Model-3,Mahindra,2020,392539,161546,Diesel,Individual,Manual,First Owner,19.7,1398.0,82.4
+Honda Model-7,Honda,2006,353024,45935,Petrol,Dealer,Automatic,Second Owner,17.1,2494.0,159.9
+Kia Model-8,Kia,2014,208330,130534,CNG,Dealer,Manual,First Owner,15.0,1498.0,79.1
+Ford Model-7,Ford,2006,50000,194668,Diesel,Dealer,Manual,First Owner,23.9,1582.0,81.3
+Volkswagen Model-2,Volkswagen,2020,601604,77828,Diesel,Individual,Manual,Second Owner,25.4,2179.0,116.2
+Ford Model-8,Ford,2020,398554,128649,Petrol,Dealer,Automatic,Second Owner,14.9,796.0,44.3
+Volkswagen Model-6,Volkswagen,2023,369682,94062,Petrol,Dealer,Manual,First Owner,11.0,1248.0,81.3
+Renault Model-3,Renault,2011,144212,60152,Petrol,Dealer,Manual,Second Owner,27.0,2179.0,164.5
+Toyota Model-4,Toyota,2016,524745,101491,Petrol,Dealer,Automatic,Third Owner,10.2,1398.0,79.8
+Volkswagen Model-7,Volkswagen,2019,597805,91569,Petrol,Trustmark Dealer,Automatic,Second Owner,28.7,1968.0,153.6
+Ford Model-3,Ford,2012,132946,77467,Diesel,Dealer,Manual,First Owner,22.6,796.0,62.6
+Renault Model-1,Renault,2010,50000,188648,CNG,Individual,Manual,First Owner,16.4,1248.0,98.3
+Volkswagen Model-6,Volkswagen,2014,290420,161844,CNG,Dealer,Manual,First Owner,14.9,2179.0,163.7
+Honda Model-3,Honda,2007,204220,152435,Diesel,Individual,Automatic,First Owner,10.2,796.0,48.5
+Toyota Model-6,Toyota,2023,513149,164562,Petrol,Trustmark Dealer,Manual,First Owner,14.7,796.0,41.5
+Volkswagen Model-3,Volkswagen,2021,332777,195076,CNG,Individual,Manual,First Owner,12.8,1248.0,83.7
+Renault Model-6,Renault,2011,50000,127537,CNG,Individual,Manual,First Owner,22.2,1197.0,79.9
+Tata Model-4,Tata,2008,50000,58806,Petrol,Dealer,Manual,Third Owner,13.3,1582.0,119.4
+Hyundai Model-4,Hyundai,2018,567533,136332,Diesel,Dealer,Automatic,First Owner,20.6,1197.0,95.6
+Mahindra Model-2,Mahindra,2019,290790,80992,Petrol,Individual,Manual,Second Owner,21.8,796.0,51.9
+Hyundai Model-4,Hyundai,2012,424528,27320,Diesel,Dealer,Manual,Second Owner,16.0,2494.0,150.5
+Hyundai Model-4,Hyundai,2019,798810,83971,Electric,Trustmark Dealer,Manual,First Owner,10.7,998.0,55.5
+Maruti Model-7,Maruti,2018,489029,178217,Petrol,Individual,Manual,Third Owner,10.7,2494.0,125.1
+Honda Model-5,Honda,2013,207207,199760,CNG,Trustmark Dealer,Manual,Second Owner,10.5,1248.0,81.5
+Tata Model-8,Tata,2012,191709,53581,Diesel,Individual,Automatic,First Owner,24.8,796.0,53.1
+Kia Model-7,Kia,2021,926228,98645,Electric,Dealer,Automatic,Second Owner,16.4,796.0,59.5
+Volkswagen Model-9,Volkswagen,2006,134796,25754,Petrol,Dealer,Automatic,First Owner,25.9,1968.0,128.2
+Mahindra Model-8,Mahindra,2007,159044,74837,Diesel,Individual,Automatic,Second Owner,18.6,1582.0,122.6
+Toyota Model-9,Toyota,2012,505219,143279,Petrol,Individual,Automatic,First Owner,19.1,1968.0,135.5
+Tata Model-1,Tata,2016,85017,163992,Petrol,Individual,Manual,Third Owner,20.3,1248.0,93.9
+Ford Model-3,Ford,2005,50000,128746,Petrol,Dealer,Automatic,First Owner,24.3,1498.0,81.6
+Kia Model-5,Kia,2014,760624,119780,Electric,Dealer,Automatic,Second Owner,15.5,1197.0,90.6
+Maruti Model-9,Maruti,2007,238044,92081,Diesel,Dealer,Automatic,First Owner,12.4,,138.3
+Maruti Model-8,Maruti,2010,69869,29016,CNG,Individual,Manual,Second Owner,21.1,1248.0,68.8
+Tata Model-7,Tata,2011,150550,65522,CNG,Individual,Manual,Second Owner,16.5,1197.0,66.7
+Renault Model-2,Renault,2022,489477,125896,Petrol,Individual,Automatic,First Owner,18.8,1248.0,97.1
+Hyundai Model-6,Hyundai,2015,409538,190140,Petrol,Individual,Automatic,Second Owner,22.9,1498.0,76.3
+Ford Model-4,Ford,2023,519973,117099,Petrol,Dealer,Automatic,First Owner,19.9,1582.0,101.1
+Maruti Model-5,Maruti,2009,50000,156174,Petrol,Trustmark Dealer,Manual,Third Owner,22.4,1582.0,94.0
+Mahindra Model-5,Mahindra,2023,376165,109429,Petrol,Dealer,Manual,First Owner,20.9,1248.0,87.3
+Maruti Model-4,Maruti,2015,325309,6924,Petrol,Individual,Manual,Third Owner,24.8,1968.0,148.0
+Toyota Model-4,Toyota,2016,566850,90015,Petrol,Trustmark Dealer,Automatic,Third Owner,24.1,1582.0,96.2
+Volkswagen Model-4,Volkswagen,2014,146355,109987,Petrol,Dealer,Manual,First Owner,20.7,998.0,62.7
+Maruti Model-2,Maruti,2012,140034,59333,Petrol,Trustmark Dealer,Manual,First Owner,23.6,1968.0,156.4
+Toyota Model-1,Toyota,2013,411602,182171,Petrol,Dealer,Automatic,First Owner,27.5,2179.0,160.2
+Tata Model-2,Tata,2008,322319,193418,Electric,Individual,Manual,Third Owner,18.6,1398.0,107.5
+Tata Model-7,Tata,2009,194940,131372,Diesel,Individual,Automatic,First Owner,18.3,1248.0,78.8
+Kia Model-1,Kia,2012,561746,186134,Electric,Dealer,Manual,Second Owner,25.3,1248.0,71.2
+Maruti Model-6,Maruti,2013,270621,136378,Petrol,Individual,Automatic,Third Owner,21.7,1248.0,77.8
+Mahindra Model-4,Mahindra,2019,349821,93495,Petrol,Individual,Manual,First Owner,11.4,1498.0,107.1
+Maruti Model-2,Maruti,2019,471624,74767,Diesel,Dealer,Automatic,Second Owner,27.8,1248.0,66.5
+Mahindra Model-3,Mahindra,2020,366362,109332,Petrol,Dealer,Automatic,First Owner,10.6,,91.9
+Honda Model-7,Honda,2018,421294,148279,Petrol,Dealer,Manual,First Owner,25.0,1582.0,81.3
+Kia Model-6,Kia,2012,298884,44426,Petrol,Individual,Manual,Second Owner,25.2,1398.0,88.0
+Honda Model-6,Honda,2022,574429,11336,Petrol,Individual,Manual,First Owner,29.1,1398.0,104.6
+Maruti Model-8,Maruti,2014,436916,117200,Petrol,Dealer,Automatic,First Owner,11.1,2494.0,126.5
+Kia Model-8,Kia,2010,425140,22256,Petrol,Trustmark Dealer,Automatic,Third Owner,21.9,1968.0,138.3
+Honda Model-6,Honda,2016,383590,185889,Diesel,Dealer,Manual,First Owner,18.6,1582.0,123.4
+Hyundai Model-1,Hyundai,2006,229102,38719,Petrol,Trustmark Dealer,Automatic,Fourth & Above Owner,16.6,1582.0,90.3
+Maruti Model-7,Maruti,2011,193047,47017,Petrol,Dealer,Manual,Fourth & Above Owner,11.8,1498.0,106.1
+Honda Model-8,Honda,2020,733307,50704,Diesel,Dealer,Automatic,First Owner,21.3,1582.0,125.4
+Hyundai Model-5,Hyundai,2007,173340,35013,Petrol,Individual,Automatic,First Owner,19.6,1582.0,124.8
+Hyundai Model-4,Hyundai,2017,518274,84991,Petrol,Dealer,Manual,Second Owner,12.1,2494.0,142.3
+Tata Model-7,Tata,2007,50000,75258,CNG,Dealer,Manual,First Owner,22.2,998.0,52.9
+Maruti Model-6,Maruti,2022,589271,83348,Petrol,Dealer,Manual,First Owner,24.8,2494.0,135.8
+Hyundai Model-6,Hyundai,2015,215889,172848,Petrol,Dealer,Manual,Second Owner,25.3,998.0,70.9
+Tata Model-3,Tata,2012,390351,15060,Petrol,Dealer,Manual,First Owner,28.1,2494.0,179.0
+Honda Model-4,Honda,2010,186236,142727,Petrol,Individual,Manual,Third Owner,18.2,1582.0,111.1
+Toyota Model-5,Toyota,2005,377062,54923,Diesel,Dealer,Manual,First Owner,29.1,2494.0,149.8
+Maruti Model-9,Maruti,2005,50000,83563,Diesel,Individual,Manual,First Owner,27.3,1582.0,87.2
+Kia Model-8,Kia,2012,209427,140102,Petrol,Dealer,Manual,First Owner,15.9,1582.0,106.7
+Mahindra Model-3,Mahindra,2009,50000,94779,Diesel,Individual,Manual,Fourth & Above Owner,13.2,1398.0,90.2
+Mahindra Model-6,Mahindra,2020,204980,169361,Petrol,Individual,Manual,Second Owner,18.7,796.0,
+Honda Model-1,Honda,2015,356529,155811,Petrol,Individual,Automatic,Third Owner,18.0,998.0,63.1
+Renault Model-3,Renault,2009,339457,104704,Diesel,Dealer,Automatic,First Owner,21.5,2179.0,131.1
+Renault Model-7,Renault,2008,50000,134157,Petrol,Individual,Manual,First Owner,21.7,1968.0,115.7
+Honda Model-7,Honda,2010,271750,115234,Petrol,Individual,Manual,First Owner,25.0,1968.0,110.9
+Hyundai Model-2,Hyundai,2018,664087,66687,Petrol,Dealer,Automatic,First Owner,20.2,2494.0,144.6
+Maruti Model-3,Maruti,2023,472079,41491,Petrol,Individual,Automatic,Second Owner,12.1,796.0,42.1
+Mahindra Model-7,Mahindra,2013,160160,77115,Petrol,Trustmark Dealer,Manual,Second Owner,27.2,1498.0,90.5
+Mahindra Model-6,Mahindra,2016,407408,122935,Diesel,Trustmark Dealer,Manual,First Owner,16.2,2179.0,111.3
+Hyundai Model-7,Hyundai,2015,418869,88778,Petrol,Dealer,Manual,Third Owner,29.4,1968.0,109.4
+Mahindra Model-9,Mahindra,2018,223091,140853,Petrol,Individual,Manual,First Owner,12.4,1197.0,86.7
+Kia Model-8,Kia,2020,456981,25448,Petrol,Dealer,Manual,Fourth & Above Owner,29.2,1248.0,74.6
+Maruti Model-6,Maruti,2005,50000,56550,Diesel,Individual,Manual,First Owner,11.8,1197.0,83.8
+Volkswagen Model-4,Volkswagen,2017,451819,54294,Diesel,Dealer,Automatic,First Owner,14.6,1498.0,107.1
+Mahindra Model-9,Mahindra,2017,465631,26446,Diesel,Individual,Manual,First Owner,10.9,2179.0,146.9
+Honda Model-7,Honda,2006,345968,81579,Diesel,Trustmark Dealer,Manual,First Owner,24.1,1968.0,155.0
+Kia Model-5,Kia,2008,208626,119679,CNG,Individual,Manual,Second Owner,27.0,2494.0,126.3
+Mahindra Model-2,Mahindra,2010,50000,90615,Petrol,Dealer,Manual,First Owner,18.7,1248.0,90.1
+Kia Model-9,Kia,2009,89275,22101,Petrol,Dealer,Manual,First Owner,28.6,998.0,78.6
+Tata Model-7,Tata,2007,136333,33016,Diesel,Dealer,Manual,Second Owner,21.8,1968.0,149.3
+Volkswagen Model-9,Volkswagen,2005,451136,155004,Electric,Individual,Automatic,Second Owner,22.6,1968.0,108.3
+Ford Model-9,Ford,2008,50000,180725,CNG,Trustmark Dealer,Manual,Third Owner,26.9,1498.0,89.6
+Honda Model-5,Honda,2006,191950,95481,Petrol,Dealer,Automatic,First Owner,15.9,1968.0,108.6
+Honda Model-7,Honda,2009,469807,57802,Petrol,Dealer,Automatic,Second Owner,17.1,2179.0,148.3
+Maruti Model-5,Maruti,2007,50000,12549,Petrol,Individual,Manual,Second Owner,28.1,,56.8
+Kia Model-3,Kia,2013,353989,161434,Diesel,Dealer,Manual,First Owner,28.0,2179.0,129.7
+Hyundai Model-8,Hyundai,2010,50000,52842,Petrol,Individual,Manual,First Owner,29.5,998.0,66.1
+Honda Model-8,Honda,2022,554776,51539,Petrol,Individual,Automatic,First Owner,28.0,796.0,
+Kia Model-9,Kia,2010,463708,38717,Diesel,Individual,Automatic,First Owner,12.5,1968.0,123.3
+Kia Model-6,Kia,2023,838880,190668,Petrol,Dealer,Automatic,First Owner,26.5,1968.0,148.8
+Toyota Model-2,Toyota,2016,394818,159088,CNG,Individual,Manual,First Owner,18.2,1248.0,91.3
+Toyota Model-3,Toyota,2015,459184,191272,Petrol,Individual,Automatic,Second Owner,29.8,1968.0,102.2
+Ford Model-6,Ford,2006,50000,196359,Petrol,Dealer,Manual,Second Owner,19.4,1582.0,108.6
+Tata Model-1,Tata,2019,237018,120042,Petrol,Dealer,Manual,Fourth & Above Owner,21.1,998.0,56.9
+Ford Model-2,Ford,2016,295923,132922,Diesel,Individual,Manual,Second Owner,20.6,1398.0,93.3
+Mahindra Model-8,Mahindra,2016,319639,97447,Petrol,Dealer,Manual,First Owner,16.4,2494.0,196.3
+Hyundai Model-8,Hyundai,2013,326249,88402,Petrol,Individual,Automatic,Third Owner,11.5,1248.0,95.3
+Mahindra Model-6,Mahindra,2006,279864,47607,Electric,Individual,Manual,Third Owner,27.9,1197.0,74.4
+Renault Model-3,Renault,2007,50000,163693,Petrol,Individual,Manual,First Owner,26.1,796.0,46.8
+Mahindra Model-2,Mahindra,2016,353768,17823,Diesel,Dealer,Manual,Second Owner,12.8,1398.0,79.7
+Maruti Model-6,Maruti,2020,775300,34986,Diesel,Individual,Automatic,Fourth & Above Owner,25.5,2494.0,164.5
+Mahindra Model-1,Mahindra,2005,123911,126682,Petrol,Individual,Automatic,Second Owner,22.5,1968.0,
+Ford Model-6,Ford,2007,190906,69325,Diesel,Individual,Manual,Third Owner,18.2,2179.0,144.9
+Honda Model-9,Honda,2006,55969,132925,Petrol,Dealer,Manual,First Owner,15.1,1582.0,79.2
+Honda Model-7,Honda,2013,323741,62771,Diesel,Individual,Manual,First Owner,27.2,796.0,47.5
+Toyota Model-9,Toyota,2023,694866,59973,Petrol,Individual,Automatic,First Owner,24.0,796.0,45.1
+Hyundai Model-2,Hyundai,2019,380716,150762,Diesel,Individual,Manual,Second Owner,21.0,796.0,63.0
+Hyundai Model-5,Hyundai,2022,437061,44107,Petrol,Individual,Manual,Third Owner,,998.0,71.7
+Maruti Model-9,Maruti,2015,173112,62888,Diesel,Dealer,Manual,Fourth & Above Owner,11.8,796.0,48.1
+Ford Model-7,Ford,2020,362916,15956,Petrol,Dealer,Manual,First Owner,19.5,1248.0,65.9
+Toyota Model-9,Toyota,2021,980174,91839,Petrol,Individual,Automatic,First Owner,13.9,2494.0,163.4
+Renault Model-6,Renault,2009,95762,192299,Petrol,Individual,Manual,Third Owner,14.2,2179.0,122.9
+Hyundai Model-7,Hyundai,2016,230338,172605,Petrol,Individual,Manual,Second Owner,23.2,1248.0,82.5
+Honda Model-5,Honda,2015,309427,192306,Diesel,Individual,Manual,First Owner,28.2,1248.0,93.7
+Mahindra Model-6,Mahindra,2019,309646,106131,Petrol,Individual,Manual,First Owner,18.1,1582.0,108.3
+Mahindra Model-1,Mahindra,2007,309417,72594,CNG,Dealer,Automatic,Second Owner,14.2,2179.0,150.4
+Toyota Model-1,Toyota,2005,450850,192973,Electric,Trustmark Dealer,Manual,Second Owner,23.0,1582.0,104.8
+Ford Model-2,Ford,2020,536484,16519,Diesel,Trustmark Dealer,Automatic,First Owner,27.4,796.0,61.9
+Ford Model-4,Ford,2006,50000,167187,Petrol,Trustmark Dealer,Automatic,First Owner,25.0,796.0,62.1
+Tata Model-9,Tata,2006,50000,6832,Petrol,Dealer,Manual,Fourth & Above Owner,27.4,1248.0,81.6
+Volkswagen Model-7,Volkswagen,2007,50000,177440,Diesel,Dealer,Manual,Second Owner,20.7,1248.0,73.8
+Hyundai Model-6,Hyundai,2012,71343,118922,Petrol,Individual,Manual,First Owner,25.0,796.0,50.8
+Ford Model-1,Ford,2019,407407,110474,Petrol,Dealer,Automatic,First Owner,12.8,1498.0,83.3
+Honda Model-5,Honda,2011,559685,74715,Diesel,Dealer,Manual,Second Owner,17.0,2494.0,172.3
+Toyota Model-4,Toyota,2010,320512,76835,Diesel,Dealer,Manual,First Owner,17.8,998.0,64.9
+Renault Model-5,Renault,2013,260050,78366,Diesel,Dealer,Manual,First Owner,20.2,1398.0,74.2
+Tata Model-9,Tata,2005,163278,42570,Petrol,Individual,Automatic,Second Owner,28.6,1968.0,110.1
+Kia Model-3,Kia,2012,271185,142687,Diesel,Individual,Manual,First Owner,27.5,1197.0,77.1
+Maruti Model-4,Maruti,2007,196083,43311,Petrol,Trustmark Dealer,Manual,Second Owner,12.7,2179.0,167.0
+Renault Model-8,Renault,2008,50000,95245,Petrol,Individual,Manual,First Owner,13.5,1582.0,106.0
+Kia Model-3,Kia,2019,571619,108187,CNG,Dealer,Manual,Second Owner,17.2,2179.0,153.5
+Mahindra Model-3,Mahindra,2010,50000,28434,Petrol,Trustmark Dealer,Automatic,First Owner,15.8,796.0,47.9
+Maruti Model-9,Maruti,2019,272512,91879,Petrol,Dealer,Manual,First Owner,22.3,1398.0,93.9
+Hyundai Model-5,Hyundai,2007,119139,20739,Petrol,Dealer,Automatic,First Owner,28.1,1197.0,75.9
+Honda Model-1,Honda,2018,605302,71202,CNG,Individual,Automatic,Third Owner,29.2,1248.0,87.1
+Maruti Model-7,Maruti,2018,207782,103580,Diesel,Individual,Manual,Third Owner,23.1,1248.0,64.3
+Volkswagen Model-7,Volkswagen,2008,194884,84599,Diesel,Trustmark Dealer,Automatic,First Owner,26.8,1582.0,102.5
+Kia Model-6,Kia,2016,399554,169721,Diesel,Dealer,Manual,Second Owner,20.5,2494.0,146.8
+Hyundai Model-6,Hyundai,2021,471877,183517,Petrol,Dealer,Manual,Second Owner,14.2,1968.0,117.7
+Volkswagen Model-3,Volkswagen,2011,318667,121770,Petrol,Individual,Automatic,Fourth & Above Owner,20.5,2494.0,196.6
+Mahindra Model-3,Mahindra,2013,226708,44470,Petrol,Individual,Manual,First Owner,21.1,1398.0,77.6
+Volkswagen Model-9,Volkswagen,2007,263948,79965,Petrol,Trustmark Dealer,Automatic,Second Owner,24.8,2494.0,148.0
+Tata Model-1,Tata,2017,220476,130332,Petrol,Individual,Manual,First Owner,14.4,1582.0,103.3
+Tata Model-7,Tata,2019,410501,184693,CNG,Dealer,Automatic,First Owner,17.4,1197.0,90.8
+Toyota Model-7,Toyota,2022,553101,134681,Petrol,Individual,Manual,Fourth & Above Owner,17.3,1197.0,74.8
+Renault Model-8,Renault,2023,366929,168998,Petrol,Dealer,Manual,Second Owner,29.2,1197.0,86.6
+Renault Model-6,Renault,2005,50000,119300,Petrol,Trustmark Dealer,Manual,First Owner,18.9,1248.0,94.5
+Hyundai Model-8,Hyundai,2010,253700,42997,Petrol,Dealer,Automatic,First Owner,25.1,1498.0,88.8
+Mahindra Model-1,Mahindra,2006,50000,196012,CNG,Individual,Automatic,Second Owner,25.0,1398.0,86.4
+Ford Model-1,Ford,2018,329125,176796,Petrol,Dealer,Manual,Second Owner,15.3,1968.0,
+Tata Model-9,Tata,2010,162191,102805,Petrol,Dealer,Automatic,First Owner,21.4,1398.0,104.8
+Hyundai Model-4,Hyundai,2018,503016,167776,Diesel,Individual,Manual,Fourth & Above Owner,27.9,1398.0,71.8
+Ford Model-3,Ford,2008,149751,127202,Petrol,Trustmark Dealer,Manual,First Owner,19.5,2494.0,147.8
+Renault Model-6,Renault,2012,50000,164463,Petrol,Dealer,Automatic,First Owner,28.9,998.0,70.2
+Toyota Model-9,Toyota,2007,233150,199363,Petrol,Trustmark Dealer,Automatic,Third Owner,14.3,1398.0,93.6
+Volkswagen Model-4,Volkswagen,2023,631036,7526,Diesel,Dealer,Automatic,First Owner,11.5,1582.0,99.8
+Tata Model-9,Tata,2018,661022,160758,Electric,Individual,Automatic,First Owner,27.8,998.0,66.1
+Hyundai Model-5,Hyundai,2021,534922,78339,Diesel,Individual,Manual,Second Owner,27.0,1498.0,83.8
+Maruti Model-7,Maruti,2012,258346,11574,Petrol,Individual,Automatic,Third Owner,29.9,1582.0,99.5
+Ford Model-3,Ford,2018,334076,13733,Diesel,Trustmark Dealer,Manual,First Owner,23.6,1398.0,90.9
+Volkswagen Model-3,Volkswagen,2010,189379,55290,Petrol,Dealer,Manual,Third Owner,28.7,2179.0,167.9
+Tata Model-3,Tata,2020,257763,77793,Petrol,Dealer,Manual,Second Owner,26.5,1248.0,72.2
+Renault Model-8,Renault,2023,641407,41051,Petrol,Individual,Manual,First Owner,26.9,2494.0,189.6
+Mahindra Model-6,Mahindra,2018,340794,20909,Petrol,Individual,Manual,Second Owner,21.4,796.0,55.2
+Ford Model-9,Ford,2023,457563,82338,Petrol,Dealer,Manual,First Owner,17.6,1968.0,99.6
+Renault Model-9,Renault,2007,111758,78432,Diesel,Dealer,Manual,First Owner,,1968.0,141.2
+Tata Model-8,Tata,2014,94560,33133,CNG,Individual,Manual,Second Owner,18.6,1582.0,80.8
+Ford Model-1,Ford,2023,456331,187643,Petrol,Dealer,Manual,Fourth & Above Owner,20.8,1968.0,157.3
+Volkswagen Model-6,Volkswagen,2013,109804,84062,Petrol,Individual,Manual,First Owner,18.9,998.0,76.0
+Tata Model-4,Tata,2017,212091,186980,Petrol,Individual,Manual,First Owner,21.3,1197.0,70.5
+Kia Model-4,Kia,2011,407043,147350,Petrol,Dealer,Automatic,First Owner,19.4,2179.0,125.8
+Hyundai Model-3,Hyundai,2018,525590,116546,Diesel,Individual,Automatic,First Owner,11.0,796.0,48.9
+Volkswagen Model-9,Volkswagen,2013,484273,56458,Petrol,Trustmark Dealer,Automatic,First Owner,27.6,1968.0,119.4
+Ford Model-2,Ford,2023,634388,192854,Diesel,Individual,Manual,First Owner,18.9,1968.0,120.4
+Mahindra Model-1,Mahindra,2019,450966,60415,Petrol,Individual,Automatic,Second Owner,21.8,1582.0,94.2
+Renault Model-3,Renault,2018,227564,59160,Petrol,Individual,Manual,First Owner,12.8,1398.0,96.0
+Maruti Model-4,Maruti,2010,50000,59399,Petrol,Dealer,Manual,First Owner,10.1,1248.0,68.6
+Renault Model-4,Renault,2008,131601,30298,Petrol,Individual,Manual,Third Owner,14.9,2494.0,188.0
+Ford Model-6,Ford,2012,377535,158263,Petrol,Dealer,Automatic,Third Owner,24.1,2494.0,185.5
+Renault Model-1,Renault,2021,508522,193036,Diesel,Individual,Manual,First Owner,12.0,2494.0,160.4
+Hyundai Model-1,Hyundai,2013,355876,169164,Petrol,Individual,Manual,First Owner,28.2,2494.0,188.5
+Tata Model-2,Tata,2005,50000,94407,Diesel,Individual,Manual,Second Owner,14.3,1498.0,86.0
+Maruti Model-4,Maruti,2018,320608,67513,Petrol,Dealer,Automatic,First Owner,14.1,796.0,40.2
+Honda Model-7,Honda,2015,434335,56097,Petrol,Trustmark Dealer,Automatic,First Owner,13.6,1398.0,95.9
+Ford Model-6,Ford,2007,50000,166351,Petrol,Individual,Manual,Second Owner,10.3,1248.0,79.5
+Toyota Model-9,Toyota,2013,268012,150476,Diesel,Dealer,Manual,First Owner,25.4,,83.6
+Honda Model-7,Honda,2018,470811,40198,Petrol,Trustmark Dealer,Manual,First Owner,27.5,1582.0,121.8
+Renault Model-5,Renault,2013,467268,54997,Diesel,Individual,Automatic,First Owner,22.3,2179.0,172.4
+Ford Model-6,Ford,2008,50000,136639,Petrol,Dealer,Manual,First Owner,13.8,1968.0,135.9
+Kia Model-9,Kia,2008,345672,197104,Diesel,Individual,Automatic,First Owner,15.7,1968.0,143.5
+Toyota Model-1,Toyota,2012,376632,7179,Petrol,Trustmark Dealer,Manual,Fourth & Above Owner,19.5,1398.0,73.4
+Maruti Model-9,Maruti,2006,179420,7019,Diesel,Dealer,Automatic,First Owner,29.1,1498.0,82.1
+Mahindra Model-6,Mahindra,2013,138069,86455,Diesel,Trustmark Dealer,Manual,First Owner,14.9,998.0,71.9
+Kia Model-4,Kia,2018,321782,154776,CNG,Dealer,Manual,First Owner,24.6,1197.0,75.3
+Honda Model-5,Honda,2013,222073,154102,Petrol,Individual,Manual,Third Owner,18.8,1398.0,88.6
+Tata Model-1,Tata,2020,303135,131883,Petrol,Trustmark Dealer,Manual,Second Owner,16.0,998.0,59.1
+Hyundai Model-7,Hyundai,2021,420001,74445,Petrol,Individual,Manual,First Owner,19.1,1197.0,81.7
+Mahindra Model-8,Mahindra,2020,570263,78551,Diesel,Individual,Automatic,Third Owner,11.4,1248.0,69.3
+Kia Model-5,Kia,2016,401439,8420,Petrol,Dealer,Manual,First Owner,26.0,1498.0,103.1
+Tata Model-2,Tata,2007,141199,64875,Diesel,Dealer,Automatic,First Owner,14.9,1398.0,77.2
+Tata Model-8,Tata,2015,463157,183725,Petrol,Trustmark Dealer,Automatic,First Owner,24.5,2494.0,129.5
+Ford Model-7,Ford,2018,259957,21740,Petrol,Individual,Manual,First Owner,11.4,1248.0,74.8
+Kia Model-9,Kia,2022,626477,70263,Petrol,Dealer,Automatic,First Owner,29.1,998.0,56.8
+Maruti Model-4,Maruti,2009,534941,110789,Electric,Dealer,Automatic,Second Owner,13.9,1398.0,107.2
+Renault Model-9,Renault,2020,427651,24465,Diesel,Individual,Manual,First Owner,27.7,1398.0,72.2
+Toyota Model-4,Toyota,2009,339979,187504,CNG,Individual,Automatic,Second Owner,26.2,1582.0,87.5
+Toyota Model-3,Toyota,2007,132163,9131,Petrol,Individual,Manual,First Owner,29.4,796.0,52.9
+Honda Model-3,Honda,2016,527249,15652,Diesel,Individual,Manual,First Owner,19.6,1248.0,80.4
+Honda Model-2,Honda,2005,246397,183219,Diesel,Trustmark Dealer,Automatic,First Owner,24.5,1398.0,71.8
+Toyota Model-3,Toyota,2013,463428,52671,Petrol,Dealer,Manual,Third Owner,17.4,1968.0,98.8
+Maruti Model-8,Maruti,2013,241649,94342,Diesel,Dealer,Manual,First Owner,13.7,1968.0,156.7
+Hyundai Model-8,Hyundai,2008,149743,24171,CNG,Trustmark Dealer,Manual,Second Owner,18.9,796.0,55.5
+Volkswagen Model-2,Volkswagen,2007,50000,191764,CNG,Individual,Automatic,First Owner,13.3,1398.0,85.2
+Renault Model-2,Renault,2021,799792,63541,Diesel,Dealer,Automatic,First Owner,29.6,2494.0,159.9
+Hyundai Model-2,Hyundai,2006,50000,14470,Petrol,Individual,Manual,First Owner,11.9,796.0,46.2
+Ford Model-7,Ford,2005,50000,197416,Petrol,Trustmark Dealer,Automatic,First Owner,21.8,796.0,48.0
+Volkswagen Model-6,Volkswagen,2012,578830,49308,Electric,Individual,Automatic,First Owner,22.5,998.0,69.3
+Volkswagen Model-1,Volkswagen,2017,142406,186711,Petrol,Trustmark Dealer,Manual,First Owner,20.8,998.0,76.3
+Kia Model-2,Kia,2019,663430,157398,Diesel,Individual,Manual,Second Owner,23.2,2179.0,121.0
+Maruti Model-1,Maruti,2012,221199,140669,Diesel,Individual,Automatic,First Owner,12.3,1248.0,93.9
+Maruti Model-7,Maruti,2016,372532,107840,Diesel,Dealer,Automatic,Second Owner,21.1,1197.0,64.2
+Volkswagen Model-6,Volkswagen,2016,499166,166860,Electric,Individual,Automatic,First Owner,15.7,796.0,44.9
+Kia Model-2,Kia,2018,449199,54477,Petrol,Dealer,Manual,Second Owner,28.8,998.0,51.0
+Renault Model-2,Renault,2019,264546,113261,Petrol,Individual,Manual,Second Owner,25.2,1498.0,81.2
+Volkswagen Model-2,Volkswagen,2019,439462,107466,Petrol,Dealer,Manual,First Owner,29.5,2179.0,168.9
+Mahindra Model-8,Mahindra,2013,155594,38071,Petrol,Individual,Manual,First Owner,,1398.0,89.2
+Honda Model-7,Honda,2023,503302,197995,Petrol,Individual,Manual,Second Owner,15.7,1248.0,65.3
+Honda Model-1,Honda,2012,422413,75560,Petrol,Individual,Automatic,Third Owner,13.9,1398.0,110.2
+Hyundai Model-4,Hyundai,2023,763631,193564,Diesel,Dealer,Manual,First Owner,10.2,2179.0,166.4
+Ford Model-4,Ford,2010,165953,167842,CNG,Individual,Automatic,First Owner,14.8,1582.0,114.9
+Honda Model-7,Honda,2023,707072,81762,Petrol,Individual,Manual,Third Owner,,1968.0,153.5
+Tata Model-2,Tata,2008,50000,171471,Petrol,Individual,Manual,First Owner,14.6,1248.0,70.6
+Hyundai Model-4,Hyundai,2011,259321,193511,CNG,Individual,Manual,Second Owner,,1968.0,147.8
+Honda Model-1,Honda,2008,81310,180487,Petrol,Dealer,Manual,First Owner,27.8,1498.0,105.9
+Ford Model-4,Ford,2016,249149,148641,Petrol,Trustmark Dealer,Manual,First Owner,23.9,1398.0,106.4
+Maruti Model-1,Maruti,2017,499140,7369,Petrol,Individual,Automatic,Second Owner,17.9,1582.0,116.9
+Maruti Model-2,Maruti,2007,211345,114963,Diesel,Dealer,Automatic,Second Owner,17.4,1498.0,90.5
+Renault Model-2,Renault,2016,203778,5528,Petrol,Dealer,Manual,First Owner,19.1,1197.0,87.7
+Volkswagen Model-3,Volkswagen,2006,304380,113806,Electric,Individual,Manual,First Owner,13.5,1398.0,80.9
+Mahindra Model-8,Mahindra,2006,135630,166386,Petrol,Dealer,Automatic,Second Owner,22.7,2179.0,130.4
+Maruti Model-6,Maruti,2013,84768,107979,Petrol,Individual,Manual,Second Owner,17.3,1582.0,84.2
+Kia Model-6,Kia,2005,50000,154119,Petrol,Dealer,Manual,First Owner,27.0,1248.0,97.4
+Honda Model-9,Honda,2012,314312,24748,Petrol,Individual,Manual,Second Owner,25.1,1582.0,92.9
+Kia Model-8,Kia,2010,403841,40109,Diesel,Dealer,Automatic,Second Owner,22.2,1398.0,91.7
+Ford Model-2,Ford,2010,71390,18919,Diesel,Dealer,Manual,Second Owner,17.3,998.0,61.6
+Maruti Model-6,Maruti,2022,452107,52498,Diesel,Individual,Manual,Second Owner,14.2,1498.0,118.0
+Mahindra Model-1,Mahindra,2021,586694,60808,Diesel,Individual,Automatic,First Owner,25.5,1582.0,95.0
+Ford Model-9,Ford,2016,328439,75441,CNG,Trustmark Dealer,Manual,Second Owner,19.7,1968.0,144.4
+Tata Model-4,Tata,2010,158949,118843,Diesel,Individual,Manual,Second Owner,14.5,1498.0,113.3
+Tata Model-4,Tata,2012,283579,79420,Diesel,Dealer,Manual,First Owner,13.9,1968.0,124.1
+Kia Model-9,Kia,2023,682147,164978,Petrol,Trustmark Dealer,Automatic,First Owner,13.3,1582.0,97.0
+Volkswagen Model-3,Volkswagen,2014,76625,112447,Petrol,Dealer,Manual,First Owner,25.5,998.0,72.3
+Hyundai Model-5,Hyundai,2005,163564,71896,Petrol,Dealer,Automatic,Second Owner,14.6,1498.0,115.9
+Volkswagen Model-1,Volkswagen,2017,636776,108431,Diesel,Dealer,Automatic,First Owner,20.5,2179.0,158.3
+Renault Model-6,Renault,2021,390930,158018,Petrol,Trustmark Dealer,Manual,Second Owner,19.0,1498.0,85.1
+Volkswagen Model-3,Volkswagen,2007,111667,52020,Petrol,Dealer,Automatic,Third Owner,21.6,1248.0,95.7
+Renault Model-1,Renault,2012,178420,27161,CNG,Dealer,Manual,Second Owner,27.5,1582.0,97.5
+Renault Model-6,Renault,2018,208023,32738,CNG,Individual,Manual,Third Owner,27.4,1197.0,80.5
+Mahindra Model-2,Mahindra,2007,50000,139997,CNG,Trustmark Dealer,Manual,Fourth & Above Owner,19.0,1398.0,104.8
+Maruti Model-8,Maruti,2020,249876,144535,Petrol,Dealer,Manual,First Owner,10.3,796.0,44.3
+Mahindra Model-2,Mahindra,2017,512476,62153,Diesel,Individual,Manual,Second Owner,18.5,2494.0,183.4
+Renault Model-4,Renault,2021,378537,66009,Petrol,Trustmark Dealer,Manual,First Owner,22.1,1197.0,81.3
+Ford Model-3,Ford,2017,422552,92938,Petrol,Dealer,Manual,Third Owner,21.2,1968.0,151.1
+Tata Model-9,Tata,2010,310878,104546,Petrol,Individual,Automatic,First Owner,23.0,2179.0,120.2
+Renault Model-2,Renault,2021,510982,177624,Petrol,Dealer,Manual,Fourth & Above Owner,13.1,2179.0,136.4
+Mahindra Model-3,Mahindra,2018,588198,61271,Petrol,Individual,Automatic,Second Owner,22.9,2494.0,187.0
+Ford Model-7,Ford,2021,391940,14797,Diesel,Trustmark Dealer,Manual,Second Owner,13.7,998.0,50.5
+Mahindra Model-4,Mahindra,2012,78741,91130,Petrol,Individual,Manual,First Owner,25.0,1248.0,66.6
+Volkswagen Model-6,Volkswagen,2015,240991,76942,Diesel,Dealer,Manual,First Owner,16.8,1398.0,111.4
+Honda Model-3,Honda,2005,75932,123065,Petrol,Dealer,Manual,Second Owner,24.2,1197.0,69.9
+Kia Model-1,Kia,2011,179437,18965,Petrol,Individual,Manual,First Owner,11.0,796.0,63.1
+Hyundai Model-6,Hyundai,2021,671359,18733,Petrol,Trustmark Dealer,Automatic,Third Owner,18.2,1498.0,83.1
+Mahindra Model-4,Mahindra,2014,461249,189295,Petrol,Dealer,Automatic,First Owner,24.1,2494.0,151.7
+Hyundai Model-2,Hyundai,2015,312606,132182,Diesel,Individual,Automatic,Second Owner,14.5,998.0,72.4
+Toyota Model-7,Toyota,2013,444757,162998,Petrol,Dealer,Manual,First Owner,25.9,2179.0,151.9
+Mahindra Model-5,Mahindra,2013,61440,164855,Petrol,Trustmark Dealer,Automatic,Second Owner,22.6,796.0,53.7
+Honda Model-6,Honda,2009,282307,88360,Petrol,Individual,Manual,Second Owner,21.8,,143.6
+Hyundai Model-6,Hyundai,2021,445481,172466,Petrol,Individual,Manual,First Owner,17.1,1582.0,119.1
+Renault Model-9,Renault,2013,440497,113378,CNG,Individual,Automatic,First Owner,19.6,2494.0,142.3
+Mahindra Model-2,Mahindra,2021,474465,33287,Petrol,Individual,Automatic,First Owner,21.9,998.0,63.1
+Maruti Model-6,Maruti,2023,598403,87104,Diesel,Dealer,Manual,Second Owner,19.4,1498.0,81.9
+Kia Model-9,Kia,2011,291851,166508,Diesel,Dealer,Manual,Second Owner,24.0,1968.0,133.6
+Honda Model-4,Honda,2013,259197,91916,CNG,Individual,Manual,Second Owner,18.7,998.0,57.4
+Hyundai Model-6,Hyundai,2011,423717,8188,Diesel,Individual,Automatic,Second Owner,14.0,1398.0,83.9
+Honda Model-7,Honda,2017,414832,96205,Diesel,Individual,Manual,First Owner,14.3,1498.0,96.1
+Ford Model-1,Ford,2015,312444,102349,Diesel,Trustmark Dealer,Automatic,First Owner,10.1,1197.0,60.8
+Kia Model-5,Kia,2018,310787,142837,CNG,Individual,Manual,First Owner,16.0,998.0,52.7
+Renault Model-4,Renault,2023,456465,187698,Petrol,Trustmark Dealer,Manual,First Owner,25.0,1498.0,105.7
+Mahindra Model-2,Mahindra,2015,159296,146879,Petrol,Dealer,Manual,Fourth & Above Owner,25.9,1197.0,75.3
+Mahindra Model-2,Mahindra,2017,173722,15204,Petrol,Individual,Manual,Third Owner,14.0,998.0,75.8
+Mahindra Model-2,Mahindra,2018,215376,194016,Diesel,Trustmark Dealer,Manual,First Owner,29.2,796.0,56.4
+Kia Model-7,Kia,2017,782530,47120,Diesel,Dealer,Automatic,Second Owner,20.0,1968.0,98.9
+Maruti Model-4,Maruti,2005,50000,107903,Petrol,Dealer,Automatic,Third Owner,28.3,796.0,54.5
+Toyota Model-6,Toyota,2012,453968,158730,Diesel,Trustmark Dealer,Automatic,First Owner,24.1,1398.0,73.8
+Tata Model-7,Tata,2016,408246,42081,Petrol,Individual,Automatic,First Owner,24.4,1498.0,110.0
+Volkswagen Model-9,Volkswagen,2023,587726,39986,Petrol,Individual,Automatic,First Owner,11.7,1197.0,95.5
+Hyundai Model-2,Hyundai,2016,732330,84322,Electric,Dealer,Manual,Second Owner,14.4,1582.0,104.3
+Maruti Model-9,Maruti,2012,184919,99819,Petrol,Individual,Automatic,Fourth & Above Owner,10.2,998.0,70.3
+Renault Model-5,Renault,2012,93348,135015,Petrol,Individual,Manual,Second Owner,24.3,1582.0,90.4
+Hyundai Model-6,Hyundai,2017,428014,55304,Diesel,Individual,Manual,First Owner,16.9,998.0,63.0
+Mahindra Model-6,Mahindra,2016,322888,70592,Diesel,Individual,Manual,First Owner,25.7,1398.0,105.8
+Honda Model-3,Honda,2020,559624,63548,Petrol,Dealer,Manual,Second Owner,16.8,1582.0,87.0
+Renault Model-7,Renault,2005,50000,103447,Diesel,Individual,Manual,Third Owner,26.4,1197.0,69.4
+Hyundai Model-7,Hyundai,2017,433642,44986,Petrol,Dealer,Automatic,Second Owner,12.6,1248.0,79.1
+Mahindra Model-8,Mahindra,2011,50000,79095,Petrol,Dealer,Manual,Second Owner,13.5,796.0,56.8
+Hyundai Model-5,Hyundai,2009,77283,96594,Petrol,Individual,Manual,First Owner,16.8,1197.0,
+Honda Model-2,Honda,2012,464461,93281,Diesel,Individual,Manual,Third Owner,18.2,2179.0,169.6
+Mahindra Model-3,Mahindra,2018,443204,71151,Petrol,Dealer,Manual,Second Owner,17.0,2494.0,131.8
+Toyota Model-9,Toyota,2017,505337,78598,CNG,Individual,Manual,First Owner,25.3,1398.0,85.5
+Maruti Model-6,Maruti,2019,478202,33214,Diesel,Dealer,Manual,Second Owner,11.9,1968.0,140.3
+Ford Model-8,Ford,2021,731047,43745,Electric,Trustmark Dealer,Manual,First Owner,17.0,998.0,56.7
+Volkswagen Model-8,Volkswagen,2019,279539,178620,Petrol,Individual,Manual,First Owner,26.7,1197.0,83.4
+Kia Model-5,Kia,2022,1102571,146753,Electric,Dealer,Automatic,First Owner,11.3,,86.9
+Volkswagen Model-1,Volkswagen,2022,636384,143056,Petrol,Dealer,Automatic,First Owner,28.8,2494.0,128.9
+Renault Model-6,Renault,2006,50000,163651,Petrol,Individual,Manual,First Owner,29.7,1248.0,66.9
+Volkswagen Model-7,Volkswagen,2008,114607,95810,Petrol,Trustmark Dealer,Manual,First Owner,11.8,2179.0,169.7
+Mahindra Model-9,Mahindra,2005,50000,191005,Petrol,Trustmark Dealer,Manual,Second Owner,,1582.0,105.3
+Toyota Model-2,Toyota,2008,276117,163471,Diesel,Individual,Automatic,First Owner,17.4,796.0,58.8
+Ford Model-2,Ford,2022,324273,167553,Petrol,Dealer,Manual,First Owner,25.5,1248.0,74.9
+Maruti Model-1,Maruti,2009,242831,5944,Petrol,Trustmark Dealer,Manual,First Owner,21.9,2494.0,169.0
+Maruti Model-5,Maruti,2023,643060,98993,Diesel,Trustmark Dealer,Automatic,Second Owner,22.9,1498.0,97.1
+Honda Model-2,Honda,2019,521356,14114,Petrol,Dealer,Manual,First Owner,25.2,1498.0,117.4
+Kia Model-3,Kia,2012,446097,44846,Diesel,Dealer,Manual,First Owner,,2494.0,180.6
+Hyundai Model-2,Hyundai,2021,565405,37596,Petrol,Individual,Manual,Third Owner,26.7,1498.0,107.7
+Toyota Model-4,Toyota,2005,227350,109087,Diesel,Trustmark Dealer,Automatic,Second Owner,24.1,1398.0,71.8
+Hyundai Model-3,Hyundai,2016,478158,11907,Diesel,Individual,Automatic,Third Owner,21.5,1197.0,79.6
+Ford Model-9,Ford,2023,475975,164186,Petrol,Dealer,Automatic,First Owner,27.8,998.0,63.9
+Volkswagen Model-2,Volkswagen,2019,394687,30009,Petrol,Individual,Manual,First Owner,24.0,1197.0,93.2
+Maruti Model-7,Maruti,2013,234297,89846,Petrol,Individual,Manual,Second Owner,14.0,2179.0,125.8
+Ford Model-3,Ford,2011,296978,55241,Diesel,Individual,Automatic,First Owner,18.6,1197.0,69.5
+Volkswagen Model-8,Volkswagen,2006,50000,171797,Petrol,Trustmark Dealer,Automatic,First Owner,19.9,1197.0,74.6
+Maruti Model-4,Maruti,2013,118136,23996,Petrol,Individual,Manual,First Owner,11.1,796.0,45.6
+Volkswagen Model-4,Volkswagen,2014,183080,142119,Petrol,Dealer,Automatic,Third Owner,29.1,998.0,53.8
+Kia Model-9,Kia,2006,50000,33767,Petrol,Individual,Manual,First Owner,12.6,1197.0,90.6
+Toyota Model-3,Toyota,2023,498649,21347,Petrol,Individual,Manual,Third Owner,23.9,998.0,66.6
+Renault Model-7,Renault,2015,458526,107063,Diesel,Individual,Automatic,Third Owner,20.1,1968.0,149.3
+Ford Model-1,Ford,2017,359053,29102,Petrol,Dealer,Manual,First Owner,,1498.0,112.3
+Ford Model-7,Ford,2014,296460,9263,Petrol,Individual,Automatic,Second Owner,28.5,1582.0,92.5
+Tata Model-2,Tata,2018,297617,113585,Diesel,Individual,Manual,Second Owner,27.0,796.0,52.9
+Mahindra Model-6,Mahindra,2022,460973,72438,Diesel,Individual,Manual,Third Owner,20.5,1498.0,78.6
+Kia Model-9,Kia,2023,614324,101359,Petrol,Individual,Automatic,First Owner,14.6,998.0,77.3
+Kia Model-6,Kia,2013,386783,166612,Petrol,Trustmark Dealer,Automatic,Second Owner,12.4,1498.0,93.1
+Hyundai Model-3,Hyundai,2011,88949,135251,Petrol,Trustmark Dealer,Manual,First Owner,17.3,1197.0,74.0
+Volkswagen Model-1,Volkswagen,2007,50000,199841,CNG,Individual,Manual,Third Owner,15.1,1582.0,93.5
+Mahindra Model-4,Mahindra,2010,70337,176915,Petrol,Dealer,Automatic,First Owner,20.1,1197.0,76.4
+Toyota Model-4,Toyota,2006,305762,32690,CNG,Trustmark Dealer,Manual,First Owner,29.3,2179.0,125.4
+Toyota Model-8,Toyota,2010,467318,7994,Diesel,Individual,Automatic,Second Owner,21.5,1197.0,73.3
+Kia Model-7,Kia,2007,215858,108533,Petrol,Dealer,Automatic,Third Owner,27.8,1582.0,117.1
+Toyota Model-7,Toyota,2020,608844,72546,Petrol,Trustmark Dealer,Manual,Second Owner,23.0,1248.0,93.6
+Tata Model-7,Tata,2012,196590,143449,Petrol,Individual,Manual,First Owner,19.5,1968.0,116.4
+Ford Model-2,Ford,2006,50000,83572,Petrol,Individual,Manual,First Owner,27.1,998.0,63.9
+Honda Model-9,Honda,2021,755173,31467,Petrol,Trustmark Dealer,Automatic,Fourth & Above Owner,19.4,1968.0,150.0
+Renault Model-6,Renault,2013,304995,136120,Diesel,Dealer,Manual,Second Owner,27.4,2179.0,112.4
+Hyundai Model-2,Hyundai,2016,772690,173050,Electric,Individual,Manual,Third Owner,15.8,1968.0,150.9
+Volkswagen Model-1,Volkswagen,2007,194622,52606,Diesel,Individual,Manual,First Owner,12.6,1498.0,84.8
+Renault Model-1,Renault,2015,451086,103112,Diesel,Individual,Manual,First Owner,27.1,2494.0,175.5
+Volkswagen Model-1,Volkswagen,2005,50000,78414,Petrol,Dealer,Manual,Second Owner,21.7,796.0,53.7
+Maruti Model-4,Maruti,2017,251087,98145,Petrol,Dealer,Manual,Third Owner,27.8,1582.0,105.3
+Renault Model-4,Renault,2019,200134,185294,Petrol,Trustmark Dealer,Automatic,First Owner,28.8,796.0,60.3
+Honda Model-9,Honda,2009,394252,53115,Diesel,Individual,Automatic,Third Owner,11.1,1582.0,
+Kia Model-1,Kia,2021,453031,94606,CNG,Dealer,Automatic,Second Owner,20.0,998.0,60.3
+Tata Model-3,Tata,2010,188796,45647,Diesel,Dealer,Manual,First Owner,17.5,1968.0,130.2
+Ford Model-3,Ford,2015,73860,59607,Petrol,Individual,Manual,First Owner,22.5,998.0,74.2
+Ford Model-8,Ford,2022,462017,193482,Petrol,Individual,Automatic,First Owner,25.9,1197.0,67.6
+Tata Model-2,Tata,2008,66078,26996,Diesel,Trustmark Dealer,Manual,Second Owner,15.6,1197.0,88.7
+Mahindra Model-6,Mahindra,2007,50000,190993,Petrol,Trustmark Dealer,Automatic,First Owner,21.1,796.0,49.3
+Maruti Model-4,Maruti,2017,450123,88697,Diesel,Dealer,Automatic,First Owner,24.2,1398.0,77.8
+Volkswagen Model-6,Volkswagen,2013,164474,51022,Diesel,Dealer,Manual,Third Owner,12.7,1398.0,101.7
+Honda Model-5,Honda,2010,607202,45148,Diesel,Individual,Automatic,First Owner,26.3,2494.0,131.5
+Toyota Model-9,Toyota,2016,649429,72764,Petrol,Dealer,Automatic,First Owner,22.1,1398.0,91.5
+Renault Model-9,Renault,2006,58860,96901,Petrol,Dealer,Manual,First Owner,29.0,2179.0,113.1
+Maruti Model-1,Maruti,2007,50000,95724,Petrol,Dealer,Manual,Second Owner,16.8,1498.0,90.9
+Renault Model-3,Renault,2007,50000,129766,Petrol,Trustmark Dealer,Manual,Second Owner,12.2,1498.0,101.9
+Honda Model-1,Honda,2016,337202,13888,Petrol,Dealer,Manual,First Owner,20.1,1197.0,79.8
+Hyundai Model-6,Hyundai,2019,474736,175231,Diesel,Individual,Manual,Second Owner,11.7,1398.0,86.9
+Hyundai Model-3,Hyundai,2013,488621,178269,Diesel,Dealer,Manual,Second Owner,29.4,2494.0,156.8
+Maruti Model-1,Maruti,2012,258372,103941,Petrol,Individual,Automatic,First Owner,10.8,,89.9
+Kia Model-6,Kia,2015,289271,160546,Petrol,Individual,Manual,First Owner,25.1,1197.0,76.2
+Honda Model-5,Honda,2020,503917,22333,Petrol,Individual,Manual,First Owner,20.5,998.0,78.4
+Honda Model-8,Honda,2008,304349,41355,Petrol,Individual,Automatic,First Owner,17.4,1398.0,105.6
+Tata Model-2,Tata,2005,50000,134686,Diesel,Dealer,Manual,Second Owner,11.3,1197.0,65.1
+Kia Model-8,Kia,2011,284787,167217,Petrol,Dealer,Automatic,Second Owner,22.4,1398.0,71.1
+Volkswagen Model-5,Volkswagen,2006,50000,108170,Petrol,Dealer,Manual,First Owner,21.7,2179.0,170.0
+Volkswagen Model-8,Volkswagen,2009,184633,80675,Petrol,Dealer,Manual,First Owner,15.6,2494.0,164.1
+Toyota Model-4,Toyota,2011,152980,185926,CNG,Individual,Manual,First Owner,28.2,796.0,52.6
+Ford Model-4,Ford,2008,254807,72664,Diesel,Dealer,Automatic,Second Owner,16.1,1248.0,91.6
+Hyundai Model-4,Hyundai,2009,213036,91153,Petrol,Individual,Manual,First Owner,19.0,2494.0,148.2
+Volkswagen Model-6,Volkswagen,2005,50000,98616,Petrol,Individual,Automatic,Second Owner,20.9,1398.0,90.1
+Kia Model-4,Kia,2005,133619,40285,Diesel,Dealer,Manual,First Owner,12.0,998.0,78.9
+Honda Model-9,Honda,2019,810839,153605,Electric,Individual,Manual,Second Owner,28.6,,70.0
+Volkswagen Model-9,Volkswagen,2023,346699,168696,Petrol,Individual,Manual,Third Owner,17.5,796.0,43.5
+Honda Model-3,Honda,2014,568586,51996,CNG,Dealer,Automatic,First Owner,11.6,1968.0,
+Volkswagen Model-7,Volkswagen,2022,548643,51947,CNG,Dealer,Automatic,First Owner,17.7,,56.0
+Hyundai Model-5,Hyundai,2007,50000,164028,CNG,Individual,Manual,Fourth & Above Owner,22.0,1197.0,87.4
+Renault Model-9,Renault,2015,162388,56030,Diesel,Trustmark Dealer,Manual,First Owner,20.3,998.0,58.7
+Volkswagen Model-2,Volkswagen,2019,319548,194669,Diesel,Dealer,Manual,Second Owner,23.9,,63.2
+Kia Model-3,Kia,2015,137620,47443,Petrol,Trustmark Dealer,Manual,First Owner,11.1,796.0,62.3
+Volkswagen Model-5,Volkswagen,2021,464410,133344,Diesel,Individual,Manual,Second Owner,15.7,1197.0,65.9
+Ford Model-5,Ford,2021,565503,70464,Petrol,Dealer,Automatic,First Owner,26.4,1398.0,70.3
+Hyundai Model-7,Hyundai,2010,465922,133019,Diesel,Trustmark Dealer,Automatic,Fourth & Above Owner,11.6,2494.0,142.4
+Kia Model-8,Kia,2009,50000,140024,Petrol,Dealer,Manual,Second Owner,27.1,796.0,45.4
+Tata Model-8,Tata,2012,107106,192952,Diesel,Dealer,Manual,Second Owner,11.8,1248.0,78.2
+Kia Model-1,Kia,2006,213164,188273,Diesel,Individual,Automatic,Second Owner,26.7,1498.0,116.3
+Ford Model-1,Ford,2020,430831,125454,Petrol,Individual,Automatic,Second Owner,17.2,1248.0,95.3
+Renault Model-3,Renault,2016,340489,129444,Diesel,Dealer,Manual,First Owner,22.2,1582.0,100.8
+Hyundai Model-1,Hyundai,2010,150081,117175,Petrol,Individual,Manual,Third Owner,13.1,1582.0,98.6
+Tata Model-1,Tata,2005,58129,47460,Diesel,Trustmark Dealer,Manual,Fourth & Above Owner,11.3,1498.0,99.8
+Ford Model-8,Ford,2008,89713,158868,Petrol,Individual,Manual,First Owner,14.3,2179.0,124.9
+Ford Model-1,Ford,2021,245442,167818,Petrol,Trustmark Dealer,Manual,Third Owner,12.6,998.0,51.5
+Maruti Model-9,Maruti,2017,528348,5015,CNG,Trustmark Dealer,Manual,Second Owner,16.2,2494.0,195.0
+Hyundai Model-2,Hyundai,2022,659908,54757,Petrol,Individual,Automatic,Second Owner,20.3,1968.0,109.4
+Kia Model-9,Kia,2009,259577,162029,Diesel,Individual,Manual,First Owner,21.8,1968.0,110.1
+Honda Model-7,Honda,2007,319175,86541,Petrol,Trustmark Dealer,Manual,First Owner,25.8,2494.0,160.0
+Renault Model-9,Renault,2015,167900,26292,Petrol,Trustmark Dealer,Manual,First Owner,23.1,1248.0,80.8
+Honda Model-3,Honda,2017,536330,127694,Petrol,Individual,Automatic,First Owner,22.2,1498.0,75.7
+Kia Model-1,Kia,2008,307892,167948,Diesel,Individual,Automatic,Second Owner,18.2,1498.0,81.5
+Kia Model-1,Kia,2018,308274,196799,Petrol,Dealer,Manual,First Owner,19.5,1398.0,85.8
+Hyundai Model-6,Hyundai,2015,219753,52046,Petrol,Dealer,Manual,First Owner,18.3,796.0,56.1
+Kia Model-7,Kia,2014,401816,19817,Petrol,Individual,Automatic,Fourth & Above Owner,26.8,1197.0,68.1
+Maruti Model-9,Maruti,2023,472333,14759,Petrol,Dealer,Manual,First Owner,14.6,1582.0,99.2
+Tata Model-6,Tata,2022,958031,184504,Electric,Individual,Manual,First Owner,10.1,1968.0,131.3
+Kia Model-5,Kia,2010,505838,11412,Electric,Individual,Manual,First Owner,23.0,998.0,76.5
+Honda Model-2,Honda,2019,432882,193829,Petrol,Individual,Manual,First Owner,14.0,1197.0,71.6
+Kia Model-2,Kia,2014,354807,25504,Diesel,Individual,Manual,Second Owner,27.8,1248.0,67.4
+Maruti Model-8,Maruti,2009,68618,113500,Petrol,Individual,Automatic,Second Owner,27.2,1398.0,90.4
+Volkswagen Model-1,Volkswagen,2009,227937,13507,Diesel,Dealer,Automatic,Second Owner,11.5,1197.0,86.7
+Volkswagen Model-8,Volkswagen,2014,309129,26050,Diesel,Individual,Manual,First Owner,12.1,,74.5
+Ford Model-7,Ford,2009,240779,140892,CNG,Individual,Automatic,Second Owner,19.9,1968.0,123.5
+Renault Model-7,Renault,2007,91359,143907,Petrol,Individual,Manual,First Owner,22.2,1968.0,99.5
+Toyota Model-5,Toyota,2010,404385,105153,Diesel,Trustmark Dealer,Manual,First Owner,15.5,998.0,50.9
+Tata Model-3,Tata,2008,50000,18587,Petrol,Individual,Manual,First Owner,24.3,1498.0,96.6
+Mahindra Model-7,Mahindra,2022,882679,62732,Electric,Individual,Automatic,First Owner,21.9,1248.0,73.6
+Ford Model-7,Ford,2013,291033,56921,Petrol,Dealer,Manual,First Owner,16.5,2179.0,164.2
+Renault Model-7,Renault,2021,560003,181571,Diesel,Trustmark Dealer,Manual,First Owner,10.5,2494.0,169.8
+Volkswagen Model-2,Volkswagen,2017,424631,122734,Diesel,Individual,Automatic,Fourth & Above Owner,25.0,998.0,63.5
+Honda Model-3,Honda,2019,662789,135104,Diesel,Dealer,Automatic,First Owner,14.3,1968.0,122.5
+Mahindra Model-3,Mahindra,2021,496360,142912,Petrol,Dealer,Automatic,First Owner,26.7,796.0,51.7
+Renault Model-4,Renault,2017,339282,36440,CNG,Dealer,Manual,First Owner,18.4,1498.0,76.7
+Renault Model-9,Renault,2020,449808,40183,Petrol,Individual,Manual,Second Owner,21.5,2494.0,191.5
+Ford Model-1,Ford,2008,50000,101172,Diesel,Dealer,Manual,First Owner,27.5,796.0,63.6
+Mahindra Model-7,Mahindra,2009,50000,138461,Petrol,Individual,Manual,Third Owner,27.3,998.0,55.3
+Hyundai Model-7,Hyundai,2009,212793,191148,Petrol,Dealer,Automatic,Fourth & Above Owner,17.4,1197.0,64.2
+Toyota Model-4,Toyota,2013,373480,119515,Petrol,Dealer,Manual,First Owner,,2179.0,118.3
+Hyundai Model-1,Hyundai,2021,491259,128183,Petrol,Individual,Manual,First Owner,25.5,1398.0,97.6
+Mahindra Model-3,Mahindra,2017,451083,71299,Petrol,Dealer,Automatic,First Owner,18.7,,174.2
+Hyundai Model-5,Hyundai,2006,169381,120503,Petrol,Individual,Manual,Second Owner,13.8,2494.0,188.1
+Maruti Model-2,Maruti,2017,273290,44023,Petrol,Dealer,Manual,First Owner,28.1,998.0,72.4
+Volkswagen Model-7,Volkswagen,2023,723473,186101,Diesel,Dealer,Automatic,First Owner,14.0,2494.0,158.3
+Maruti Model-7,Maruti,2007,50000,44941,CNG,Individual,Automatic,First Owner,10.5,1398.0,95.6
+Kia Model-5,Kia,2014,361999,190022,Petrol,Individual,Automatic,Second Owner,10.4,1398.0,98.8
+Hyundai Model-6,Hyundai,2006,50000,126677,Petrol,Trustmark Dealer,Manual,First Owner,22.4,796.0,52.0
+Kia Model-1,Kia,2017,380500,81054,Petrol,Individual,Manual,First Owner,23.2,1197.0,76.9
+Honda Model-4,Honda,2023,670252,70363,Petrol,Individual,Automatic,Second Owner,16.2,1398.0,97.0
+Tata Model-4,Tata,2021,544847,66742,Diesel,Individual,Manual,Second Owner,16.4,2179.0,145.4
+Honda Model-8,Honda,2018,597942,50215,Diesel,Dealer,Manual,Third Owner,16.8,2494.0,172.9
+Mahindra Model-2,Mahindra,2016,281468,52857,Petrol,Dealer,Automatic,First Owner,23.6,796.0,54.4
+Renault Model-1,Renault,2016,316916,60476,Petrol,Individual,Manual,Second Owner,11.2,1968.0,140.9
+Volkswagen Model-7,Volkswagen,2015,127858,164245,Petrol,Individual,Automatic,Second Owner,28.6,796.0,55.2
+Hyundai Model-6,Hyundai,2011,353806,145467,Diesel,Individual,Manual,First Owner,14.5,2179.0,142.9
+Ford Model-5,Ford,2008,463669,64768,Electric,Individual,Manual,Second Owner,30.0,1498.0,105.5
